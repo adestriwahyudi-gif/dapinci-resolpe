@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# media besar dan aset pihak ketiga tidak disimpan di repo
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.exr

@@ -1,0 +1,13 @@
+Shot "Xperia 1 VIII" - daftar aset (2026-12-13)
+
+Render produk (resmi Sony, press centre Sony Europe):
+  https://www.sony.eu/presscentre/sony-announces-the-launch-of-xperia-1-viii-with-newly-integrated-ai-for-better-photos-every-time
+  plates\sony\back_red|black|silver|gold.jpg, front_red.jpg, left_red|black|silver|gold.jpg (3000x3000, untuk pemberitaan/press)
+
+Footage latar (Mixkit, lisensi gratis Mixkit, tanpa atribusi) dari Pustaka Footage:
+  latar_bokeh  <- Hook/03_partikel_bokeh/partikel_bokeh_01_vertical_video_of_bokeh_defocused_V_mixkit44694.mp4 (0.75x)
+  latar_debu   <- Hook/03_partikel_bokeh/partikel_bokeh_04_dust_floating_on_black_background_H_mixkit47285.mp4 (0.8x, crop tengah)
+  latar_asap   <- Hook/02_asap_kabut/asap_kabut_03_swirling_smoke_with_black_backgrou_V_mixkit1965.mp4 (0.8x)
+
+Teks dan grafis (judul, callout, nama warna, cahaya, lantai): dibuat sendiri (font Inter, SIL OFL).
+Spesifikasi di layar: Sony (tele 70 mm, sensor 1/1.56") dan spek Sony UK (6,5" OLED 120 Hz); 48 MP tele dari 9to5Google.

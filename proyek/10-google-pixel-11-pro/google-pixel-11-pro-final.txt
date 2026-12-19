@@ -1,0 +1,21 @@
+[HOOK]
+Ada HP yang bisa ngasih tahu siapa yang nelpon, cuma dari warna lampu di belakangnya.
+
+[INTI]
+HP ini punya lampu kecil di belakang yang warnanya bisa beda buat tiap orang yang nelpon.
+Ada 5 pilihan warna, jadi pas HP ditelungkupin pun kamu tahu siapa yang nelpon tanpa lihat layar.
+Lampunya tetap nyala walau HP lagi mode senyap, dan kedip biru waktu asisten AI-nya lagi mikir.
+Demi lampu ini, sensor pengukur suhu benda yang ada di generasi sebelumnya malah dihapus.
+Zoomnya dibantu AI sampai 120 kali, tapi kata pengulas hasil paling bagus di 30 sampai 70 kali.
+Layarnya 6,3 inci, diuji pengulas tembus 2.860 nit, paling terang yang pernah mereka tes.
+Tapi buat game berat, skor grafisnya nggak sampai setengah dari HP flagship pesaingnya.
+RAM-nya malah turun jadi 12 GB dari 16 GB, padahal harganya naik sekitar Rp1,8 juta.
+Ngecasnya 30 watt, dari kosong sampai penuh butuh sekitar 85 menit.
+HP ini belum dijual resmi di Indonesia, jadi kalau mau harus beli lewat jalur impor.
+Harganya mulai sekitar Rp19,6 juta untuk RAM 12 GB dan memori 256 GB.
+
+[PENUTUP]
+Ini Google Pixel 11 Pro, rilis Agustus 2026. Lampunya bernama HiLight, asisten AI-nya Gemini, dan otaknya chip Tensor G6 buatan Google sendiri.
+
+[CTA]
+Menurut kalian, pantas nggak HP ini ditunggu masuk resmi ke sini?

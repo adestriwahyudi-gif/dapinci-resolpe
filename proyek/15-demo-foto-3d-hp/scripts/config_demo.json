@@ -1,0 +1,70 @@
+{
+ "xperia": {
+  "src": "D:/Video Kerja/Demo Foto 3D HP/03_Aset/xperia_1_viii_sumber.png",
+  "img_h": 830,
+  "front": [
+   35,
+   53,
+   179,
+   386
+  ],
+  "back": [
+   216,
+   54,
+   179,
+   385
+  ],
+  "thick": 0.11,
+  "tint": [
+   0.42,
+   0.06,
+   0.15
+  ],
+  "title": "Xperia 1 VIII",
+  "big": "XPERIA",
+  "camz": 13.2,
+  "flen": 40,
+  "radius_px": 16,
+  "wm_back": [
+   141,
+   376.5,
+   60,
+   10
+  ],
+  "y": 0.08
+ },
+ "pixel": {
+  "src": "D:/Video Kerja/Demo Foto 3D HP/03_Aset/pixel_11_pro_xl_sumber.png",
+  "img_h": 722,
+  "front": [
+   2,
+   11,
+   191,
+   401
+  ],
+  "back": [
+   200,
+   11,
+   191,
+   401
+  ],
+  "thick": 0.11,
+  "tint": [
+   0.8,
+   0.42,
+   0.33
+  ],
+  "title": "Pixel 11 Pro XL",
+  "big": "PIXEL",
+  "camz": 13.2,
+  "flen": 40,
+  "radius_px": 29,
+  "wm_back": [
+   143,
+   390.5,
+   60,
+   10
+  ],
+  "y": 0.08
+ }
+}

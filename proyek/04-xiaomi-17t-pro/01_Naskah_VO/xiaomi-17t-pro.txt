@@ -1,0 +1,106 @@
+Naskah Konten: Xiaomi 17T Pro (versi santai)
+
+Ringkasan riset
+Xiaomi 17T Pro rilis global 28 Mei 2026, lalu resmi diluncurkan di Indonesia pada 2 Juni 2026 di Jakarta dan dijual mulai 6 Juni 2026. Harga resminya Rp11.999.000 (12/256 GB) dan Rp12.999.000 (12/512 GB). Per 30 November 2026 harganya masih sama di toko mitra. Daya tariknya: chip Dimensity 9500 yang sama dengan HP seharga hampir Rp15 juta, baterai 7.000 mAh dengan cas 100 W, dan kamera telefoto periskop 5x hasil kerja bareng Leica. Ini penerus Xiaomi 15T Pro.
+
+Spesifikasi
+Rilis & harga: Rilis global 28 Mei 2026; resmi di Indonesia 2 Juni 2026, dijual mulai 6 Juni 2026. 12/256 GB Rp11.999.000, 12/512 GB Rp12.999.000 (promo Shopee 6-8 Juni 2026 sempat Rp11.499.000). Varian 1 TB hanya ada di versi global, tidak masuk Indonesia
+Layar: 6,83" AMOLED 1.5K (2772 x 1280, 447 ppi), 144 Hz, kecerahan 2.000 nits (HBM) dan puncak 3.500 nits (terukur 3.507 nits oleh Notebookcheck), HDR10+ dan Dolby Vision, tanpa LTPO (di Chrome dan Instagram mentok 120 Hz)
+Chipset: MediaTek Dimensity 9500 (3 nm), GPU Mali G1-Ultra, pendingin 3D IceLoop. AnTuTu v11: 3.445.505*
+RAM / Memori: 12 GB LPDDR5X; 256 GB atau 512 GB UFS 4.1; tanpa slot microSD*
+Kamera belakang: 50 MP utama (sensor Light Fusion 950 ukuran 1/1,31", OIS) + 50 MP telefoto periskop zoom optik 5x (OIS) + 12 MP ultrawide 120 derajat. Lensa Leica, zoom AI sampai 120x. Video sampai 8K 30fps dan 4K 120fps
+Kamera depan: 32 MP, video 4K 30fps
+Baterai & charging: 7.000 mAh silikon-karbon. Kabel 100 W (tes detikInet: 35% dalam 15 menit, 63% dalam 30 menit, penuh 45 menit). Nirkabel 50 W (charger nirkabel dijual terpisah). Bisa ngecas HP lain lewat kabel 22,5 W. Tes PCMark detikInet 18 jam 57 menit, pemakaian normal sampai 2 hari
+OS & update: HyperOS 3 berbasis Android 16; janji 5 kali update Android (sampai Juni 2031) dan 6 tahun update keamanan (sampai Mei 2032)
+Konektivitas: 5G, NFC, Wi-Fi 7, Bluetooth 6.0, IR blaster, dual SIM + eSIM, USB-C tapi masih USB 2.0, tanpa jack 3,5 mm*
+Ketahanan: IP68 (uji air tawar 1,5 m selama 30 menit), Gorilla Glass 7i depan dan belakang, rangka aluminium
+Dimensi & bobot: 162,2 x 77,5 x 8,25 mm, 219 g
+Lainnya: speaker stereo Dolby Atmos, sidik jari optik di layar, warna Black, Deep Violet, Deep Blue. Isi kotak di Indonesia: HP, adaptor charger, kabel USB-C, casing, alat pembuka SIM*
+
+Keunggulan
+- Chipnya sama dengan vivo X300 dan OPPO Find X9 (keduanya Rp14.999.000), tapi harganya Rp3 juta lebih murah.
+- Baterai 7.000 mAh paling besar di kelas Rp12 jutaan (POCO F8 Ultra 6.500 mAh), tapi tebalnya cuma 8,25 mm. Di tes detikInet, pemakaian normal tahan sampai 2 hari.
+- Cas 100 W sampai penuh dalam 45 menit, plus cas nirkabel 50 W.
+- Telefoto periskop 5x, dan menurut Notebookcheck zoom 10x masih bagus. vivo X300 yang lebih mahal cuma 3x.
+- Di Indonesia kotaknya sudah berisi charger dan casing, sedangkan versi global tidak dapat charger.
+
+Kekurangan
+- Kamera ultrawide 12 MP jadi yang paling lemah (Notebookcheck). Seharusnya setara dua kamera lainnya.
+- Masih USB 2.0, jadi mindahin video 8K ke laptop lambat. Seharusnya minimal USB 3.
+- Speaker cuma enak di volume sedang, dan performa turun cukup banyak kalau dipakai berat terlalu lama (Notebookcheck).
+- Layar tanpa LTPO dan mentok 120 Hz di Chrome dan Instagram. Bobot 219 g, punggung licin, sensor sidik jari agak terlalu bawah (detikInet).
+- Di harga yang sama (Rp11.999.000), POCO F8 Ultra sudah dapat RAM 16 GB dan memori 512 GB.
+- Janji update kalah dari pesaing papan atas, dan masih ada aplikasi bawaan serta iklan (Notebookcheck).
+
+Pesaing di kelas harga yang sama (harga resmi Indonesia saat rilis)
+- POCO F8 Ultra (Februari 2026): Rp11.999.000 (16/512 GB), Snapdragon 8 Elite Gen 5, 6.500 mAh, 100 W + nirkabel 50 W, periskop 5x.
+- vivo X300 (November 2025): Rp14.999.000 (12/256 GB), Dimensity 9500, 6.040 mAh, 90 W + nirkabel 40 W, periskop 3x.
+- OPPO Find X9 (November 2025): Rp14.999.000 (12/256 GB), Dimensity 9500, 7.025 mAh.
+
+Benang merah: baterai, cas, dan zoom setara HP Rp15 jutaan di harga Rp12 jutaan, asal rela kompromi di kamera ultrawide, speaker, dan colokan yang lambat.
+
+*Catatan:
+- Skor AnTuTu hanya dari satu sumber (garumax), belum ada pembanding.
+- Slot microSD dan jack 3,5 mm tidak tercantum di spesifikasi resmi, jadi dianggap tidak ada.
+- Charger di dalam kotak diambil dari daftar isi kemasan di situs resmi Xiaomi Indonesia; review detikInet baru mengonfirmasi casing-nya.
+
+
+
+HOOK (pilih satu, tanpa nama produk)
+- A (keunggulan): "Chipnya sama kayak HP seharga hampir Rp15 juta, tapi HP ini Rp3 juta lebih murah."
+- B (kekurangan): "HP seharga hampir Rp12 juta ini bisa rekam video 8K, tapi colokannya masih USB 2.0. Mindahin videonya ke laptop jadi lebih lambat."
+- C (hal menarik): "Baterainya 7.000 mAh, tapi tebal HP-nya cuma 8,25 milimeter. Kok bisa?"
+
+INTI KONTEN (63-86 karakter per bagian, tanpa nama produk)
+1. Ada HP yang chipnya Dimensity 9500, sama kayak HP lain yang harganya hampir Rp15 juta.
+2. Game berat kayak Genshin Impact di grafis tertinggi pun masih lancar dimainkan.
+3. Baterainya 7.000 mAh jenis silikon-karbon, tapi tebal HP-nya cuma 8,25 milimeter.
+4. Dipakai normal bisa tahan sampai 2 hari, baru perlu dicas lagi.
+5. Cas 100 watt, 15 menit dapat 35 persen, 45 menit langsung penuh.
+6. Bisa dicas tanpa kabel 50 watt, bahkan bisa ngecas HP lain lewat kabel.
+7. Kamera zoom-nya 50 MP pakai lensa periskop, zoom 5 kali tanpa pecah.
+8. Zoom 10 kali hasilnya masih bagus, dan bisa ditarik sampai 120 kali pakai AI.
+9. Kamera utamanya 50 MP dengan sensor besar, bisa rekam video sampai 8K.
+10. Layarnya 6,83 inci, 144 Hz, terangnya sampai 3.500 nits, tetap jelas di luar ruangan.
+11. Tahan air IP68, dapat jatah update Android 5 kali dan update keamanan 6 tahun.
+12. Tapi kamera sudut lebarnya cuma 12 MP, paling lemah dibanding dua kamera lainnya.
+13. Colokannya masih USB 2.0, jadi mindahin video besar ke laptop lebih lama.
+14. Speakernya cuma enak di volume sedang, dan bobotnya lumayan berat, 219 gram.
+15. Harganya Rp11.999.000 untuk 256 GB, dan Rp12.999.000 untuk 512 GB.
+
+DURASI (pilih satu; perkiraan durasi bagian Inti, total dengan Hook, Penutup, dan CTA sekitar 15-25 detik lebih panjang)
+- D (±15 detik): bagian 1, 3, 15
+- E (±30 detik): bagian 1, 3, 5, 7, 12, 15
+- F (±60 detik): bagian 1, 3, 4, 5, 7, 8, 9, 12, 13, 14, 15
+Bagian 2, 6, 10, dan 11 adalah cadangan, bisa ditambahkan atau ditukar.
+
+PENUTUP (pilih satu)
+- G: "Yap, ini dia Xiaomi 17T Pro! Rilis global akhir Mei 2026, lalu resmi masuk Indonesia 2 Juni 2026. Kameranya hasil kerja bareng Leica, dan jadi penerus Xiaomi 15T Pro."
+- H: "Kenalin, Xiaomi 17T Pro, versi paling tinggi dari seri 17T. Diluncurkan di Jakarta 2 Juni 2026, lensanya dikerjakan bareng Leica, merek kamera legendaris dari Jerman."
+
+CTA (pilih satu, tanpa mengulang kata dari Hook dan Inti)
+- I (pertanyaan): "Kalau kalian, mending ambil ponsel ini terus sisa uangnya buat liburan, atau pilih yang mahal sekalian? Tulis di komentar!"
+- J (pertanyaan): "Kalian tim mana: yang penting awet dan jago foto jarak jauh, atau suaranya harus kencang? Jawab di komentar!"
+- K (looping): "Pantes banyak yang buru-buru pengin beli, soalnya..." (lanjut ke Hook A)
+- L (looping): "Dan yang bikin penasaran, coba perhatiin ini..." (lanjut ke Hook C)
+- M (konyol): "Tenaganya awet banget, yang duluan habis malah kuota internet kamu."
+- N (konyol): "Muka temen di ujung lapangan aja kepotret jernih, eh giliran ditagih utang, orangnya malah ngilang."
+
+Kombinasi cocok: A + F + G + K · C + E + H + L · B + E + G + J
+Pilihan final: A + F + H + K (181 kata, sekitar 60-72 detik)
+
+Sumber
+- Spesifikasi resmi global: https://www.mi.com/global/product/xiaomi-17t-pro/specs/
+- Spesifikasi resmi Indonesia (termasuk isi kemasan): https://www.mi.co.id/id/product/xiaomi-17t-pro/specs/
+- detikInet, harga dan peluncuran Indonesia: https://inet.detik.com/consumer/d-8514807/xiaomi-17t-dan-17t-pro-harga-dan-spesifikasi-di-indonesia
+- Gizmologi, harga Indonesia: https://gizmologi.id/gadget/smartphone/harga-xiaomi-17t-series-indonesia/
+- Selular.id, peluncuran Indonesia: https://selular.id/2026/06/hp-flagship-xiaomi-17t-series-dibanderol-mulai-rp7-jutaan/
+- Telset, harga dicek 30 November 2026: https://telset.id/harga-spesifikasi/Xiaomi/xiaomi-17t-pro-512gb
+- detikInet review (baterai, cas, performa, update): https://inet.detik.com/review-produk/d-8562609/review-xiaomi-17t-pro-baterai-awet-motret-makin-puas
+- detikInet review kamera: https://inet.detik.com/fotostop-review/d-8521495/review-xiaomi-17t-pro-menjelma-jadi-master-telefoto
+- Notebookcheck review: https://www.notebookcheck.net/A-flagship-that-makes-you-forget-its-price-Xiaomi-17T-Pro-Review.1352144.0.html
+- GSMArena review: https://www.gsmarena.com/xiaomi_17t_pro-review-2965.php
+- garumax, skor AnTuTu: https://garumax.com/xiaomi-17t-pro-ram12gb-antutu-benchmark
+- Pesaing POCO F8 Ultra (detikInet): https://inet.detik.com/consumer/d-8340231/poco-f8-pro-ultra-resmi-di-ri-spek-gahar-audio-bose-rp-8-jutaan
+- Pesaing vivo X300 (detikInet): https://inet.detik.com/consumer/d-8220145/vivo-x300-x300-pro-rilis-spesifikasi-promo-dan-harga-di-indonesia
+- Pesaing OPPO Find X9 (Gizmologi): https://gizmologi.id/gadget/smartphone/harga-oppo-find-x9-series/

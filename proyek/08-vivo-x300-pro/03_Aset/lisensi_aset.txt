@@ -1,0 +1,203 @@
+DAFTAR ASET & LISENSI - Vivo X300 Pro
+============================================================
+
+Semua aset pihak ketiga di video ini berlisensi bebas pakai komersial (termasuk YouTube).
+Aset dengan lisensi yang MEWAJIBKAN atribusi ditandai [ATRIBUSI] - cantumkan di deskripsi video.
+
+FOTO (tampil di video)
+------------------------------------------------------------
+- skyline_golden_chuttersnap_cc0.jpg (03_Aset/foto)
+  judul  : "Golden city skyline (Unsplash).jpg" - chuttersnap
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Golden_city_skyline_(Unsplash).jpg
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 1 (kota senja di bawah bukit, simulasi zoom ke satu gedung), adegan 8 (potongan di pita film), adegan 12 (zoom 200 mm tajam vs 1.600 mm belepotan) - semua diberi chip 'ILUSTRASI' atau dipakai sebagai contoh, bukan foto dari HP ini.
+
+MUSIK LATAR (BGM)
+------------------------------------------------------------
+- sedih_emosional_03_skyline_eugenio_mininni_mixkit601.mp3
+  judul  : Skyline - Eugenio Mininni
+  sumber : Mixkit  https://mixkit.co/free-stock-music/mood/sad/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 1-11
+- tegang_thriller_05_complicated_arulo_mixkit281.mp3
+  judul  : Complicated - Arulo
+  sumber : Mixkit  https://mixkit.co/free-stock-music/mood/tension/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 12-13
+- inspiratif_corporate_03_rising_forest_diego_nava_mixkit471.mp3
+  judul  : Rising Forest - Diego Nava
+  sumber : Mixkit  https://mixkit.co/free-stock-music/tag/corporate/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 14-17
+
+EFEK SUARA (SFX)
+------------------------------------------------------------
+- beep_scan_hightech_04_sci_fi_loading_operative_syste_mixkit2529.mp3
+  judul  : Sci fi loading operative system - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/high-tech/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- beep_scan_hightech_08_high_tech_bleep_confirmation_mixkit2520.mp3
+  judul  : High tech bleep confirmation - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/high-tech/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- beep_scan_hightech_11_scanner_beep_wav_fs202530.mp3
+  judul  : scanner beep.wav - kalisemorrison
+  sumber : Freesound  https://freesound.org/people/kalisemorrison/sounds/202530/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- benar_sukses_06_correct_answer_fast_notificati_mixkit953.mp3
+  judul  : Correct answer fast notification - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/correct/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- ding_chime_11_correct_mp3_fs335908.mp3
+  judul  : Correct.mp3 - LittleRainySeasons
+  sumber : Freesound  https://freesound.org/people/LittleRainySeasons/sounds/335908/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- ding_chime_12_ding_idea_mp3_fs407258.mp3
+  judul  : Ding! idea.mp3 - Saya13
+  sumber : Freesound  https://freesound.org/people/Saya13/sounds/407258/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- drum_roll_05_drum_deep_impact_mixkit563.mp3
+  judul  : Drum deep impact - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/drum/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- error_salah_07_vacuum_distortion_mixkit2128.mp3
+  judul  : Vacuum distortion - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/error/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- glitch_15_flicking_a_switch_fs566176.mp3
+  judul  : Flicking a Switch - njjjjjjjjjjjjjjjjjjjjjjjj
+  sumber : Freesound  https://freesound.org/people/njjjjjjjjjjjjjjjjjjjjjjjj/sounds/566176/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- impact_hit_02_big_cinematic_impact_mixkit788.mp3
+  judul  : Big cinematic impact - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/impact/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- impact_hit_09_shot_light_energy_flowing_mixkit2589.mp3
+  judul  : Shot light energy flowing - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/impact/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- jam_tik_countdown_05_fast_wall_clock_ticking_mixkit1063.mp3
+  judul  : Fast wall clock ticking - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/clock/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- kamera_shutter_04_classic_camera_click_mixkit1440.mp3
+  judul  : Classic camera click - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/camera/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- kamera_shutter_10_camera_auto_focus_mixkit1436.mp3
+  judul  : Camera auto focus - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/camera/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- magic_sparkle_03_magic_transition_sweep_present_mixkit2638.mp3
+  judul  : Magic transition sweep presentation - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/magic/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- magic_sparkle_07_sweeping_sparkle_presentation_mixkit2633.mp3
+  judul  : Sweeping sparkle presentation intro - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/magic/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- pop_01_long_pop_mixkit2358.mp3
+  judul  : Long pop - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/pop/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- pop_03_hard_pop_click_mixkit2364.mp3
+  judul  : Hard pop click - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/pop/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- pop_05_dry_pop_up_notification_alert_mixkit2356.mp3
+  judul  : Dry pop up notification alert - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/pop/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- riser_swell_08_electric_charge_hum_mixkit3201.mp3
+  judul  : Electric charge hum - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/swell/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- riser_swell_12_riser_sound_effect_short_wav_fs685256.mp3
+  judul  : Riser sound effect short.wav - syntheffects
+  sumber : Freesound  https://freesound.org/people/syntheffects/sounds/685256/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- stamp_02_stamp_fs362624.mp3
+  judul  : Stamp - kermite607
+  sumber : Freesound  https://freesound.org/people/kermite607/sounds/362624/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- stamp_05_thump_mp3_fs683031.mp3
+  judul  : Thump.mp3 - mpuffenbarger
+  sumber : Freesound  https://freesound.org/people/mpuffenbarger/sounds/683031/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- transisi_12_quick_zoom_slow_down_fs366092.mp3
+  judul  : Quick Zoom / Slow Down - bevibeldesign
+  sumber : Freesound  https://freesound.org/people/bevibeldesign/sounds/366092/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- uang_koin_02_gold_coin_prize_mixkit1999.mp3
+  judul  : Gold coin prize - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/money/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- uang_koin_07_coins_sound_mixkit2003.mp3
+  judul  : Coins sound - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/money/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- uang_koin_13_cha_ching_wav_fs351304.mp3
+  judul  : Cha Ching.wav - deleted_user_96253
+  sumber : Freesound  https://freesound.org/people/deleted_user_96253/sounds/351304/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- ui_click_03_select_click_mixkit1109.mp3
+  judul  : Select click - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/click/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- ui_click_05_modern_technology_select_mixkit3124.mp3
+  judul  : Modern technology select - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/click/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- ui_click_12_access_denied_fs249300.mp3
+  judul  : Access Denied - suntemple
+  sumber : Freesound  https://freesound.org/people/suntemple/sounds/249300/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- whoosh_01_air_woosh_mixkit1489.mp3
+  judul  : Air woosh - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- whoosh_02_cinematic_whoosh_fast_transiti_mixkit1492.mp3
+  judul  : Cinematic whoosh fast transition - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- whoosh_03_arrow_whoosh_mixkit1491.mp3
+  judul  : Arrow whoosh - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- whoosh_05_fast_whoosh_transition_mixkit1490.mp3
+  judul  : Fast whoosh transition - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- whoosh_06_cinematic_tunnel_reverb_woosh_mixkit1486.mp3
+  judul  : Cinematic tunnel reverb woosh - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- whoosh_07_explainer_video_pops_whoosh_li_mixkit3005.mp3
+  judul  : Explainer video pops whoosh light pop - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+
+DIBUAT SENDIRI (tanpa lisensi pihak ketiga)
+------------------------------------------------------------
+Model HP vivo X300 Pro 3D (depan: layar datar + lubang kamera; belakang: modul kamera bundar timbul 4 lensa + lampu kilat; samping: tombol), lensa tele tambahan (tabung, cincin biru, kaca depan berlapis), grip kamera (tombol jepret dua tahap, baterai, lubang tripod): digambar dengan skrip (prep_hp.py + gaya.py) mengikuti foto Commons sebagai acuan bentuk - bukan foto produk. Tulisan vivo dan lencana ZEISS di punggung baru muncul di adegan 16.
+Layar HP (beranda, kamera, kamera zoom, perekam video + kode waktu, pengisian daya) adalah desain sendiri, tanpa logo aplikasi asli.
+Bingkai jendela bidik + baris data kamera, kotak AF, skala panjang fokus, bilah iris diafragma, flare anamorfik biru, kerucut sudut pandang, grafik batang, pita film, termometer, grafik performa, kotak tahun update, plat harga EXIF, bukit, jendela berisi orang (ilustrasi), siluet tripod dan kamera: prep.py.
+Transisi iris diafragma, tarik fokus (rack focus), kedip rana, butir air, percikan: gaya.py.
+Animasi 3D/2D: 30 klip / 17 komposisi Fusion (04_Edit/comp), dibuat oleh adegan.py + gaya.py.
+Grade: LUT VX_Golden_Hour_Balance.cube + VX_Viewfinder_Finish.cube (mklut4.py) di halaman Color, grup warna "V4 VIVO X300 PRO - VIEWFINDER ZEISS".
+
+FONT
+------------------------------------------------------------
+Century Gothic (Regular/Bold) - font bawaan Windows/Microsoft Office, sudah terpasang di PC; dipakai untuk judul, angka, label (dirender jadi gambar dan di Text+ Fusion).
+Consolas (Regular/Bold) - font bawaan Windows, dipakai untuk data kamera/EXIF dan kode waktu live di Fusion.
+
+REFERENSI GAYA (hanya acuan, TIDAK ada gambarnya di video)
+------------------------------------------------------------
+Foto acuan bentuk (03_Aset/referensi): "The back of the vivo X300 Pro.jpg" oleh X-SHLIED, CC BY 4.0 - https://commons.wikimedia.org/wiki/File:The_back_of_the_vivo_X300_Pro.jpg (hanya dilihat untuk proporsi, tidak tampil di video).
+Foto acuan bentuk (03_Aset/referensi): "The front of the unreleased vivo X300 Pro.jpg" oleh X-SHLIED, CC BY 4.0 - https://commons.wikimedia.org/wiki/File:The_front_of_the_unreleased_vivo_X300_Pro.jpg (hanya dilihat untuk proporsi, tidak tampil di video).
+Gaya 'Viewfinder ZEISS': tampilan jendela bidik kamera mirrorless (baris data, kotak AF yang mengunci, skala cincin zoom), panggung arang hangat dengan cahaya senja keemasan, satu aksen amber, biru lapisan lensa untuk flare, merah hanya untuk kekurangan dan REC.
+Iklan lensa sinematik: flare anamorfik biru dan transisi bilah diafragma; foto kit fotografer vivo X300 Pro untuk bentuk lensa tambahan dan grip.
+
+ATRIBUSI WAJIB (salin ke deskripsi video)
+------------------------------------------------------------
+(tidak ada - semua aset tanpa kewajiban atribusi)

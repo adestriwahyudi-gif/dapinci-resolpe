@@ -1,0 +1,24 @@
+Sumber aset - iPhone Air Short (12 Des 2026)
+
+FOOTAGE (YouTube Shorts, dipakai dengan kredit 'Sumber: youtube.com/@...' di video; BELUM ada izin tertulis dari kreator):
+- @SuperSaf  https://www.youtube.com/shorts/u8wF-bZUY6o  (iPhone Air Hands-On First Look - So THIN!)
+- @SuperSaf  https://www.youtube.com/shorts/rB7Z7ABlN3s  (iPhone Air Color Comparison)
+- @SuperSaf  https://www.youtube.com/shorts/TUX-I4joKWA  (iPhone Air ASMR Unboxing)
+- @SuperSaf  https://www.youtube.com/shorts/1sz9HI2wD1s  (iPhone Air vs Samsung Galaxy S25 Edge - Which is the best THIN phone?)
+- @SuperSaf  https://www.youtube.com/shorts/zq6RLIGGgj4  (iPhone Air Hands-On)
+- @JerryRigEverything  https://www.youtube.com/shorts/HiX-KL7bI-w  (Will the iPhone Air Bend?)
+- @JerryRigEverything  https://www.youtube.com/shorts/W5prTkQxWso  (The iPhone Air Camera is Cooler than you think)
+- @JerryRigEverything  https://www.youtube.com/shorts/yRI1gphelow  (How Americans Measure the new iPhone Air)
+- @iJustine  https://www.youtube.com/shorts/2vu_PbubjSM  (iPhone Air Unboxing)
+- @iJustine  https://www.youtube.com/shorts/hplIza3zp40  (iPhone Air hands-on!!!)
+- @iJustine  https://www.youtube.com/shorts/suWwEoBciNc  (iPhone Air FIRST LOOK!)
+- @mkbhd  https://www.youtube.com/shorts/_yOTYsFlRQY  (The iPhone AIR)
+- @Thetechchap  https://www.youtube.com/shorts/RD2LPlgp3Lo  (iPhone Air 👀)
+- @Mrwhosetheboss  https://www.youtube.com/shorts/IFnl3VIxdVE  (Can Balloons make the iPhone Air Fly?)
+- @9to5Mac  https://www.youtube.com/shorts/H_ghBdNea2k  (🚨Hands on with iPhone Air Bumper! #iphoneair #iphone17 #iphoneairbumper)
+
+AUDIO (dari pustaka Nokia 9, lisensi lihat Nokia 9 Pure View/audio/lisensi_audio.txt):
+- BGM: bgm_A_sci_fi_mystery (Pixabay), tegang_3_action_loop_dark (Freesound CC0), bgm_D_technology_Pumpupthemind (Pixabay)
+- SFX: Freesound CC0 (whoosh, cash, stamp, pop, ding, error, shutter, riser, impact, reveal)
+
+GRAFIS: dibuat sendiri (gen/gfx.py, font Poppins - OFL).

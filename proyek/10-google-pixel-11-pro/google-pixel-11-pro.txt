@@ -1,0 +1,90 @@
+Naskah Konten: Google Pixel 11 Pro (seri HP unik)
+Kode final: A, F, G, J
+
+Ringkasan riset
+Google Pixel 11 Pro diumumkan 12 Agustus 2026 dan mulai dikirim 20 Agustus 2026. Keunikannya ada di HiLight: lampu LED di sekitar flash yang menyala dengan warna berbeda (5 pilihan) untuk telepon dari kontak favorit, tetap menyala saat HP ditelungkupkan dalam mode senyap (Flip to Shhh), dan berkedip biru saat Gemini aktif. HiLight menggantikan sensor suhu (termometer) yang ada di Pixel Pro sebelumnya. Pengulas menyebut fitur ini masih setengah jadi karena belum bisa untuk notifikasi chat. Pixel belum dijual resmi di Indonesia per Desember 2026, jadi harga Rupiah adalah konversi harga AS dengan kurs Rp17.869/USD (12 Agustus 2026).
+
+Spesifikasi
+Rilis & harga: diumumkan 12 Agu 2026, dikirim 20 Agu 2026. 12/256 GB US$1.099 (setara ±Rp19,6 juta), 16/512 GB US$1.219 (±Rp21,8 juta), 16 GB/1 TB US$1.499 (±Rp26,8 juta). Pro XL mulai US$1.299 (±Rp23,2 juta). Tidak dijual resmi di Indonesia
+Layar: 6,3" LTPO OLED (Super Actua) 1280 x 2856, 1-120 Hz, HBM 2.400 nit, puncak 3.600 nit (klaim), terukur 2.860 nit di Tom's Guide
+Chipset: Google Tensor G6 (3 nm) + Titan M3, AnTuTu v11 sekitar 1,95 juta (GSMArena)
+RAM / Memori: 12/256, 16/512, 16 GB/1 TB, tanpa microSD
+Kamera belakang: 50 MP utama (1/1,3"), 48 MP ultrawide dengan makro, 48 MP tele 5x; zoom optik-kualitas 0,5x-10x, Pro Zoom AI sampai 120x; video 8K
+Kamera depan: 42 MP, video 4K
+Baterai & charging: 4.850 mAh, kabel 30 W (55% dalam 30 menit, penuh 1 jam 25 menit di GSMArena, 86 menit di Android Authority), butuh charger PPS 21 V; nirkabel magnet Pixelsnap Qi2.2 25 W
+OS & update: Android 17, update OS dan keamanan 7 tahun
+Konektivitas: 5G, NFC, Wi-Fi 7, Bluetooth 6, UWB, dual eSIM, USB-C 3.2, SOS satelit, tanpa jack 3,5 mm
+Ketahanan: IP68, Gorilla Glass Victus 2 depan-belakang (diklaim 2x lebih tahan gores), rangka aluminium
+Dimensi & bobot: 152,7 x 71,9 x 8,4 mm, 204 g
+
+Keunggulan
+- Lampu HiLight dengan warna per kontak, langka di HP flagship.
+- Layar sangat terang (2.860 nit terukur).
+- Kamera tele kuat, zoom 30x-70x masih bagus.
+- Update 7 tahun, magnet wireless bawaan, SOS satelit.
+
+Kekurangan
+- HiLight baru untuk telepon kontak favorit dan Gemini, belum notifikasi chat.
+- Ngecas lambat (sekitar 85 menit penuh), charger 67 W biasa hanya masuk 25 W.
+- Grafis Tensor G6 kalah jauh: 3DMark Wild Life Extreme 3.113 vs Galaxy S26 Ultra 6.645.
+- RAM dasar turun ke 12 GB, harga naik US$100 (±Rp1,8 juta).
+- Belum resmi di Indonesia, tanpa garansi resmi. Pembanding resmi: Galaxy S26+ 12/256 Rp19.499.000.
+
+Kesimpulan: HP Google yang paling unik tahun ini karena lampunya, tapi ngecas lambat, grafis kalah, dan belum resmi masuk Indonesia.
+
+HOOK
+A (keunggulan): Ada HP yang bisa ngasih tahu siapa yang nelpon, cuma dari warna lampu di belakangnya.
+B (kekurangan): HP harga hampir Rp20 juta ini, ngecas sampai penuh butuh hampir satu setengah jam.
+C (hal menarik): HP ini rela buang sensor pengukur suhu, cuma demi pasang lampu warna-warni.
+
+INTI
+1. HP ini punya lampu kecil di belakang yang warnanya bisa beda buat tiap orang yang nelpon.
+2. Ada 5 pilihan warna, jadi pas HP ditelungkupin pun kamu tahu siapa yang nelpon tanpa lihat layar.
+3. Lampunya tetap nyala walau HP lagi mode senyap, dan kedip biru waktu asisten AI-nya lagi mikir.
+4. Sayangnya lampu ini belum bisa buat notifikasi chat, baru buat telepon dari kontak favorit.
+5. Demi lampu ini, sensor pengukur suhu benda yang ada di generasi sebelumnya malah dihapus.
+6. Kamera belakangnya tiga: 50 MP utama, 48 MP ultrawide, dan 48 MP tele zoom 5 kali.
+7. Zoomnya dibantu AI sampai 120 kali, tapi kata pengulas hasil paling bagus di 30 sampai 70 kali.
+8. Kamera depannya 42 MP, dan kamera belakangnya bisa rekam video 8K.
+9. Layarnya 6,3 inci, diuji pengulas tembus 2.860 nit, paling terang yang pernah mereka tes.
+10. Kacanya diklaim 2 kali lebih tahan gores dari generasi sebelumnya, plus tahan air IP68.
+11. Chipnya buatan pabrik HP ini sendiri, 3 nm, skor AnTuTu sekitar 1,9 juta.
+12. Tapi buat game berat, skor grafisnya nggak sampai setengah dari HP flagship pesaingnya.
+13. RAM-nya malah turun jadi 12 GB dari 16 GB, padahal harganya naik sekitar Rp1,8 juta.
+14. Baterainya 4.850 mAh, tahan sekitar 13 jam buat browsing nonstop.
+15. Ngecasnya 30 watt, dari kosong sampai penuh butuh sekitar 85 menit.
+16. Itu pun harus pakai charger khusus, karena charger 67 watt biasa cuma masuk 25 watt.
+17. Bisa ngecas tanpa kabel 25 watt pakai magnet, dan bisa kirim SOS lewat satelit.
+18. Update sistemnya dijamin 7 tahun, jadi masih kebagian fitur baru sampai 2033.
+19. HP ini belum dijual resmi di Indonesia, jadi kalau mau harus beli lewat jalur impor.
+20. Harganya mulai sekitar Rp19,6 juta untuk RAM 12 GB dan memori 256 GB.
+
+DURASI
+D (±15 detik): bagian 1, 2, 20
+E (±30 detik): bagian 1, 3, 7, 13, 15, 20
+F (±60 detik): bagian 1, 2, 3, 5, 7, 9, 12, 13, 15, 19, 20
+
+PENUTUP
+G: Ini Google Pixel 11 Pro, rilis Agustus 2026. Lampunya bernama HiLight, asisten AI-nya Gemini, dan otaknya chip Tensor G6 buatan Google sendiri.
+H: Namanya Google Pixel 11 Pro, HP andalan Google tahun ini yang jago kamera dan AI, tapi sampai sekarang belum resmi masuk Indonesia.
+
+CTA
+I (pertanyaan): Kalau kamu, warna apa yang bakal kamu pasang buat mantan? Tulis di komentar.
+J (pertanyaan): Menurut kalian, pantas nggak HP ini ditunggu masuk resmi ke sini?
+K (looping ke Hook A): Bayangin, di zaman sekarang...
+L (looping ke Hook B): Dan percaya atau nggak...
+M (konyol): Akhirnya ada alasan buat nggak angkat panggilan dari bos, lampunya udah kasih kode duluan.
+N (konyol): Dulu bisa ngecek kopi masih panas atau nggak, sekarang gantinya kelap-kelip pas ada panggilan masuk.
+
+Sumber
+https://store.google.com/product/pixel_11_pro_specs?hl=en-US
+https://www.gsmarena.com/google_pixel_11_pro-14801.php
+https://gsmarena.com/our_google_pixel_11_battery_life_and_charging_tests_are_ready-news-74513.php
+https://www.androidauthority.com/pixel-11-pro-review-3703549/
+https://www.tomsguide.com/phones/google-pixel-phones/google-pixel-11-pro-pro-xl-review
+https://9to5google.com/2026/08/16/google-pixel-11-hilight/
+https://engadget.com/2234879/google-pixel-11-pro-announced-specs-price
+https://www.antaranews.com/berita/5692376/google-pixel-11-series-meluncur-dengan-harga-mulai-rp16-jutaan
+https://inet.detik.com/consumer/d-8373159/ini-harga-samsung-galaxy-s26-series-di-indonesia
+https://selular.id/2026/08/google-punya-pixel-11-tapi-tak-berani-masuk-indonesia-motorola-justru-tantang-merek-china/
+https://www.metrotvnews.com/read/ba4CPRpY-rupiah-dibuka-ke-rp17-869-usd-rabu-12-agustus-2026

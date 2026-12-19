@@ -1,0 +1,4060 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 179 },
+	GlobalRange = { 0, 179 },
+	CurrentID = 168,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.1.0.0014",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		Latar_Cahaya_Oranye = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Latar_Cahaya_OranyeM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Latar_Cahaya_Oranye = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/plates/latar_oranye/f_0000.jpg",
+							FormatID = "JpegFormat",
+							StartFrame = 0,
+							Length = 180,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 179,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 0 } },
+				},
+				Latar_Cahaya_OranyeAtur = BrightnessContrast {
+					Inputs = {
+						Input = Input { SourceOp = "L_Latar_Cahaya_Oranye", Source = "Output", },
+						Gain = Input { Value = 0.36, },
+						Saturation = Input { Value = 1, },
+						Gamma = Input { Value = 1, },
+						Contrast = Input { Value = 0, },
+						Brightness = Input { Value = 0, },
+						Lift = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 0 } },
+				},
+				Latar_Cahaya_OranyeLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "Latar_Cahaya_OranyeAtur", Source = "Output", },
+						XBlurSize = Input { Value = 6, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 33 } },
+				},
+				Latar_Cahaya_OranyeM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "L_Latar", Source = "Output", },
+						Foreground = Input { SourceOp = "Latar_Cahaya_OranyeLembut", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.5+0*min(time/179,1)),(0.5+0.01*min(time/179,1)))", },
+						Size = Input { Expression = "(1.5*(1+0.07*min(time/179,1)))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 66 } },
+				},
+			},
+		},
+		Latar_Bokeh = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Latar_BokehM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Latar_Bokeh = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/plates/latar_bokeh/f_0000.jpg",
+							FormatID = "JpegFormat",
+							StartFrame = 0,
+							Length = 180,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 179,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 33 } },
+				},
+				Latar_BokehAtur = BrightnessContrast {
+					Inputs = {
+						Input = Input { SourceOp = "L_Latar_Bokeh", Source = "Output", },
+						Gain = Input { Value = 0.55, },
+						Saturation = Input { Value = 0, },
+						Gamma = Input { Value = 1, },
+						Contrast = Input { Value = 0, },
+						Brightness = Input { Value = 0, },
+						Lift = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 99 } },
+				},
+				Latar_BokehLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "Latar_BokehAtur", Source = "Output", },
+						XBlurSize = Input { Value = 2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 132 } },
+				},
+				Latar_BokehM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Latar_Cahaya_OranyeM", Source = "Output", },
+						Foreground = Input { SourceOp = "Latar_BokehLembut", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.5+-0.01*min(time/179,1)),(0.5+0*min(time/179,1)))", },
+						Size = Input { Expression = "(1.5*(1+0.05*min(time/179,1)))", },
+						Blend = Input { Value = 0.3, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 165 } },
+				},
+			},
+		},
+		Latar_Warna_Hangat = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Latar_TintM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				Latar_Tint = Background {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 0.74, },
+						TopLeftBlue = Input { Value = 0.62, },
+						TopLeftAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 198 } },
+				},
+				Latar_TintM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Latar_BokehM", Source = "Output", },
+						Foreground = Input { SourceOp = "Latar_Tint", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Multiply" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 231 } },
+				},
+			},
+		},
+		Cahaya_Halo = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Halo_PeachM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Halo_Peach = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/halo_peach.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 33 } },
+				},
+				Halo_PeachM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Latar_TintM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Halo_Peach", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.552083 }, },
+						Size = Input { Value = 1, },
+						Blend = Input { Value = 0.62, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 264 } },
+				},
+			},
+		},
+		Sinar_Cahaya = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Sinar_AtasM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Sinar_Atas = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/sinar_atas.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 66 } },
+				},
+				Sinar_AtasM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Halo_PeachM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Sinar_Atas", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Blend = Input { Value = 0.55, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 297 } },
+				},
+			},
+		},
+		Lantai_Kilap = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Lantai_KilapM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Lantai_Kilap = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/lantai_kilap.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 99 } },
+				},
+				Lantai_KilapM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Sinar_AtasM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Lantai_Kilap", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.21875 }, },
+						Size = Input { Value = 1, },
+						Blend = Input { Value = 0.38, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 330 } },
+				},
+			},
+		},
+		Layar_Canyon = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Layar_Canyon1M", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Layar_Canyon0 = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/scr_black.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 132 } },
+				},
+				L_Layar_Canyon1 = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/scr_kunci_xl.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 165 } },
+				},
+				Layar_Canyon1M = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "L_Layar_Canyon0", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Layar_Canyon1", Source = "Output", },
+						Blend = Input { Expression = "((min(max((time-88)/12,0),1)*min(max((time-88)/12,0),1)*(3-2*min(max((time-88)/12,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 363 } },
+				},
+			},
+		},
+		HP_Canyon_Layar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_CanyonKacaM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_CanyonDepan = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_front_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 198 } },
+				},
+				L_HP_CanyonKaca = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_glass.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 231 } },
+				},
+				HP_CanyonLayarM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "L_HP_CanyonDepan", Source = "Output", },
+						Foreground = Input { SourceOp = "Layar_Canyon1M", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 396 } },
+				},
+				HP_CanyonKacaM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "HP_CanyonLayarM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_HP_CanyonKaca", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 429 } },
+				},
+			},
+		},
+		HP_Canyon_Camera_Bar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_CanyonBarCapP", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_CanyonBarRim = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_rim_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 264 } },
+				},
+				L_HP_CanyonBarCap = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 297 } },
+				},
+				HP_CanyonBarR0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.090373, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 462 } },
+				},
+				HP_CanyonBarR1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.098232, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 495 } },
+				},
+				HP_CanyonBarR2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.10609, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 528 } },
+				},
+				HP_CanyonBarR3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.113949, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 561 } },
+				},
+				HP_CanyonBarR4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.121807, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 594 } },
+				},
+				HP_CanyonBarCapP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBarCap", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.129666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 627 } },
+				},
+			},
+		},
+		HP_Canyon_HiLight = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_CanyonLed_putih", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_CanyonLed_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_led_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 330 } },
+				},
+				HP_CanyonLed_putih = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonLed_putih", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.408644, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.133666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Expression = "(0.55*min(max((70-time)/20,0),1))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 660 } },
+				},
+			},
+		},
+		HP_Canyon = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_CanyonGerakXf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_CanyonBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_back_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 363 } },
+				},
+				L_HP_CanyonFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_frame_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 396 } },
+				},
+				L_HP_CanyonSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_l_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 429 } },
+				},
+				L_HP_CanyonSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_r_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 462 } },
+				},
+				L_HP_CanyonTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_top_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 495 } },
+				},
+				L_HP_CanyonBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bottom_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 528 } },
+				},
+				HP_CanyonFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "HP_CanyonKacaM", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.082515, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 693 } },
+				},
+				HP_CanyonBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.082515, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 726 } },
+				},
+				HP_CanyonLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 759 } },
+				},
+				HP_CanyonLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 792 } },
+				},
+				HP_CanyonLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 825 } },
+				},
+				HP_CanyonLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 858 } },
+				},
+				HP_CanyonLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 891 } },
+				},
+				HP_CanyonLyr5 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 924 } },
+				},
+				HP_CanyonSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 957 } },
+				},
+				HP_CanyonSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 990 } },
+				},
+				HP_CanyonTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1023 } },
+				},
+				HP_CanyonBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_CanyonBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1056 } },
+				},
+				HP_CanyonBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_CanyonFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_CanyonBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_CanyonLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_CanyonLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_CanyonLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_CanyonLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_CanyonLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_CanyonLyr5", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_CanyonSideRP", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_CanyonSideLP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_CanyonTopP", Source = "Output", },
+						SceneInput12 = Input { SourceOp = "HP_CanyonBottomP", Source = "Output", },
+						SceneInput13 = Input { SourceOp = "HP_CanyonBarR0", Source = "Output", },
+						SceneInput14 = Input { SourceOp = "HP_CanyonBarR1", Source = "Output", },
+						SceneInput15 = Input { SourceOp = "HP_CanyonBarR2", Source = "Output", },
+						SceneInput16 = Input { SourceOp = "HP_CanyonBarR3", Source = "Output", },
+						SceneInput17 = Input { SourceOp = "HP_CanyonBarR4", Source = "Output", },
+						SceneInput18 = Input { SourceOp = "HP_CanyonBarCapP", Source = "Output", },
+						SceneInput19 = Input { SourceOp = "HP_CanyonLed_putih", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1089 } },
+				},
+				HP_CanyonGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_CanyonBody", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(0.018*sin(time*0.055+0))", },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(202+(170)*(min(max((time-0)/126,0),1)*min(max((time-0)/126,0),1)*(3-2*min(max((time-0)/126,0),1)))+(-3)*(min(max((time-126)/54,0),1)*min(max((time-126)/54,0),1)*(3-2*min(max((time-126)/54,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1122 } },
+				},
+			},
+		},
+		HP_Fog_Layar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_FogKacaM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_FogDepan = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_front_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 561 } },
+				},
+				L_HP_FogKaca = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_glass.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 594 } },
+				},
+				HP_FogKacaM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "L_HP_FogDepan", Source = "Output", },
+						Foreground = Input { SourceOp = "L_HP_FogKaca", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1155 } },
+				},
+			},
+		},
+		HP_Fog_Camera_Bar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_FogBarCapP", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_FogBarRim = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_rim_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 627 } },
+				},
+				L_HP_FogBarCap = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 660 } },
+				},
+				HP_FogBarR0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.090373, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1188 } },
+				},
+				HP_FogBarR1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.098232, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1221 } },
+				},
+				HP_FogBarR2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.10609, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1254 } },
+				},
+				HP_FogBarR3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.113949, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1287 } },
+				},
+				HP_FogBarR4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.121807, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1320 } },
+				},
+				HP_FogBarCapP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBarCap", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.129666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 0 } },
+				},
+			},
+		},
+		HP_Fog_HiLight = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_FogLed_putih", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_FogLed_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_led_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 693 } },
+				},
+				HP_FogLed_putih = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogLed_putih", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.408644, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.133666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Expression = "(0.5*(min(max((time-128)/6,0),1)*min(max((time-128)/6,0),1)*(3-2*min(max((time-128)/6,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 33 } },
+				},
+			},
+		},
+		HP_Fog = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_FogPoros1Xf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_FogBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_back_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 726 } },
+				},
+				L_HP_FogFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_frame_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 759 } },
+				},
+				L_HP_FogSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_l_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 792 } },
+				},
+				L_HP_FogSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_r_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 825 } },
+				},
+				L_HP_FogTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_top_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 858 } },
+				},
+				L_HP_FogBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bottom_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 891 } },
+				},
+				HP_FogFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "HP_FogKacaM", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.082515, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 66 } },
+				},
+				HP_FogBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.082515, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 99 } },
+				},
+				HP_FogLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 132 } },
+				},
+				HP_FogLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 165 } },
+				},
+				HP_FogLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 198 } },
+				},
+				HP_FogLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 231 } },
+				},
+				HP_FogLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 264 } },
+				},
+				HP_FogLyr5 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 297 } },
+				},
+				HP_FogSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 330 } },
+				},
+				HP_FogSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 363 } },
+				},
+				HP_FogTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 396 } },
+				},
+				HP_FogBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_FogBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 429 } },
+				},
+				HP_FogBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_FogFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_FogBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_FogLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_FogLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_FogLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_FogLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_FogLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_FogLyr5", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_FogSideRP", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_FogSideLP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_FogTopP", Source = "Output", },
+						SceneInput12 = Input { SourceOp = "HP_FogBottomP", Source = "Output", },
+						SceneInput13 = Input { SourceOp = "HP_FogBarR0", Source = "Output", },
+						SceneInput14 = Input { SourceOp = "HP_FogBarR1", Source = "Output", },
+						SceneInput15 = Input { SourceOp = "HP_FogBarR2", Source = "Output", },
+						SceneInput16 = Input { SourceOp = "HP_FogBarR3", Source = "Output", },
+						SceneInput17 = Input { SourceOp = "HP_FogBarR4", Source = "Output", },
+						SceneInput18 = Input { SourceOp = "HP_FogBarCapP", Source = "Output", },
+						SceneInput19 = Input { SourceOp = "HP_FogLed_putih", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 462 } },
+				},
+				HP_FogGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_FogBody", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 2.238, },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(180+16*(min(max((time-108)/26,0),1)*min(max((time-108)/26,0),1)*(3-2*min(max((time-108)/26,0),1))))", },
+						["Transform3DOp.Scale.X"] = Input { Expression = "iif(time<105,0.001,1)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 495 } },
+				},
+				HP_FogPoros1Xf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_FogGerakXf", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Expression = "-0.111", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(-2.238+(0.018*sin(time*0.055+1.3)))", },
+						["Transform3DOp.Translate.Z"] = Input { Expression = "(-0.9+0.42*(min(max((time-108)/26,0),1)*min(max((time-108)/26,0),1)*(3-2*min(max((time-108)/26,0),1))))", },
+						["Transform3DOp.Rotate.Z"] = Input { Expression = "(21*(1+2.2*(min(max((time-108)/26,0),1)-1)*(min(max((time-108)/26,0),1)-1)*(min(max((time-108)/26,0),1)-1)+1.2*(min(max((time-108)/26,0),1)-1)*(min(max((time-108)/26,0),1)-1)))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 528 } },
+				},
+			},
+		},
+		HP_Olive_Layar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_OliveKacaM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_OliveDepan = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_front_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 924 } },
+				},
+				L_HP_OliveKaca = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_glass.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 957 } },
+				},
+				HP_OliveKacaM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "L_HP_OliveDepan", Source = "Output", },
+						Foreground = Input { SourceOp = "L_HP_OliveKaca", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 561 } },
+				},
+			},
+		},
+		HP_Olive_Camera_Bar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_OliveBarCapP", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_OliveBarRim = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_rim_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 990 } },
+				},
+				L_HP_OliveBarCap = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1023 } },
+				},
+				HP_OliveBarR0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.090373, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 594 } },
+				},
+				HP_OliveBarR1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.098232, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 627 } },
+				},
+				HP_OliveBarR2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.10609, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 660 } },
+				},
+				HP_OliveBarR3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.113949, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 693 } },
+				},
+				HP_OliveBarR4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.121807, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 726 } },
+				},
+				HP_OliveBarCapP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBarCap", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.129666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 759 } },
+				},
+			},
+		},
+		HP_Olive_HiLight = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_OliveLed_putih", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_OliveLed_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_led_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1056 } },
+				},
+				HP_OliveLed_putih = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveLed_putih", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.408644, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.133666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Expression = "(0.5*(min(max((time-132)/6,0),1)*min(max((time-132)/6,0),1)*(3-2*min(max((time-132)/6,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 792 } },
+				},
+			},
+		},
+		HP_Olive = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_OlivePoros1Xf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_OliveBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_back_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1089 } },
+				},
+				L_HP_OliveFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_frame_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1122 } },
+				},
+				L_HP_OliveSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_l_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1155 } },
+				},
+				L_HP_OliveSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_r_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1188 } },
+				},
+				L_HP_OliveTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_top_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1221 } },
+				},
+				L_HP_OliveBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bottom_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1254 } },
+				},
+				HP_OliveFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "HP_OliveKacaM", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.082515, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 825 } },
+				},
+				HP_OliveBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.082515, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 858 } },
+				},
+				HP_OliveLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 891 } },
+				},
+				HP_OliveLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 924 } },
+				},
+				HP_OliveLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 957 } },
+				},
+				HP_OliveLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 990 } },
+				},
+				HP_OliveLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1023 } },
+				},
+				HP_OliveLyr5 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1056 } },
+				},
+				HP_OliveSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1089 } },
+				},
+				HP_OliveSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1122 } },
+				},
+				HP_OliveTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1155 } },
+				},
+				HP_OliveBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_OliveBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1188 } },
+				},
+				HP_OliveBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_OliveFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_OliveBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_OliveLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_OliveLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_OliveLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_OliveLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_OliveLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_OliveLyr5", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_OliveSideRP", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_OliveSideLP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_OliveTopP", Source = "Output", },
+						SceneInput12 = Input { SourceOp = "HP_OliveBottomP", Source = "Output", },
+						SceneInput13 = Input { SourceOp = "HP_OliveBarR0", Source = "Output", },
+						SceneInput14 = Input { SourceOp = "HP_OliveBarR1", Source = "Output", },
+						SceneInput15 = Input { SourceOp = "HP_OliveBarR2", Source = "Output", },
+						SceneInput16 = Input { SourceOp = "HP_OliveBarR3", Source = "Output", },
+						SceneInput17 = Input { SourceOp = "HP_OliveBarR4", Source = "Output", },
+						SceneInput18 = Input { SourceOp = "HP_OliveBarCapP", Source = "Output", },
+						SceneInput19 = Input { SourceOp = "HP_OliveLed_putih", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1221 } },
+				},
+				HP_OliveGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_OliveBody", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 2.238, },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(180+-16*(min(max((time-112)/26,0),1)*min(max((time-112)/26,0),1)*(3-2*min(max((time-112)/26,0),1))))", },
+						["Transform3DOp.Scale.X"] = Input { Expression = "iif(time<109,0.001,1)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1254 } },
+				},
+				HP_OlivePoros1Xf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_OliveGerakXf", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Expression = "0.111", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(-2.238+(0.018*sin(time*0.055+2.1)))", },
+						["Transform3DOp.Translate.Z"] = Input { Expression = "(-0.9+0.494*(min(max((time-112)/26,0),1)*min(max((time-112)/26,0),1)*(3-2*min(max((time-112)/26,0),1))))", },
+						["Transform3DOp.Rotate.Z"] = Input { Expression = "(-21*(1+2.2*(min(max((time-112)/26,0),1)-1)*(min(max((time-112)/26,0),1)-1)*(min(max((time-112)/26,0),1)-1)+1.2*(min(max((time-112)/26,0),1)-1)*(min(max((time-112)/26,0),1)-1)))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1287 } },
+				},
+			},
+		},
+		HP_Obsidian_Layar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_ObsidianKacaM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_ObsidianDepan = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_front_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1287 } },
+				},
+				L_HP_ObsidianKaca = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_glass.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1320 } },
+				},
+				HP_ObsidianKacaM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "L_HP_ObsidianDepan", Source = "Output", },
+						Foreground = Input { SourceOp = "L_HP_ObsidianKaca", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1320 } },
+				},
+			},
+		},
+		HP_Obsidian_Camera_Bar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_ObsidianBarCapP", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_ObsidianBarRim = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_rim_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1353 } },
+				},
+				L_HP_ObsidianBarCap = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bar_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1386 } },
+				},
+				HP_ObsidianBarR0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.090373, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 0 } },
+				},
+				HP_ObsidianBarR1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.098232, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 33 } },
+				},
+				HP_ObsidianBarR2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.10609, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 66 } },
+				},
+				HP_ObsidianBarR3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.113949, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 99 } },
+				},
+				HP_ObsidianBarR4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBarRim", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.121807, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 132 } },
+				},
+				HP_ObsidianBarCapP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.257367, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.43222, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBarCap", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.129666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 165 } },
+				},
+			},
+		},
+		HP_Obsidian_HiLight = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_ObsidianLed_putih", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_ObsidianLed_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_led_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1419 } },
+				},
+				HP_ObsidianLed_putih = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.314342, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianLed_putih", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.408644, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.116896, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.133666, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Expression = "(0.45*(min(max((time-140)/6,0),1)*min(max((time-140)/6,0),1)*(3-2*min(max((time-140)/6,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 198 } },
+				},
+			},
+		},
+		HP_Obsidian = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_ObsidianGerakXf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_ObsidianBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_back_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1452 } },
+				},
+				L_HP_ObsidianFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_frame_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1485 } },
+				},
+				L_HP_ObsidianSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_l_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1518 } },
+				},
+				L_HP_ObsidianSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_side_r_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1551 } },
+				},
+				L_HP_ObsidianTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_top_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1584 } },
+				},
+				L_HP_ObsidianBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/pv_bottom_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1617 } },
+				},
+				HP_ObsidianFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "HP_ObsidianKacaM", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.082515, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 231 } },
+				},
+				HP_ObsidianBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.412574, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.082515, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 264 } },
+				},
+				HP_ObsidianLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 297 } },
+				},
+				HP_ObsidianLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 330 } },
+				},
+				HP_ObsidianLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 363 } },
+				},
+				HP_ObsidianLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.011788, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 396 } },
+				},
+				HP_ObsidianLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.035363, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 429 } },
+				},
+				HP_ObsidianLyr5 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.411161, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.058939, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 462 } },
+				},
+				HP_ObsidianSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 495 } },
+				},
+				HP_ObsidianSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.632318, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.706287, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 528 } },
+				},
+				HP_ObsidianTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 561 } },
+				},
+				HP_ObsidianBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.044892, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.165029, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_ObsidianBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 594 } },
+				},
+				HP_ObsidianBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_ObsidianFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_ObsidianBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_ObsidianLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_ObsidianLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_ObsidianLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_ObsidianLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_ObsidianLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_ObsidianLyr5", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_ObsidianSideRP", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_ObsidianSideLP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_ObsidianTopP", Source = "Output", },
+						SceneInput12 = Input { SourceOp = "HP_ObsidianBottomP", Source = "Output", },
+						SceneInput13 = Input { SourceOp = "HP_ObsidianBarR0", Source = "Output", },
+						SceneInput14 = Input { SourceOp = "HP_ObsidianBarR1", Source = "Output", },
+						SceneInput15 = Input { SourceOp = "HP_ObsidianBarR2", Source = "Output", },
+						SceneInput16 = Input { SourceOp = "HP_ObsidianBarR3", Source = "Output", },
+						SceneInput17 = Input { SourceOp = "HP_ObsidianBarR4", Source = "Output", },
+						SceneInput18 = Input { SourceOp = "HP_ObsidianBarCapP", Source = "Output", },
+						SceneInput19 = Input { SourceOp = "HP_ObsidianLed_putih", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 627 } },
+				},
+				HP_ObsidianGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_ObsidianBody", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(0.886*(1+1.9*(min(max((time-118)/30,0),1)-1)*(min(max((time-118)/30,0),1)-1)*(min(max((time-118)/30,0),1)-1)+0.9*(min(max((time-118)/30,0),1)-1)*(min(max((time-118)/30,0),1)-1))+(0.018*sin(time*0.055+0.7)))", },
+						["Transform3DOp.Translate.Z"] = Input { Expression = "(-0.9+0.162*(min(max((time-118)/26,0),1)*min(max((time-118)/26,0),1)*(3-2*min(max((time-118)/26,0),1))))", },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(180+8*(min(max((time-118)/26,0),1)*min(max((time-118)/26,0),1)*(3-2*min(max((time-118)/26,0),1))))", },
+						["Transform3DOp.Scale.X"] = Input { Expression = "iif(time<115,0.001,1)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 660 } },
+				},
+			},
+		},
+		Kamera_3D = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Cam", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				Cam = Camera3D {
+					Inputs = {
+						FLength = Input { Value = 35, },
+						AoV = Input { Value = 19.264268, },
+						["Transform3DOp.UseTarget"] = Input { Value = 1, },
+						PerspNearClip = Input { Value = 0.05, },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(-1.92+(3.326)*(min(max((time-0)/172,0),1)*min(max((time-0)/172,0),1)*(3-2*min(max((time-0)/172,0),1)))+(0.014)*(min(max((time-172)/8,0),1)*min(max((time-172)/8,0),1)*(3-2*min(max((time-172)/8,0),1))))", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(2.02+(-1.953)*(min(max((time-0)/172,0),1)*min(max((time-0)/172,0),1)*(3-2*min(max((time-0)/172,0),1)))+(0.003)*(min(max((time-172)/8,0),1)*min(max((time-172)/8,0),1)*(3-2*min(max((time-172)/8,0),1))))", },
+						["Transform3DOp.Translate.Z"] = Input { Expression = "(9.02+(13.54)*(min(max((time-0)/172,0),1)*min(max((time-0)/172,0),1)*(3-2*min(max((time-0)/172,0),1)))+(-0.06)*(min(max((time-172)/8,0),1)*min(max((time-172)/8,0),1)*(3-2*min(max((time-172)/8,0),1))))", },
+						["Transform3DOp.Target.X"] = Input { Expression = "(0.074+(-0.074)*(min(max((time-0)/172,0),1)*min(max((time-0)/172,0),1)*(3-2*min(max((time-0)/172,0),1))))", },
+						["Transform3DOp.Target.Y"] = Input { Expression = "(0.972+(-0.553)*(min(max((time-0)/172,0),1)*min(max((time-0)/172,0),1)*(3-2*min(max((time-0)/172,0),1)))+(0.001)*(min(max((time-172)/8,0),1)*min(max((time-172)/8,0),1)*(3-2*min(max((time-172)/8,0),1))))", },
+						["Transform3DOp.Target.Z"] = Input { Expression = "(0+(-0.295)*(min(max((time-0)/172,0),1)*min(max((time-0)/172,0),1)*(3-2*min(max((time-0)/172,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 693 } },
+				},
+			},
+		},
+		Pantulan_Obsidian = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Pantulan_ObsidianM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 264 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				ObsidianMirror = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_ObsidianGerakXf", Source = "Output", },
+						["Transform3DOp.ScaleLock"] = Input { Value = 0, },
+						["Transform3DOp.Scale.Y"] = Input { Value = -1, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -3.84, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 726 } },
+				},
+				ObsidianReflRScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "ObsidianMirror", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 759 } },
+				},
+				ObsidianReflR = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "ObsidianReflRScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 792 } },
+				},
+				ObsidianReflLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "ObsidianReflR", Source = "Output", },
+						XBlurSize = Input { Value = 5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 825 } },
+				},
+				Pantulan_ObsidianM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Lantai_KilapM", Source = "Output", },
+						Foreground = Input { SourceOp = "ObsidianReflLembut", Source = "Output", },
+						Blend = Input { Value = 0.08, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 858 } },
+				},
+			},
+		},
+		Pantulan_Fog = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Pantulan_FogM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 264 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				FogMirror = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_FogPoros1Xf", Source = "Output", },
+						["Transform3DOp.ScaleLock"] = Input { Value = 0, },
+						["Transform3DOp.Scale.Y"] = Input { Value = -1, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -3.84, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 891 } },
+				},
+				FogReflRScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "FogMirror", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 924 } },
+				},
+				FogReflR = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "FogReflRScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 957 } },
+				},
+				FogReflLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "FogReflR", Source = "Output", },
+						XBlurSize = Input { Value = 5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 990 } },
+				},
+				Pantulan_FogM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Pantulan_ObsidianM", Source = "Output", },
+						Foreground = Input { SourceOp = "FogReflLembut", Source = "Output", },
+						Blend = Input { Value = 0.08, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1023 } },
+				},
+			},
+		},
+		Pantulan_Olive = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Pantulan_OliveM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 264 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				OliveMirror = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_OlivePoros1Xf", Source = "Output", },
+						["Transform3DOp.ScaleLock"] = Input { Value = 0, },
+						["Transform3DOp.Scale.Y"] = Input { Value = -1, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -3.84, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1056 } },
+				},
+				OliveReflRScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "OliveMirror", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1089 } },
+				},
+				OliveReflR = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "OliveReflRScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1122 } },
+				},
+				OliveReflLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "OliveReflR", Source = "Output", },
+						XBlurSize = Input { Value = 5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1155 } },
+				},
+				Pantulan_OliveM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Pantulan_FogM", Source = "Output", },
+						Foreground = Input { SourceOp = "OliveReflLembut", Source = "Output", },
+						Blend = Input { Value = 0.08, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1188 } },
+				},
+			},
+		},
+		Pantulan_Canyon = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Pantulan_CanyonM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 264 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				CanyonMirror = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_CanyonGerakXf", Source = "Output", },
+						["Transform3DOp.ScaleLock"] = Input { Value = 0, },
+						["Transform3DOp.Scale.Y"] = Input { Value = -1, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -3.84, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1221 } },
+				},
+				CanyonReflRScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "CanyonMirror", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1254 } },
+				},
+				CanyonReflR = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "CanyonReflRScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1287 } },
+				},
+				CanyonReflLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "CanyonReflR", Source = "Output", },
+						XBlurSize = Input { Value = 5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 1320 } },
+				},
+				Pantulan_CanyonM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Pantulan_OliveM", Source = "Output", },
+						Foreground = Input { SourceOp = "CanyonReflLembut", Source = "Output", },
+						Blend = Input { Value = 0.08, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 0 } },
+				},
+			},
+		},
+		Render_R3D_Obsidian = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "R3D_ObsidianM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 264 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				R3D_ObsidianScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_ObsidianGerakXf", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 33 } },
+				},
+				R3D_Obsidian = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "R3D_ObsidianScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 66 } },
+				},
+				R3D_ObsidianM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Pantulan_CanyonM", Source = "Output", },
+						Foreground = Input { SourceOp = "R3D_Obsidian", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 99 } },
+				},
+			},
+		},
+		Render_R3D_Fog = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "R3D_FogM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 264 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				R3D_FogScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_FogPoros1Xf", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 132 } },
+				},
+				R3D_Fog = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "R3D_FogScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 165 } },
+				},
+				R3D_FogM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "R3D_ObsidianM", Source = "Output", },
+						Foreground = Input { SourceOp = "R3D_Fog", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 198 } },
+				},
+			},
+		},
+		Render_R3D_Olive = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "R3D_OliveM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 330 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				R3D_OliveScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_OlivePoros1Xf", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 231 } },
+				},
+				R3D_Olive = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "R3D_OliveScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 264 } },
+				},
+				R3D_OliveM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "R3D_FogM", Source = "Output", },
+						Foreground = Input { SourceOp = "R3D_Olive", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 297 } },
+				},
+			},
+		},
+		Render_R3D_Canyon = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "R3D_CanyonM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 330 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				R3D_CanyonScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_CanyonGerakXf", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 330 } },
+				},
+				R3D_Canyon = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "R3D_CanyonScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 363 } },
+				},
+				R3D_CanyonM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "R3D_OliveM", Source = "Output", },
+						Foreground = Input { SourceOp = "R3D_Canyon", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 396 } },
+				},
+			},
+		},
+		Cahaya_HiLight = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Bloom_Obsidian_putihM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 330 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Bloom_Canyon_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_soft_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1650 } },
+				},
+				L_Bloom_Fog_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_soft_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1683 } },
+				},
+				L_Bloom_Olive_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_soft_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1716 } },
+				},
+				L_Bloom_Obsidian_putih = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/hl_soft_putih.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1749 } },
+				},
+				Bloom_Canyon_putihM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "R3D_CanyonM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Bloom_Canyon_putih", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.650613+(-0.0007)*min(max((time-0)/4,0),1)+(-0.002102)*min(max((time-4)/4,0),1)+(-0.005871)*min(max((time-8)/6,0),1)+(-0.005849)*min(max((time-14)/4,0),1)+(-0.0075)*min(max((time-18)/4,0),1)+(-0.01446)*min(max((time-22)/6,0),1)+(-0.018255)*min(max((time-28)/6,0),1)+(-0.02164)*min(max((time-34)/6,0),1)+(-0.024224)*min(max((time-40)/6,0),1)+(-0.059799)*min(max((time-46)/14,0),1)+(-0.02374)*min(max((time-60)/6,0),1)+(-0.014264)*min(max((time-66)/4,0),1)+(-0.012688)*min(max((time-70)/4,0),1)+(-0.015685)*min(max((time-74)/6,0),1)),(0.539145+(0.00117)*min(max((time-0)/4,0),1)+(0.00147)*min(max((time-4)/4,0),1)+(0.002541)*min(max((time-8)/6,0),1)+(0.001768)*min(max((time-14)/4,0),1)+(0.001718)*min(max((time-18)/4,0),1)+(0.002326)*min(max((time-22)/6,0),1)+(0.001888)*min(max((time-28)/6,0),1)+(0.001397)*min(max((time-34)/6,0),1)+(0.000954)*min(max((time-40)/6,0),1)+(0.001239)*min(max((time-46)/14,0),1)+(0.000496)*min(max((time-60)/6,0),1)+(0.000426)*min(max((time-66)/4,0),1)+(0.000536)*min(max((time-70)/4,0),1)+(0.001048)*min(max((time-74)/6,0),1)))", },
+						Size = Input { Expression = "(0.55393+(-0.00802)*min(max((time-0)/10,0),1)+(-0.021664)*min(max((time-10)/10,0),1)+(-0.030584)*min(max((time-20)/10,0),1)+(-0.102086)*min(max((time-30)/30,0),1)+(-0.054677)*min(max((time-60)/20,0),1))", },
+						Blend = Input { Expression = "((0.55*min(max((70-time)/20,0),1))*(1+(-0.318146)*min(max((time-40)/4,0),1)+(-0.52992)*min(max((time-44)/6,0),1)+(-0.151934)*min(max((time-50)/2,0),1)))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 429 } },
+				},
+				Bloom_Fog_putihM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Bloom_Canyon_putihM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Bloom_Fog_putih", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.308364+(0.010484)*min(max((time-128)/4,0),1)+(0.003012)*min(max((time-132)/2,0),1)+(0.008069)*min(max((time-134)/12,0),1)+(0.003715)*min(max((time-146)/8,0),1)+(0.002402)*min(max((time-154)/8,0),1)+(0.001057)*min(max((time-162)/8,0),1)+(-0.000335)*min(max((time-170)/10,0),1)),(0.560864+(0.00146)*min(max((time-128)/4,0),1)+(0.000302)*min(max((time-132)/2,0),1)+(0.000022)*min(max((time-134)/12,0),1)+(-0.000251)*min(max((time-146)/8,0),1)+(-0.000306)*min(max((time-154)/8,0),1)+(-0.000259)*min(max((time-162)/8,0),1)+(-0.000008)*min(max((time-170)/10,0),1)))", },
+						Size = Input { Expression = "(0.182257+(-0.014364)*min(max((time-128)/26,0),1)+(-0.002659)*min(max((time-154)/26,0),1))", },
+						Blend = Input { Expression = "(0.4*(min(max((time-128)/6,0),1)*min(max((time-128)/6,0),1)*(3-2*min(max((time-128)/6,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 462 } },
+				},
+				Bloom_Olive_putihM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Bloom_Fog_putihM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Bloom_Olive_putih", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.836846+(-0.012561)*min(max((time-132)/4,0),1)+(-0.003711)*min(max((time-136)/2,0),1)+(-0.010805)*min(max((time-138)/12,0),1)+(-0.004732)*min(max((time-150)/8,0),1)+(-0.00222)*min(max((time-158)/6,0),1)+(-0.001105)*min(max((time-164)/8,0),1)+(0.000771)*min(max((time-172)/8,0),1)),(0.52801+(0.003063)*min(max((time-132)/4,0),1)+(0.000721)*min(max((time-136)/2,0),1)+(0.001313)*min(max((time-138)/12,0),1)+(0.0007)*min(max((time-150)/8,0),1)+(0.000465)*min(max((time-158)/6,0),1)+(0.000519)*min(max((time-164)/8,0),1)+(0.000567)*min(max((time-172)/8,0),1)))", },
+						Size = Input { Expression = "(0.182466+(-0.011817)*min(max((time-132)/24,0),1)+(-0.00204)*min(max((time-156)/24,0),1))", },
+						Blend = Input { Expression = "(0.4*(min(max((time-132)/6,0),1)*min(max((time-132)/6,0),1)*(3-2*min(max((time-132)/6,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 495 } },
+				},
+				Bloom_Obsidian_putihM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Bloom_Olive_putihM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Bloom_Obsidian_putih", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.582911+(-0.001067)*min(max((time-138)/8,0),1)+(-0.000752)*min(max((time-146)/6,0),1)+(-0.001099)*min(max((time-152)/16,0),1)+(0.000205)*min(max((time-168)/12,0),1)),(0.668403+(-0.004711)*min(max((time-138)/8,0),1)+(-0.001896)*min(max((time-146)/6,0),1)+(-0.003028)*min(max((time-152)/16,0),1)+(-0.000539)*min(max((time-168)/12,0),1)))", },
+						Size = Input { Expression = "(0.17427+(-0.009018)*min(max((time-138)/22,0),1)+(-0.000941)*min(max((time-160)/20,0),1))", },
+						Blend = Input { Expression = "(0.4*(min(max((time-138)/6,0),1)*min(max((time-138)/6,0),1)*(3-2*min(max((time-138)/6,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 528 } },
+				},
+			},
+		},
+		Rim_Light = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Rim_BarM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 330 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Rim_Bar = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/rim_garis.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1782 } },
+				},
+				Rim_BarM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Bloom_Obsidian_putihM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Rim_Bar", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point(((349.868822+(370.425641)*(min(max((time-6)/34,0),1)*min(max((time-6)/34,0),1)*(3-2*min(max((time-6)/34,0),1))))/1080),(1-(788.820425+(-24.275556)*(min(max((time-6)/34,0),1)*min(max((time-6)/34,0),1)*(3-2*min(max((time-6)/34,0),1))))/1920))", },
+						Size = Input { Value = 0.7, },
+						Blend = Input { Expression = "(0.9*min(max((time-6)/4,0),1)*min(max((46-time)/6,0),1))", },
+						Angle = Input { Value = 3.749473, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 561 } },
+				},
+			},
+		},
+		Kabut_Asap = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Kabut_AsapM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 330 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Kabut_Asap = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/plates/kabut/f_0000.jpg",
+							FormatID = "JpegFormat",
+							StartFrame = 0,
+							Length = 180,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 179,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 66 } },
+				},
+				Kabut_AsapAtur = BrightnessContrast {
+					Inputs = {
+						Input = Input { SourceOp = "L_Kabut_Asap", Source = "Output", },
+						Gain = Input { Value = 0.45, },
+						Saturation = Input { Value = 0.3, },
+						Gamma = Input { Value = 1, },
+						Contrast = Input { Value = 0, },
+						Brightness = Input { Value = 0, },
+						Lift = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 594 } },
+				},
+				Kabut_AsapLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "Kabut_AsapAtur", Source = "Output", },
+						XBlurSize = Input { Value = 2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 627 } },
+				},
+				Kabut_AsapM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Rim_BarM", Source = "Output", },
+						Foreground = Input { SourceOp = "Kabut_AsapLembut", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.5+0*min(time/179,1)),(0.5+0.012*min(time/179,1)))", },
+						Size = Input { Expression = "(1.5*(1+0.04*min(time/179,1)))", },
+						Blend = Input { Value = 0.22, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 660 } },
+				},
+			},
+		},
+		Debu_Melayang = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Debu_MelayangM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 330 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Debu_Melayang = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/plates/debu/f_0000.jpg",
+							FormatID = "JpegFormat",
+							StartFrame = 0,
+							Length = 180,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 179,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 99 } },
+				},
+				Debu_MelayangAtur = BrightnessContrast {
+					Inputs = {
+						Input = Input { SourceOp = "L_Debu_Melayang", Source = "Output", },
+						Gain = Input { Value = 0.9, },
+						Saturation = Input { Value = 0.6, },
+						Gamma = Input { Value = 1, },
+						Contrast = Input { Value = 0, },
+						Brightness = Input { Value = 0, },
+						Lift = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 693 } },
+				},
+				Debu_MelayangLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "Debu_MelayangAtur", Source = "Output", },
+						XBlurSize = Input { Value = 1.2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 726 } },
+				},
+				Debu_MelayangM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Kabut_AsapM", Source = "Output", },
+						Foreground = Input { SourceOp = "Debu_MelayangLembut", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.5+0*min(time/179,1)),(0.5+0*min(time/179,1)))", },
+						Size = Input { Expression = "(1.5*(1+0.03*min(time/179,1)))", },
+						Blend = Input { Value = 0.32, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 759 } },
+				},
+			},
+		},
+		Vignet = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "VignetM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 396 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Vignet = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/vig.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1815 } },
+				},
+				VignetM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Debu_MelayangM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Vignet", Source = "Output", },
+						Blend = Input { Expression = "0.8", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 792 } },
+				},
+			},
+		},
+		Judul_Google = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Judul_GoogleM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 396 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Judul_Google = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/judul_google_xl.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1848 } },
+				},
+				Judul_GoogleM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "VignetM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Judul_Google", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.5+0*(1-(min(max((time-126)/10,0),1)*min(max((time-126)/10,0),1)*(3-2*min(max((time-126)/10,0),1))))),(0.860417+-0.008*(1-(min(max((time-126)/10,0),1)*min(max((time-126)/10,0),1)*(3-2*min(max((time-126)/10,0),1))))))", },
+						Size = Input { Value = 1, },
+						Blend = Input { Expression = "(1*(min(max((time-126)/10,0),1)*min(max((time-126)/10,0),1)*(3-2*min(max((time-126)/10,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 825 } },
+				},
+			},
+		},
+		Judul_Pixel = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Judul_PixelM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 396 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Judul_Pixel = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/judul_px11xl.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1881 } },
+				},
+				Judul_PixelM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Judul_GoogleM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Judul_Pixel", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.5+0*(1-(min(max((time-131)/12,0),1)*min(max((time-131)/12,0),1)*(3-2*min(max((time-131)/12,0),1))))),(0.816667+-0.01*(1-(min(max((time-131)/12,0),1)*min(max((time-131)/12,0),1)*(3-2*min(max((time-131)/12,0),1))))))", },
+						Size = Input { Value = 1, },
+						Blend = Input { Expression = "(1*(min(max((time-131)/12,0),1)*min(max((time-131)/12,0),1)*(3-2*min(max((time-131)/12,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 858 } },
+				},
+			},
+		},
+		Chip_Warna = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Chip_ObsidianM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 396 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Chip_Canyon = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/chipx_canyon.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1914 } },
+				},
+				L_Chip_Fog = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/chipx_fog.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1947 } },
+				},
+				L_Chip_Olive = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/chipx_olive.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1980 } },
+				},
+				L_Chip_Obsidian = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/chipx_obsidian.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 2013 } },
+				},
+				Chip_CanyonM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Judul_PixelM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Chip_Canyon", Source = "Output", },
+						Center = Input { Value = { 0.268786, 0.766667 }, },
+						Size = Input { Expression = "(1*iif(time<142,0,1-exp(-(time-142)/2.666667)*cos((time-142)*0.55)))", },
+						Blend = Input { Expression = "iif(time>=142,1,0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 891 } },
+				},
+				Chip_FogM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Chip_CanyonM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Chip_Fog", Source = "Output", },
+						Center = Input { Value = { 0.421195, 0.766667 }, },
+						Size = Input { Expression = "(1*iif(time<146,0,1-exp(-(time-146)/2.666667)*cos((time-146)*0.55)))", },
+						Blend = Input { Expression = "iif(time>=146,1,0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 924 } },
+				},
+				Chip_OliveM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Chip_FogM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Chip_Olive", Source = "Output", },
+						Center = Input { Value = { 0.550561, 0.766667 }, },
+						Size = Input { Expression = "(1*iif(time<150,0,1-exp(-(time-150)/2.666667)*cos((time-150)*0.55)))", },
+						Blend = Input { Expression = "iif(time>=150,1,0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 957 } },
+				},
+				Chip_ObsidianM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Chip_OliveM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Chip_Obsidian", Source = "Output", },
+						Center = Input { Value = { 0.722396, 0.766667 }, },
+						Size = Input { Expression = "(1*iif(time<154,0,1-exp(-(time-154)/2.666667)*cos((time-154)*0.55)))", },
+						Blend = Input { Expression = "iif(time>=154,1,0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 990 } },
+				},
+			},
+		},
+		Muncul_Dari_Gelap = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Muncul_Dari_GelapM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 396 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				Muncul_Dari_GelapBg = Background {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						TopLeftRed = Input { Value = 0, },
+						TopLeftGreen = Input { Value = 0, },
+						TopLeftBlue = Input { Value = 0, },
+						TopLeftAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 1023 } },
+				},
+				Muncul_Dari_GelapM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Chip_ObsidianM", Source = "Output", },
+						Foreground = Input { SourceOp = "Muncul_Dari_GelapBg", Source = "Output", },
+						Blend = Input { Expression = "(1-(min(max((time-0)/8,0),1)*min(max((time-0)/8,0),1)*(3-2*min(max((time-0)/8,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 1056 } },
+				},
+			},
+		},
+		Layar_Hitam_Akhir = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "EndBlackM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 396 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				EndBlack = Background {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 179, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						TopLeftRed = Input { Value = 0, },
+						TopLeftGreen = Input { Value = 0, },
+						TopLeftBlue = Input { Value = 0, },
+						TopLeftAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 1089 } },
+				},
+				EndBlackM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Muncul_Dari_GelapM", Source = "Output", },
+						Foreground = Input { SourceOp = "EndBlack", Source = "Output", },
+						Blend = Input { Expression = "iif(time>=180,1,0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 1122 } },
+				},
+			},
+		},
+		Latar_Panggung = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 462 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Latar = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Pixel 11 Pro XL/tex/bg_gelap.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 179,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 179
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 179, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 0 } },
+				},
+			},
+		},
+		MediaOut1 = MediaOut {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input { SourceOp = "EndBlackM", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 550, 0 } },
+		},
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			FrameFormat = {
+				Width = 1080,
+				Height = 1920,
+				Rate = 30,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 179
+			},
+		}
+	},
+}

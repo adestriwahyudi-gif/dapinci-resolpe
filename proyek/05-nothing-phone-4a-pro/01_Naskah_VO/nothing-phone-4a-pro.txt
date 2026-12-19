@@ -1,0 +1,96 @@
+Naskah Konten: Nothing Phone (4a) Pro (seri HP unik)
+
+Ringkasan riset
+Nothing Phone (4a) Pro adalah HP kelas menengah dari Nothing (London) dengan Glyph Matrix, yaitu 137 lampu mini-LED di punggung yang bisa menampilkan jam, baterai, timer, fase bulan, sampai gambar yang diatur sendiri. Ini HP Nothing pertama dengan bodi aluminium utuh (unibody). Diumumkan 5 Maret 2026 dan dijual mulai akhir Maret 2026 seharga US$499 (8/128 GB). Di India harganya ₹39.999, setara sekitar Rp7,4 juta menurut detikINET. Belum ada kabar resmi dijual di Indonesia.
+
+Spesifikasi
+Rilis & harga: diumumkan 5 Mar 2026, dijual 19-27 Mar 2026. 8/128 GB US$499 / £499 / €479 (India ₹39.999, sekitar Rp7,4 juta versi detikINET), 8/256 GB khusus India ₹42.999, 12/256 GB US$599 / £549 / €549. Belum dijual resmi di Indonesia
+Layar: 6,83" AMOLED 2800 x 1260, 144 Hz, 10-bit, HDR10+, klaim puncak 5.000 nits (terukur sekitar 1.600 nits oleh Notebookcheck), Gorilla Glass 7i
+Chipset: Snapdragon 7 Gen 4, AnTuTu v11 1.469.717 (GSMArena), vapor chamber 5.300 mm2
+RAM / Memori: 8/128, 8/256 (India), 12/256 GB UFS 3.1, tanpa microSD
+Kamera belakang: 50 MP utama OIS, 50 MP telefoto periskop zoom optik 3,5x OIS (zoom hybrid sampai 140x), 8 MP ultrawide. Video maksimal 4K 30fps
+Kamera depan: 32 MP
+Baterai & charging: 5.080 mAh (versi India 5.400 mAh), kabel 50 W (GSMArena: 39% dalam 15 menit, 68% dalam 30 menit, penuh 1 jam 1 menit), tanpa cas nirkabel
+OS & update: Android 16 (Nothing OS 4.1), 3 update Android dan 6 tahun update keamanan
+Konektivitas: 5G, NFC, eSIM, USB-C 2.0, Wi-Fi 6/6E (sumber berbeda)
+Ketahanan: IP65 (aman di air 25 cm selama 20 menit), bodi aluminium utuh, Gorilla Glass 7i belakang
+Dimensi & bobot: 163,66 x 76,62 x 7,95 mm, 210 g
+Lainnya: Glyph Matrix 137 mini-LED dengan terang sampai 3.000 nits dan 4 tingkat kecerahan, Glyph Toys (jam, baterai, posisi matahari, fase bulan, timer), aturan kustom (misal gambar hati untuk pesan pasangan), Flip to Glyph (ditelungkupkan jadi senyap), Essential Key
+
+Keunggulan
+- Lampu punggung yang bisa diatur sendiri, tidak ada di HP lain sekelasnya.
+- Bodi aluminium utuh, tipis 7,95 mm.
+- Performa stabil (Notebookcheck: 97,7% di tes ketahanan) dan bodi cuma hangat (GSMArena).
+- Periskop 3,5x lebih detail dari zoom 5x Pixel 10 di tes Tom's Guide.
+- Baterai tahan 24 jam di tes Engadget, cas penuh sekitar 1 jam.
+
+Kekurangan
+- Cuma IP65 dan tanpa cas nirkabel.
+- Zoom 140x hampir tidak terpakai (Engadget), video jadi titik lemah.
+- Terang layar jauh di bawah klaim 5.000 nits.
+- Update Android cuma 3 kali, USB 2.0.
+- Performa di bawah Pixel 10a dan iPhone 17e menurut Tom's Guide.
+- Belum dijual resmi di Indonesia.
+
+Pesaing
+- Google Pixel 10a dan iPhone 17e: dibandingkan Tom's Guide, performa 4a Pro masih di bawah keduanya.
+- Nothing Phone (4a) biasa: lebih murah (£349 / €349), tanpa Glyph Matrix (pakai Glyph Bar).
+
+Benang merah: HP kelas menengah yang punggungnya bisa "ngomong" lewat lampu.
+
+Catatan:
+- Hasil tes cas berbeda antar reviewer (GSMArena 68% dalam 30 menit, Tom's Guide 52%, TechRadar 47%).
+- Rating IP: TechRadar, Engadget, Notebookcheck, GSMArena, dan detikINET menyebut IP65; 9to5Google menyebut IP68.
+
+
+HOOK (pilih satu, tanpa nama produk)
+- A (keunggulan): "Punggung HP ini punya 137 lampu kecil yang bisa jadi jam, timer, sampai gambar hati."
+- B (kekurangan): "HP ini katanya bisa zoom 140 kali, tapi kata reviewer, hasilnya hampir nggak kepakai."
+- C (hal menarik): "Lampu di punggung HP ini terangnya 3.000 nits, sampai bikin orang di sebelahnya silau."
+
+INTI KONTEN (61-94 karakter per bagian, tanpa nama produk)
+1. Di punggungnya ada 137 lampu LED mini yang bisa nampilin gambar dan angka.
+2. Lampunya bisa jadi jam, indikator baterai, timer, sampai nunjukin fase bulan.
+3. Bisa diatur sendiri, misalnya muncul gambar hati tiap ada pesan dari pacar.
+4. HP ditelungkupkan, langsung masuk mode senyap, notifikasi cukup lewat lampu.
+5. Bodinya aluminium utuh, tebalnya cuma 7,95 milimeter, beratnya 210 gram.
+6. Layarnya 6,83 inci 144Hz, dengan prosesor Snapdragon 7 Gen 4.
+7. Dites berat terus-terusan, performanya tetap stabil di atas 97 persen dan bodinya cuma hangat.
+8. Kamera zoom periskop 50MP, zoom optik 3,5 kali, dan bisa ditarik sampai 140 kali.
+9. Di tes Tom's Guide, zoom 3,5 kalinya lebih detail dari zoom 5 kali Pixel 10.
+10. Baterai 5.080 mAh, di tes Engadget tahan 24 jam, dan dicas penuh sekitar 1 jam.
+11. Kurangnya: zoom 140 kali hasilnya hampir nggak kepakai, dan nggak bisa cas nirkabel.
+12. Klaim terang layarnya 5.000 nits, tapi pas diukur cuma sekitar 1.600 nits.
+13. Tahan airnya cuma IP65, aman di air 25 cm selama 20 menit, bukan buat diajak berenang.
+14. Harganya mulai 499 dolar, versi India setara sekitar 7,4 juta rupiah.
+
+DURASI (pilih satu; perkiraan durasi bagian Inti, total dengan Hook, Penutup, dan CTA sekitar 15-25 detik lebih panjang)
+- D (±15 detik): bagian 1, 2, 14
+- E (±30 detik): bagian 1, 2, 3, 5, 10, 14
+- F (±60 detik): bagian 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14
+Bagian 11 adalah cadangan.
+
+PENUTUP (pilih satu)
+- G: "Ini Nothing Phone (4a) Pro, HP kelas menengah dari Nothing, merek asal London."
+- H: "Namanya Nothing Phone (4a) Pro, rilis Maret 2026. Ini HP Nothing pertama dengan bodi aluminium utuh, tapi belum dijual resmi di Indonesia."
+
+CTA (pilih satu)
+- I (pertanyaan): "Kalau lampunya bisa kamu atur, gambar apa yang bakal kamu pasang?"
+- J (pertanyaan): "Menurut kalian, hiasan cahaya begini berguna atau sekadar buat pamer?"
+- K (looping ke Hook A): "Dan semua itu cuma bisa kejadian karena..."
+- L (looping ke Hook C): "Makanya hati-hati, soalnya..."
+- M (konyol): "Satu reviewer sampai bikin gambar kucing tiap ada chat yang nyebut nama kucingnya."
+- N (konyol): "Kata reviewer, kamera depannya sempat bikin dia mirip Drakula di film lama."
+
+Pilihan final adez (4 Desember 2026): B, F, H, K
+
+Sumber
+- 9to5Google (spesifikasi dan harga): https://9to5google.com/2026/03/05/nothing-phone-4a-specs-price-release-date/
+- detikINET: https://inet.detik.com/consumer/d-8386542/nothing-phone-4a-dan-4a-pro-rilis-glyph-baru-kamera-zoom-140x
+- GSMArena tes lab: https://m.gsmarena.com/nothing_phone_4a_pro-review-2949p3.php
+- GSMArena performa: https://m.gsmarena.com/nothing_phone_4a_pro-review-2949p4.php
+- GSMArena kesimpulan: https://m.gsmarena.com/nothing_phone_4a_pro-review-2949p6.php
+- TechRadar: https://www.techradar.com/phones/nothing-phones/nothing-phone-4a-pro-review
+- Engadget: https://engadget.com/mobile/smartphones/nothing-phone-4a-pro-review-glyph-matrix-130042005.html
+- Notebookcheck: https://notebookcheck.net/Hidden-gem-with-outstanding-design-Nothing-Phone-4a-Pro-review.1291726.0.html
+- Tom's Guide: https://www.tomsguide.com/phones/android-phones/nothing-phone-4a-pro-review-a-solid-sub-usd500-phone-let-down-by-its-altered-looks

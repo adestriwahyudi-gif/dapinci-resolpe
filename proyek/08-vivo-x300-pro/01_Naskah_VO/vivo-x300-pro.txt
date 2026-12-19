@@ -1,0 +1,96 @@
+Naskah Konten: vivo X300 Pro + lensa tele Zeiss (seri HP unik)
+
+Ringkasan riset
+vivo X300 Pro adalah HP kamera dari vivo yang lensanya digarap bareng Zeiss dari Jerman. Keunikannya ada di Telephoto Extender Kit: lensa tambahan Zeiss 2,35x yang dipasang di depan kamera periskop, sehingga jarak 85 mm jadi 200 mm secara optik, ditambah grip ala kamera buatan PGYTECH. Rilis di China 13 Oktober 2025 dan resmi dijual di Indonesia 20 November 2025 seharga Rp18.999.000 (16/512 GB). Lensa tambahannya Rp2.999.000 dan grip-nya Rp1.599.000 (detikINET), jadi satu set lengkap sekitar Rp23,6 juta.
+
+Spesifikasi
+Rilis & harga: China 13 Okt 2025, Indonesia 20 Nov 2025. 16/512 GB Rp18.999.000. Zeiss 2,35x Telephoto Extender Kit Rp2.999.000, PGYTECH Imaging Grip Kit Rp1.599.000 (detikINET)
+Layar: 6,78" LTPO AMOLED 2800 x 1260, 1-120 Hz, puncak 4.500 nits
+Chipset: MediaTek Dimensity 9500 (3 nm) + chip foto vivo VS1
+RAM / Memori: 16 GB + 512 GB (versi Indonesia), tanpa microSD
+Kamera belakang: 50 MP utama Zeiss (Sony LYT-828 1/1,28", OIS), 50 MP ultrawide, 200 MP telefoto periskop APO 3,7x (85 mm, OIS). Video sampai 4K 120fps di kamera utama dan tele, 8K 30fps
+Kamera depan: 50 MP
+Baterai & charging: 6.510 mAh, kabel 90 W (penuh 31 menit di tes PhoneArena), nirkabel 40 W
+OS & update: Android 16 (OriginOS 6), 4 tahun update Android
+Ketahanan: IP68 dan IP69
+Dimensi & bobot: 161,98 x 75,48 x 7,99 mm, 226 g
+Lainnya: Telephoto Extender Kit Zeiss 2,35x mengubah 85 mm jadi 200 mm optik (hybrid 400, 800, sampai 1.600 mm), ring filter 62 mm. Grip PGYTECH punya tombol jepret 2 tahap, tuas zoom, tombol video, baterai 2.300 mAh, dan ulir tripod
+
+Keunggulan
+- Skor zoom tertinggi di tes PhoneArena.
+- Bisa "berubah" jadi kamera dengan lensa tambahan dan grip.
+- Cas 90 W penuh 31 menit (PhoneArena).
+- Tahan air dan debu IP68 dan IP69.
+- Layar terang sampai 4.500 nits.
+
+Kekurangan
+- Aksesorinya mahal, lensa dan grip totalnya sekitar Rp4,6 juta.
+- Performa gampang turun saat panas (throttling berat di tes GSMArena).
+- Video malam kurang bagus.
+- Zoom hybrid sampai 1.600 mm hasilnya kebablasan.
+- Update Android cuma 4 tahun.
+- Versi Eropa baterainya lebih kecil.
+
+Pesaing
+- Kamera mirrorless: menurut PetaPixel, harga paket lensanya (di Eropa) sudah mendekati kamera mirrorless yang bagus.
+- vivo X300 biasa (Rp14.999.000): juga bisa dipasangi lensa tambahan, tapi casingnya tanpa grip.
+
+Benang merah: HP yang bisa berubah jadi kamera tele beneran, asal siap keluar uang tambahan.
+
+Catatan:
+- Zoom optik kamera periskop: sebagian besar sumber menyebut 3,7x, GSMArena menulis 3,5x.
+- Harga aksesori: detikINET menulis lensa Rp2.999.000 dan grip Rp1.599.000 terpisah, sedangkan Gizmologi menyebut Rp2.999.000 sudah termasuk casing dan grip.
+- Hook C berasal dari PetaPixel: reviewer-nya bisa melihat orang di dalam gedung yang jauh dari Victoria Peak (Hong Kong) dan dari Toronto.
+- Bagian 11 berasal dari pengalaman pribadi reviewer Android Central (HP-nya dilempar anak dua tahun sekitar enam kali), bukan tes resmi.
+
+
+HOOK (pilih satu, tanpa nama produk)
+- A (keunggulan): "HP ini bisa dipasangi lensa tambahan, dan zoom-nya langsung lompat jadi 200mm kayak kamera profesional."
+- B (kekurangan): "Kameranya juara, tapi buat dapat lensa tambahannya kamu harus keluar 3 juta lagi."
+- C (hal menarik): "Pakai HP ini dari atas bukit, reviewer bisa lihat orang di dalam gedung yang jauh banget."
+
+INTI KONTEN (56-100 karakter per bagian, tanpa nama produk)
+1. Kamera zoom-nya 200MP, dan bisa dipasangi lensa tambahan kayak kamera profesional.
+2. Pasang lensanya, jarak zoom 85mm langsung jadi 200mm secara optik.
+3. Ada grip tambahan dengan tombol jepret dua tahap, rasanya kayak pegang kamera beneran.
+4. Grip-nya punya baterai sendiri 2.300 mAh, plus lubang tripod di bagian bawah.
+5. Di tes PhoneArena, skor zoom-nya paling tinggi dari semua HP yang pernah mereka uji.
+6. Kamera utamanya 50MP, kamera sudut lebarnya 50MP, kamera depannya juga 50MP.
+7. Bisa rekam video 4K 120fps, baik pakai kamera utama maupun kamera zoom.
+8. Baterainya 6.510 mAh, dicas 90 watt penuh cuma 31 menit di tes PhoneArena.
+9. Tahan air dan debu IP68 plus IP69, jadi aman kena semprotan air bertekanan.
+10. Otaknya Dimensity 9500 dengan RAM 16GB dan memori 512GB.
+11. Kata reviewer Android Central, HP ini dilempar anak dua tahun sekitar 6 kali dan kacanya tetap aman.
+12. Kurangnya: zoom sampai 1.600mm hasilnya kebablasan, dan performanya gampang turun saat panas.
+13. Update Android-nya cuma dijanjikan 4 tahun, kalah dari pesaing yang kasih 7 tahun.
+14. Harga HP-nya Rp18.999.000, lensa tambahannya Rp2.999.000, dan grip-nya Rp1.599.000.
+
+DURASI (pilih satu; perkiraan durasi bagian Inti, total dengan Hook, Penutup, dan CTA sekitar 15-25 detik lebih panjang)
+- D (±15 detik): bagian 1, 2, 14
+- E (±30 detik): bagian 1, 2, 3, 5, 8, 14
+- F (±60 detik): bagian 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14
+Bagian 10 adalah cadangan.
+
+PENUTUP (pilih satu)
+- G: "Ini vivo X300 Pro, HP kamera dari vivo yang lensanya digarap bareng Zeiss dari Jerman."
+- H: "Namanya vivo X300 Pro dengan Telephoto Extender Kit dari Zeiss, resmi dijual di Indonesia sejak 20 November 2025."
+
+CTA (pilih satu)
+- I (pertanyaan): "Kalau kamu punya ini, objek pertama yang mau kamu potret dari jauh apa?"
+- J (pertanyaan): "Menurut kalian, masih perlu beli kamera mirrorless kalau ponsel sudah begini?"
+- K (looping ke Hook A): "Dan semua itu dimulai dari satu aksesori kecil, karena..."
+- L (looping ke Hook C): "Makanya hati-hati kalau ada yang ngarahin ponsel ini ke jendela kamu, soalnya..."
+- M (konyol): "Satu-satunya masalah: tetangga bakal curiga kamu lagi ngintip."
+- N (konyol): "Lucunya, harga satu set lengkapnya sudah hampir nyamain kamera beneran."
+
+Pilihan final adez (4 Desember 2026): C, F, H, N
+
+Sumber
+- detikINET (harga Indonesia): https://inet.detik.com/consumer/d-8220145/vivo-x300-x300-pro-rilis-spesifikasi-promo-dan-harga-di-indonesia
+- Gizmologi (kit fotografi): https://gizmologi.id/gadget/smartphone/photography-kit-vivo-x300/
+- GSMArena hands-on kit: https://m.gsmarena.com/vivo_x300_pro_photographer_kit_with_telephoto_extender_handson-amp-69912.php
+- GSMArena tes lensa: https://m.gsmarena.com/vivo_x300_pro-review-2896p6.php
+- GSMArena kesimpulan: https://m.gsmarena.com/vivo_x300_pro-review-2896p7.php
+- PetaPixel: https://petapixel.com/2025/10/31/vivo-x300-pro-review-an-outstanding-camera-that-happens-to-be-a-phone
+- Android Central: https://www.androidcentral.com/phones/vivo/vivo-x300-pro-review
+- PhoneArena: https://www.phonearena.com/reviews/vivo-x300-pro-review_id7747

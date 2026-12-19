@@ -1,0 +1,40 @@
+Lisensi audio - Nokia 9 PureView
+BGM A-F: Pixabay Content License (bebas komersial, tanpa atribusi wajib, tanpa YouTube Content ID saat dicek 2026-12-02).
+Lainnya: Freesound, Creative Commons 0 (domain publik).
+
+bgm/bgm_A_sci_fi_mystery_NoodlezStudios.mp3  <-  https://cdn.pixabay.com/audio/2023/06/14/audio_d6671a3bed.mp3
+bgm/bgm_B_the_mystery_Always_Infinite.mp3  <-  https://cdn.pixabay.com/audio/2025/02/22/audio_ae49a7391d.mp3
+bgm/bgm_C_scientific_mystery_UniqueCreativeAudio.mp3  <-  https://cdn.pixabay.com/audio/2023/11/06/audio_bb5fbd74a2.mp3
+bgm/bgm_D_technology_Pumpupthemind.mp3  <-  https://cdn.pixabay.com/audio/2026/09/30/audio_e8baaf124e.mp3
+bgm/bgm_E_scifi_mood_timeflow_RibhavAgrawal.mp3  <-  https://cdn.pixabay.com/audio/2024/03/04/audio_a12e77e9bb.mp3
+bgm/bgm_F_hexa_Composiia.mp3  <-  https://cdn.pixabay.com/audio/2024/02/09/audio_08e841a7a7.mp3
+bgm/tegang_1_dark_piano_tension.mp3  <-  https://cdn.freesound.org/previews/231/231562_525427-hq.mp3
+bgm/tegang_2_suspense_motif.mp3  <-  https://cdn.freesound.org/previews/250/250542_208303-hq.mp3
+bgm/tegang_3_action_loop_dark.mp3  <-  https://cdn.freesound.org/previews/155/155139_2098884-hq.mp3
+sfx/whoosh_1_swoosh.mp3  <-  https://cdn.freesound.org/previews/264/264777_2620659-hq.mp3
+sfx/whoosh_2_quick.mp3  <-  https://cdn.freesound.org/previews/683/683101_6253486-hq.mp3
+sfx/whoosh_3_short.mp3  <-  https://cdn.freesound.org/previews/60/60013_71257-hq.mp3
+sfx/shutter_1_hp.mp3  <-  https://cdn.freesound.org/previews/431/431588_2339776-hq.mp3
+sfx/shutter_2_flash.mp3  <-  https://cdn.freesound.org/previews/353/353044_5222728-hq.mp3
+sfx/shutter_3_dslr.mp3  <-  https://cdn.freesound.org/previews/157/157812_96299-hq.mp3
+sfx/ding_1_correct.mp3  <-  https://cdn.freesound.org/previews/335/335908_5865517-hq.mp3
+sfx/ding_2_idea.mp3  <-  https://cdn.freesound.org/previews/407/407258_7941603-hq.mp3
+sfx/error_1_buzzer.mp3  <-  https://cdn.freesound.org/previews/493/493163_9159316-hq.mp3
+sfx/error_2_incorrect.mp3  <-  https://cdn.freesound.org/previews/700/700641_12713722-hq.mp3
+sfx/error_3_denied.mp3  <-  https://cdn.freesound.org/previews/419/419023_215268-hq.mp3
+sfx/riser_1_short.mp3  <-  https://cdn.freesound.org/previews/685/685256_12265588-hq.mp3
+sfx/riser_2_impact.mp3  <-  https://cdn.freesound.org/previews/244/244249_3986112-hq.mp3
+sfx/impact_1_cinematic.mp3  <-  https://cdn.freesound.org/previews/177/177242_3277771-hq.mp3
+sfx/impact_2_bass_boom.mp3  <-  https://cdn.freesound.org/previews/268/268084_3812550-hq.mp3
+sfx/reveal_1_shine_chime.mp3  <-  https://cdn.freesound.org/previews/879/879797_19512113-hq.mp3
+sfx/reveal_2_gem_sparkle.mp3  <-  https://cdn.freesound.org/previews/878/878614_19512113-hq.mp3
+sfx/tick_1_clock.mp3  <-  https://cdn.freesound.org/previews/130/130388_2037384-hq.mp3
+sfx/tick_2_clock.mp3  <-  https://cdn.freesound.org/previews/450/450509_8322461-hq.mp3
+sfx/cash_1_cha_ching.mp3  <-  https://cdn.freesound.org/previews/351/351304_96253-hq.mp3
+sfx/cash_2_register.mp3  <-  https://cdn.freesound.org/previews/209/209578_2558531-hq.mp3
+sfx/stamp_1.mp3  <-  https://cdn.freesound.org/previews/362/362624_3165091-hq.mp3
+sfx/pop_1.mp3  <-  https://cdn.freesound.org/previews/202/202230_3725006-hq.mp3
+sfx/ui_1_click.mp3  <-  https://cdn.freesound.org/previews/253/253168_4404552-hq.mp3
+sfx/ui_2_scifi.mp3  <-  https://cdn.freesound.org/previews/367/367997_6512973-hq.mp3
+sfx/glitch_1_tv.mp3  <-  https://cdn.freesound.org/previews/534/534695_10716653-hq.mp3
+sfx/zoom_1_dramatic_camera.mp3  <-  https://cdn.freesound.org/previews/371/371882_4641400-hq.mp3

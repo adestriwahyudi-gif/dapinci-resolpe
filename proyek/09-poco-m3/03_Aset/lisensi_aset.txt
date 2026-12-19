@@ -1,0 +1,230 @@
+DAFTAR ASET & LISENSI - Poco M3
+============================================================
+
+Semua aset pihak ketiga di video ini boleh dipakai di YouTube, KECUALI catatan suara AI di bawah:
+VO dan nyanyian Andra dibuat dengan paket GRATIS ElevenLabs = tanpa lisensi komersial, dan judul video WAJIB memuat "elevenlabs.io".
+Kalau channel dimonetisasi, pakai paket berbayar ElevenLabs (mis. Starter) supaya boleh komersial.
+Aset dengan lisensi yang MEWAJIBKAN atribusi ditandai [ATRIBUSI] - cantumkan di deskripsi video.
+
+SUARA AI (VO DAN NYANYIAN)
+------------------------------------------------------------
+- [ATRIBUSI] 01_Naskah_VO/vo_final_poco.wav (narasi, 74,5 detik)
+  asal   : ElevenLabs_2026-12-05T07_19_53__s50_sim75_v4.mp3 (disimpan adez), diedit: tempo 1,15x + jeda komedi (vo_edit_poco.py)
+  suara  : "Andra - Indonesian Gaming Narrator" (Voice Library ElevenLabs), model Eleven v4, stability 0.5, similarity 0.75
+  sumber : ElevenLabs Text to Speech  https://elevenlabs.io
+  lisensi: paket Free ElevenLabs - non-komersial, wajib atribusi: judul video memuat "elevenlabs.io"
+  dipakai: seluruh narasi adegan 01-15
+- [ATRIBUSI] 04_Edit/audio/poco/lagu_andra.wav (nyanyian "Kutunggu kau... sampai penuuuh... hu-uuu...")
+  sumber : ElevenLabs Text to Speech (tag [sings]), suara Andra; lirik buatan sendiri, bukan lagu yang sudah ada
+  lisensi: sama seperti VO (paket Free ElevenLabs)
+  dipakai: adegan 11, setelah "baru penuh"
+
+FOTO (tampil di video)
+------------------------------------------------------------
+- foto/olah/ac_split_crop.jpg
+  judul  : "Кондиционер.jpg" - Kantikkantemirgonov
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80.jpg
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 09 dan 14 (AC yang dinyalakan lewat infra merah); dipotong, tanda air kamera dibuang
+- foto/olah/remote_ac_anon.png
+  judul  : "Mitsubishi Mini-Split Remote.jpg" - Devious surfer
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Mitsubishi_Mini-Split_Remote.jpg
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 02 (syarat ketiga); logo merek dihapus (inpaint), dipotong dari latar
+- foto/olah/hp_lama_anon_layar_mati.png
+  judul  : "Sony Ericsson Xperia Neo V in white.jpg" - Imageuploader2614
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_Neo_V_in_white.jpg
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 03-04 (HP lama tanpa merek); tulisan merek dihapus, isi layar diganti buatan sendiri
+- foto/olah/dompet_potong.png
+  judul  : "Men's Wallet.png" - Kuttykrishnan Photos
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Men%27s_Wallet.png
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 05 dan 14 (dompet); dipotong dari latar putih
+- logo/logo_poco_kuning_pd.png, logo_poco_hitam_pd.png, logo_poco_putih_pd.png
+  judul  : "Poco Smartphone Company logo.svg" - POCO (Xiaomi)
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Poco_Smartphone_Company_logo.svg
+  lisensi: domain publik (logo teks sederhana). Merek dagang milik Xiaomi, dipakai secara editorial untuk menyebut produk.
+  dipakai: adegan 14 (reveal) dan tulisan di punggung HP versi bermerek
+- logo/logo_xiaomi_pd.png
+  judul  : "Xiaomi logo (2021-).svg" - Xiaomi
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Xiaomi_logo_(2021-).svg
+  lisensi: domain publik (bentuk sederhana). Merek dagang milik Xiaomi, dipakai secara editorial.
+  dipakai: adegan 14 ("merek turunan Xiaomi")
+- [ATRIBUSI] logo/android_robot_google_ccby3.png
+  judul  : "Android robot.svg" - Google Inc.
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Android_robot.svg
+  lisensi: CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+  dipakai: adegan 12 (Android 12)
+- [ATRIBUSI] foto/emoji_fluent/*.png (48 ikon 3D)
+  judul  : Fluent Emoji (3D) - Microsoft Corporation
+  sumber : GitHub  https://github.com/microsoft/fluentui-emoji
+  lisensi: MIT License  https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+  dipakai: ikon baterai, speaker, jempol, dompet, sarang laba-laba, jangkrik, medali, kalender, colokan, shower, piring, popcorn, siput, nisan, bunga layu, label harga, dll.
+
+MUSIK & SFX KHUSUS VIDEO INI (03_Aset/audio)
+------------------------------------------------------------
+- chopin_marche_funebre_cc0.ogg
+  judul  : Piano Sonata No. 2 Op. 35, III. Marche funebre - Frederic Chopin
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Frederic_Chopin_Piano_Sonata_No.2_in_B_flat_minor_Op35_-_III_Marche_Funebre.ogg
+  lisensi: CC0 (komposisi domain publik, rekaman CC0)
+  dipakai: adegan 12, potongan 2 detik (dipercepat 1,5x) setelah "Turut berduka"
+- sfx_record_scratch_simkiott_fs43404.mp3
+  judul  : record_scratch.wav - simkiott
+  sumber : Freesound  https://freesound.org/people/simkiott/sounds/43404/
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 10 (musik berhenti sebelum twist)
+- sfx_record_scratch6_musicvision31_fs431779.mp3 (cadangan, tidak dipakai di video)
+  judul  : Record Scratch #6 - musicvision31
+  sumber : Freesound  https://freesound.org/people/musicvision31/sounds/431779/
+  lisensi: CC0 (domain publik, tanpa atribusi)
+- sfx_dengkur_kartun_stevielematt_fs760036.mp3
+  judul  : SNORE-03_44100 - stevielematt
+  sumber : Freesound  https://freesound.org/people/stevielematt/sounds/760036/
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 11 (menunggu ngecas)
+- sfx_jangkrik_heckfricker_fs753271.mp3
+  judul  : Single Cricket Chirping, Close Perspective 01 - HECKFRICKER
+  sumber : Freesound  https://freesound.org/people/HECKFRICKER/sounds/753271/
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 05 dan 10 (hening canggung)
+- sfx_jangkrik_gb01_fs530477.mp3 (cadangan, tidak dipakai di video)
+  judul  : Cricket chirping - GB01
+  sumber : Freesound  https://freesound.org/people/GB01/sounds/530477/
+  lisensi: CC0 (domain publik, tanpa atribusi)
+- sfx_ac_nyala_bip_jackthemurray_fs429396.mp3
+  judul  : Air Conditioner Turning on and Beeping - jackthemurray
+  sumber : Freesound  https://freesound.org/people/jackthemurray/sounds/429396/
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 09 (AC menyala)
+- sfx_ac_bip_raygrote_fs189983.mp3
+  judul  : AC button press 2.flac - raygrote
+  sumber : Freesound  https://freesound.org/people/raygrote/sounds/189983/
+  lisensi: CC0 (domain publik, tanpa atribusi)
+  dipakai: adegan 02 dan 14 (bunyi remote AC)
+- sfx_baterai_habis_buatan.wav
+  dibuat sendiri (sintesis nada turun, sfx_synth.py), tanpa lisensi pihak ketiga
+  dipakai: adegan 03 (baterai HP lama habis)
+
+MUSIK LATAR (BGM, dari Pustaka Audio)
+------------------------------------------------------------
+- lucu_playful_06_be_happy_2_michael_ramir_c_mixkit823.mp3
+  judul  : Be Happy 2 - Michael Ramir C.
+  sumber : Mixkit  https://mixkit.co/free-stock-music/mood/playful/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 06-10 dan 13-15 (tema lucu; diam di adegan 11-12)
+- sedih_emosional_07_the_long_road_ahjay_stelino_mixkit52.mp3
+  judul  : The Long Road - Ahjay Stelino
+  sumber : Mixkit  https://mixkit.co/free-stock-music/mood/sad/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 11, iringan nyanyian Andra (nada dinaikkan 1 semitone)
+
+EFEK SUARA (SFX, dari Pustaka Audio)
+------------------------------------------------------------
+- kertas_halaman_03_papers_being_moved_or_wrinklin_mixkit2379.mp3
+  judul  : Papers being moved or wrinkling - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/paper/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- pop_05_dry_pop_up_notification_alert_mixkit2356.mp3
+  judul  : Dry pop up notification alert - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/pop/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- lucu_kartun_02_boing_hit_sound_mixkit2894.mp3
+  judul  : Boing hit sound - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/cartoon/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- ding_chime_11_correct_mp3_fs335908.mp3
+  judul  : Correct.mp3 - LittleRainySeasons
+  sumber : Freesound  https://freesound.org/people/LittleRainySeasons/sounds/335908/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- stamp_05_thump_mp3_fs683031.mp3
+  judul  : Thump.mp3 - mpuffenbarger
+  sumber : Freesound  https://freesound.org/people/mpuffenbarger/sounds/683031/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- jam_tik_countdown_05_fast_wall_clock_ticking_mixkit1063.mp3
+  judul  : Fast wall clock ticking - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/clock/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- lucu_kartun_12_public_domain_jump_sound_fs331381.mp3
+  judul  : Public Domain Jump Sound - qubodup
+  sumber : Freesound  https://freesound.org/people/qubodup/sounds/331381/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- pop_15_plop_fs447910.mp3
+  judul  : Plop! - Breviceps
+  sumber : Freesound  https://freesound.org/people/Breviceps/sounds/447910/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- drum_roll_05_drum_deep_impact_mixkit563.mp3
+  judul  : Drum deep impact - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/drum/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- impact_hit_02_big_cinematic_impact_mixkit788.mp3
+  judul  : Big cinematic impact - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/impact/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- magic_sparkle_07_sweeping_sparkle_presentation_mixkit2633.mp3
+  judul  : Sweeping sparkle presentation intro - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/magic/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- drum_roll_11_drumroll_wav_fs191718.mp3
+  judul  : drumroll.wav - adriann
+  sumber : Freesound  https://freesound.org/people/adriann/sounds/191718/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- tepuk_tangan_sorak_11_cheer_2_wav_fs333404.mp3
+  judul  : Cheer 2.wav - jayfrosting
+  sumber : Freesound  https://freesound.org/people/jayfrosting/sounds/333404/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- beep_scan_hightech_08_high_tech_bleep_confirmation_mixkit2520.mp3
+  judul  : High tech bleep confirmation - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/high-tech/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- whoosh_01_air_woosh_mixkit1489.mp3
+  judul  : Air woosh - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- kertas_halaman_02_page_turn_single_mixkit1104.mp3
+  judul  : Page turn single - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/paper/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- stamp_02_stamp_fs362624.mp3
+  judul  : Stamp - kermite607
+  sumber : Freesound  https://freesound.org/people/kermite607/sounds/362624/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- uang_koin_13_cha_ching_wav_fs351304.mp3
+  judul  : Cha Ching.wav - deleted_user_96253
+  sumber : Freesound  https://freesound.org/people/deleted_user_96253/sounds/351304/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- uang_koin_02_gold_coin_prize_mixkit1999.mp3
+  judul  : Gold coin prize - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/money/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- glitch_07_glitch_sci_fi_rewind_transitio_mixkit1093.mp3
+  judul  : Glitch sci fi rewind transition - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/glitch/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- glitch_03_glitch_static_mixkit1457.mp3
+  judul  : Glitch static - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/glitch/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+
+DIBUAT SENDIRI (tanpa lisensi pihak ketiga)
+------------------------------------------------------------
+Model HP Poco M3 3D (punggung kuning/biru/hitam, depan dengan poni tetes air, samping, atas/bawah, pulau kamera timbul) dan isi layar: digambar dengan skrip (prep_hp.py/k3d.py) mengikuti foto produk sebagai acuan bentuk - bukan foto produk, karena tidak ada foto Poco M3 berlisensi bebas (dicek di Wikimedia Commons, Openverse, Unsplash, Pexels). Tulisan POCO di punggung baru muncul di adegan 14.
+Badge, label harga, podium, kartu syarat, caption dan efek: digambar dengan skrip (04_Edit/gen) - milik proyek ini.
+Grade: di halaman Color (node bernama), tanpa grain berat.
+
+FONT
+------------------------------------------------------------
+Poppins Bold - SIL Open Font License (OFL), teks layar.
+Segoe UI Semibold - font bawaan Windows, tulisan kecil di tekstur HP (dirender jadi gambar).
+
+REFERENSI GAYA (hanya acuan, TIDAK ada gambarnya di video)
+------------------------------------------------------------
+Foto pers dan ulasan Poco M3 (mis. androidauthority.com) dilihat di browser hanya sebagai acuan bentuk; tidak diunduh dan tidak ada di video.
+Gaya naskah dan sound design channel YouTube RyanRandom (hanya acuan gaya).
+Nuansa nyanyian Andra: balada rock sedih secara umum; tidak memakai lirik atau melodi lagu yang sudah ada.
+
+ATRIBUSI WAJIB (salin ke deskripsi video)
+------------------------------------------------------------
+Judul video: wajib memuat "elevenlabs.io" (suara AI dibuat dengan paket gratis ElevenLabs).
+Android robot oleh Google, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) - Wikimedia Commons: File:Android_robot.svg
+Ikon 3D Fluent Emoji (c) Microsoft Corporation, MIT License - https://github.com/microsoft/fluentui-emoji

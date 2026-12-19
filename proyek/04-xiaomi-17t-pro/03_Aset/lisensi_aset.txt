@@ -1,0 +1,147 @@
+DAFTAR LISENSI ASET - Xiaomi 17T Pro (YouTube Shorts)
+Dibuat 4 Desember 2026. Semua aset di bawah ini bebas dipakai untuk konten YouTube komersial.
+
+=== FOTO, LOGO, PRODUK (03_Aset) ===
+1. produk/xiaomi17t_series_jgblue1509_cc0.jpg
+   "Xiaomi 17T series.jpg" oleh JGBlue1509, Wikimedia Commons, CC0 1.0 (domain publik).
+   https://commons.wikimedia.org/wiki/File:Xiaomi_17T_series.jpg
+   Dipakai sebagai acuan warna dan proporsi. Tekstur HP di video digambar sendiri (prosedural, gen/prep_phone_x.py).
+2. logo/xiaomi_17t_pro_logo_pd.svg
+   "Xiaomi 17T Pro Logo.svg", Wikimedia Commons, domain publik (logo teks sederhana / di bawah ambang orisinalitas).
+   https://commons.wikimedia.org/wiki/File:Xiaomi_17T_Pro_Logo.svg
+3. logo/leica_logo_pd.png
+   "Leica Camera logo.svg", Wikimedia Commons, domain publik (logo teks). Merek dagang milik Leica Camera AG,
+   dipakai secara editorial (menyebut kolaborasi lensa, sesuai fakta produk).
+   https://commons.wikimedia.org/wiki/File:Leica_Camera_logo.svg
+4. foto/monas_ayusaraswati_cc0.jpg
+   "Monas (monumen nasional) di Jakarta.jpg" oleh Ayu Saraswati31, Wikimedia Commons, CC0 1.0. Dipakai di adegan 21.
+   https://commons.wikimedia.org/wiki/File:Monas_(monumen_nasional)_di_Jakarta.jpg
+5. foto/skyline_golden_chuttersnap_cc0.jpg
+   "Golden city skyline (Unsplash).jpg" oleh chuttersnap, Wikimedia Commons, CC0 1.0. Dipakai untuk demo zoom (adegan 10-11),
+   logo bank di gedung sudah dihapus (inpaint).
+   https://commons.wikimedia.org/wiki/File:Golden_city_skyline_(Unsplash).jpg
+6. foto/jakarta_city_activity_bagusghufron_cc0.jpg (cadangan, TIDAK dipakai di video)
+   "City activity Jakarta (Unsplash).jpg" oleh Bagus Ghufron, Wikimedia Commons, CC0 1.0.
+   https://commons.wikimedia.org/wiki/File:City_activity_Jakarta_(Unsplash).jpg
+7. produk/referensi_bysa/ (HANYA REFERENSI DESAIN, TIDAK dipakai di video)
+   "Xiaomi 17T Pro rear.jpg" dan "Xiaomi 17T Pro.jpg" oleh chinofutaba, Wikimedia Commons, CC BY-SA 4.0.
+   Jangan dimasukkan ke video tanpa atribusi + lisensi yang sama.
+
+=== FOOTAGE ===
+8. footage/uang_bisnis_04_banknotes_falling_on_a_dark_backgr_H_mixkit18305.mp4 (dipakai di adegan 1, versi vertikal di 04_Edit/footage/uang_jatuh_v.mp4)
+   "Banknotes falling on a dark background", Mixkit. Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi).
+   https://mixkit.co/free-stock-video/banknotes-falling-on-a-dark-background-18305/  -  https://mixkit.co/license/#videoFree
+
+=== FONT ===
+9. Poppins Bold (Indian Type Foundry), SIL Open Font License 1.1 - bebas untuk video komersial. https://fonts.google.com/specimen/Poppins
+
+=== AUDIO (salinan di 03_Aset/audio/bgm dan 03_Aset/audio/sfx, sumber: Pustaka Audio) ===
+Voice over: milik adez (01_Naskah_VO/voiceover.mp3).
+10. nokia_bgm_A_sci_fi_mystery_NoodlezStudios.mp3
+   "bgm_A_sci_fi_mystery_NoodlezStudios" oleh -, Pixabay. Pixabay Content License (bebas komersial, tanpa atribusi) https://pixabay.com/service/license-summary/
+11. nokia_tegang_3_action_loop_dark.mp3
+   "tegang_3_action_loop_dark" oleh -, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+12. teknologi_futuristik_12_better_times_are_coming_alejandro_maga_a_a_m_mixkit173.mp3
+   "Better Times are Coming" oleh Alejandro Magaña (A. M.), Mixkit. Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree  https://mixkit.co/free-stock-music/tag/technology/
+13. beep_scan_hightech_04_sci_fi_loading_operative_syste_mixkit2529.mp3
+   "Sci fi loading operative system" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/high-tech/
+14. beep_scan_hightech_08_high_tech_bleep_confirmation_mixkit2520.mp3
+   "High tech bleep confirmation" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/high-tech/
+15. beep_scan_hightech_11_scanner_beep_wav_fs202530.mp3
+   "scanner beep.wav" oleh kalisemorrison, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/kalisemorrison/sounds/202530/
+16. benar_sukses_06_correct_answer_fast_notificati_mixkit953.mp3
+   "Correct answer fast notification" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/correct/
+17. ding_chime_11_correct_mp3_fs335908.mp3
+   "Correct.mp3" oleh LittleRainySeasons, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/LittleRainySeasons/sounds/335908/
+18. drum_roll_03_short_bass_hit_mixkit2299.mp3
+   "Short bass hit" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/drum/
+19. drum_roll_05_drum_deep_impact_mixkit563.mp3
+   "Drum deep impact" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/drum/
+20. error_salah_03_game_show_wrong_answer_buzz_mixkit950.mp3
+   "Game show wrong answer buzz" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/error/
+21. error_salah_07_vacuum_distortion_mixkit2128.mp3
+   "Vacuum distortion" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/error/
+22. glitch_01_small_electric_glitch_mixkit2595.mp3
+   "Small electric glitch" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/glitch/
+23. glitch_07_glitch_sci_fi_rewind_transitio_mixkit1093.mp3
+   "Glitch sci fi rewind transition" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/glitch/
+24. glitch_09_digital_glitch_break_mixkit2951.mp3
+   "Digital glitch break" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/glitch/
+25. glitch_15_flicking_a_switch_fs566176.mp3
+   "Flicking a Switch" oleh njjjjjjjjjjjjjjjjjjjjjjjj, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/njjjjjjjjjjjjjjjjjjjjjjjj/sounds/566176/
+26. impact_hit_02_big_cinematic_impact_mixkit788.mp3
+   "Big cinematic impact" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/impact/
+27. impact_hit_09_shot_light_energy_flowing_mixkit2589.mp3
+   "Shot light energy flowing" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/impact/
+28. jam_tik_countdown_05_fast_wall_clock_ticking_mixkit1063.mp3
+   "Fast wall clock ticking" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/clock/
+29. kamera_shutter_04_classic_camera_click_mixkit1440.mp3
+   "Classic camera click" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/camera/
+30. kamera_shutter_10_camera_auto_focus_mixkit1436.mp3
+   "Camera auto focus" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/camera/
+31. kertas_halaman_02_page_turn_single_mixkit1104.mp3
+   "Page turn single" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/paper/
+32. kertas_halaman_03_papers_being_moved_or_wrinklin_mixkit2379.mp3
+   "Papers being moved or wrinkling" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/paper/
+33. magic_sparkle_03_magic_transition_sweep_present_mixkit2638.mp3
+   "Magic transition sweep presentation" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/magic/
+34. magic_sparkle_07_sweeping_sparkle_presentation_mixkit2633.mp3
+   "Sweeping sparkle presentation intro" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/magic/
+35. magic_sparkle_15_achievement_sparkle_fs715067.mp3
+   "achievement-sparkle" oleh SkySpeira, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/SkySpeira/sounds/715067/
+36. notifikasi_14_phone_short_buzz_fs476836.mp3
+   "phone short buzz" oleh richwise, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/richwise/sounds/476836/
+37. pop_01_long_pop_mixkit2358.mp3
+   "Long pop" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/pop/
+38. pop_02_message_pop_alert_mixkit2354.mp3
+   "Message pop alert" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/pop/
+39. pop_03_hard_pop_click_mixkit2364.mp3
+   "Hard pop click" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/pop/
+40. pop_05_dry_pop_up_notification_alert_mixkit2356.mp3
+   "Dry pop up notification alert" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/pop/
+41. pop_15_plop_fs447910.mp3
+   "Plop!" oleh Breviceps, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/Breviceps/sounds/447910/
+42. riser_swell_08_electric_charge_hum_mixkit3201.mp3
+   "Electric charge hum" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/swell/
+43. riser_swell_12_riser_sound_effect_short_wav_fs685256.mp3
+   "Riser sound effect short.wav" oleh syntheffects, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/syntheffects/sounds/685256/
+44. stamp_02_stamp_fs362624.mp3
+   "Stamp" oleh kermite607, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/kermite607/sounds/362624/
+45. stamp_05_thump_mp3_fs683031.mp3
+   "Thump.mp3" oleh mpuffenbarger, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/mpuffenbarger/sounds/683031/
+46. transisi_03_air_zoom_vacuum_mixkit2608.mp3
+   "Air zoom vacuum" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/transition/
+47. transisi_10_technology_transition_slide_mixkit3120.mp3
+   "Technology transition slide" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/transition/
+48. transisi_12_quick_zoom_slow_down_fs366092.mp3
+   "Quick Zoom / Slow Down" oleh bevibeldesign, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/bevibeldesign/sounds/366092/
+49. uang_koin_01_clinking_coins_mixkit1993.mp3
+   "Clinking coins" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/money/
+50. uang_koin_02_gold_coin_prize_mixkit1999.mp3
+   "Gold coin prize" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/money/
+51. uang_koin_07_coins_sound_mixkit2003.mp3
+   "Coins sound" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/money/
+52. uang_koin_13_cha_ching_wav_fs351304.mp3
+   "Cha Ching.wav" oleh deleted_user_96253, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/deleted_user_96253/sounds/351304/
+53. uang_koin_14_store_scanner_beep_fs144418.mp3
+   "Store Scanner Beep" oleh zerolagtime, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/zerolagtime/sounds/144418/
+54. ui_click_03_select_click_mixkit1109.mp3
+   "Select click" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/click/
+55. ui_click_05_modern_technology_select_mixkit3124.mp3
+   "Modern technology select" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/click/
+56. ui_click_12_access_denied_fs249300.mp3
+   "Access Denied" oleh suntemple, Freesound. Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/  https://freesound.org/people/suntemple/sounds/249300/
+57. whoosh_01_air_woosh_mixkit1489.mp3
+   "Air woosh" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/whoosh/
+58. whoosh_02_cinematic_whoosh_fast_transiti_mixkit1492.mp3
+   "Cinematic whoosh fast transition" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/whoosh/
+59. whoosh_03_arrow_whoosh_mixkit1491.mp3
+   "Arrow whoosh" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/whoosh/
+60. whoosh_05_fast_whoosh_transition_mixkit1490.mp3
+   "Fast whoosh transition" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/whoosh/
+61. whoosh_06_cinematic_tunnel_reverb_woosh_mixkit1486.mp3
+   "Cinematic tunnel reverb woosh" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/whoosh/
+62. whoosh_07_explainer_video_pops_whoosh_li_mixkit3005.mp3
+   "Explainer video pops whoosh light pop" oleh Mixkit, Mixkit. Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree  https://mixkit.co/free-sound-effects/whoosh/
+
+Catatan: nama merek (Xiaomi, Leica, MediaTek Dimensity) adalah merek dagang pemiliknya, dipakai untuk ulasan produk.

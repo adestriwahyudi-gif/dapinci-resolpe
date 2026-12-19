@@ -1,0 +1,98 @@
+Naskah Konten: Minimal Phone (seri HP unik)
+
+Ringkasan riset
+Minimal Phone adalah HP Android berlayar E Ink (kertas elektronik, hitam putih) 4,3 inci dengan keyboard fisik QWERTY, buatan perusahaan rintisan Minimal Company. HP ini sengaja dibuat supaya penggunanya tidak kecanduan scroll. Lewat galang dana di Indiegogo terkumpul lebih dari US$600 ribu (Good e-Reader). Pengirimannya sempat molor dari rencana Agustus 2024 dan baru mulai akhir Januari 2025, seharga US$499 (6/128 GB), setara sekitar Rp8,1 juta dengan kurs saat itu. Tidak dijual resmi di Indonesia. Penerusnya, Minimal Phone 2, malah beralih ke layar AMOLED dan dijadwalkan dikirim Desember 2026.
+
+Spesifikasi
+Rilis & harga: mulai dikirim akhir Jan 2025 (molor dari rencana Agustus 2024). 6/128 GB US$499 (sekitar Rp8,1 juta), 8/256 GB US$599 (sekitar Rp9,8 juta), kurs 31 Jan 2025 Rp16.305 per dolar (Bisnis.com). Harga pre-order dulu US$399. Tidak dijual resmi di Indonesia
+Layar: 4,3" E Ink 600 x 800 (230 ppi), rasio 4:3, lampu depan, tanpa cahaya biru. Refresh sampai 20 Hz (Tom's Guide), tapi video terasa sekitar 1-2 fps (9to5Google)
+Chipset: MediaTek Helio G99 (Tom's Guide), Geekbench 6: 722 single / 1.511 multi, 3DMark Wild Life Extreme 334 (2 fps)
+RAM / Memori: 6/128 GB atau 8/256 GB, memori bisa ditambah
+Kamera belakang: 16 MP (hasil foto cenderung kebiruan)
+Kamera depan: 5 MP
+Baterai & charging: 3.000 mAh (2-3 hari menurut 9to5Google; nonton YouTube 3 jam lewat Wi-Fi menghabiskan 78% di tes Tom's Guide), kabel 10 W (Tom's Guide: 19% dalam 15 menit, 38% dalam 30 menit, sekitar 80% dalam 1 jam), nirkabel 15 W
+OS & update: Android 14 dengan Minimal Launcher (tampilan teks polos), Play Store tersedia, 3 tahun update Android dan 5 tahun update keamanan
+Konektivitas: 4G LTE (tanpa 5G), Wi-Fi 5, Bluetooth 5.2, NFC, jack audio 3,5 mm, sidik jari di tombol power
+Ketahanan: IP54, bodi plastik
+Dimensi & bobot: 144 x 79 x 8,6 mm, 165 g
+Lainnya: keyboard QWERTY fisik 35 tombol plus tombol pintas, tombol refresh khusus untuk membersihkan bayangan di layar
+
+Keunggulan
+- Beneran bikin jarang main HP (9to5Google).
+- Keyboard fisik 35 tombol.
+- Layar nyaman dibaca lama, tanpa cahaya biru, tetap jelas di bawah matahari.
+- Baterai tahan 2-3 hari.
+- Tetap Android 14 dengan Play Store.
+
+Kekurangan
+- Layar sering berbayang, harus di-refresh manual.
+- Performa lemah, Tom's Guide menyebut skor benchmark-nya memalukan.
+- Foto kamera 16 MP cenderung kebiruan.
+- Tidak cocok untuk video dan game.
+- Bodi plastik, tanpa 5G.
+- Tidak dijual resmi di Indonesia.
+
+Pesaing
+- Mudita Kompakt: sama-sama HP E Ink, US$399.
+- Boox Palma 2 Pro: E Ink warna, US$399.
+- Bigme HiBreak Dual 2: E Ink warna plus layar LCD di belakang, US$574.
+- Minimal Phone 2 (penerusnya): US$599, ganti ke layar AMOLED 3,92" dan 5G, dijadwalkan dikirim Desember 2026.
+
+Benang merah: HP yang sengaja dibikin membosankan supaya kamu bebas dari layar.
+
+Catatan:
+- Chipset berbeda antar sumber: Tom's Guide menyebut Helio G99, Good e-Reader menyebut MT6769.
+- Kecepatan layar berbeda antar reviewer: Tom's Guide menyebut refresh sampai 20 Hz, 9to5Google merasakan video sekitar 1-2 fps.
+- Harga Rupiah memakai kurs 31 Januari 2025 (Rp16.305 per dolar, Bisnis.com), saat pengiriman dimulai, karena tidak ada harga resmi di Indonesia.
+
+
+HOOK (pilih satu, tanpa nama produk)
+- A (keunggulan): "HP ini sengaja dibikin supaya kamu malas main HP, dan katanya beneran berhasil."
+- B (kekurangan): "Layar HP ini cuma hitam putih, dan buat nonton video gerakannya patah-patah."
+- C (hal menarik): "Ada HP yang layarnya kayak buku digital, lengkap dengan keyboard ala HP jadul."
+
+INTI KONTEN (51-96 karakter per bagian, tanpa nama produk)
+1. Layarnya 4,3 inci jenis kertas elektronik, hitam putih kayak alat baca buku digital.
+2. Di bawahnya ada keyboard fisik 35 tombol, ngetiknya kayak HP keyboard zaman dulu.
+3. Layarnya nggak ngeluarin cahaya biru, nyaman dibaca lama dan tetap jelas di bawah matahari.
+4. Tetap pakai Android 14 dan Play Store, jadi aplikasi favorit kamu tetap bisa dipasang.
+5. Tampilan awalnya cuma tulisan polos, tanpa ikon warna-warni yang bikin pengin buka aplikasi.
+6. Baterainya cuma 3.000 mAh, tapi bisa tahan dua sampai tiga hari.
+7. Beratnya cuma 165 gram, ada jack audio 3,5 mm, dan sensor sidik jari di tombol power.
+8. Otaknya MediaTek Helio G99, RAM 6GB, dan memori 128GB.
+9. Reviewer 9to5Google bilang, pakai HP ini bikin dia beneran pengin jarang main HP.
+10. Kurangnya: tampilannya sering berbayang, jadi harus pencet tombol khusus buat bersihin layar.
+11. Nonton YouTube 3 jam bikin baterainya terkuras 78 persen di tes Tom's Guide.
+12. Skor performanya dibilang memalukan, dan foto kamera belakang 16MP-nya cenderung kebiruan.
+13. Galang dananya tembus lebih dari 600 ribu dolar, tapi pengirimannya sempat molor berbulan-bulan.
+14. Harganya 499 dolar, setara sekitar 8,1 juta rupiah.
+
+DURASI (pilih satu; perkiraan durasi bagian Inti, total dengan Hook, Penutup, dan CTA sekitar 15-25 detik lebih panjang)
+- D (±15 detik): bagian 1, 2, 14
+- E (±30 detik): bagian 1, 2, 3, 6, 9, 14
+- F (±60 detik): bagian 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14
+Bagian 8 dan 13 adalah cadangan.
+
+PENUTUP (pilih satu)
+- G: "Ini Minimal Phone, HP Android berlayar E Ink buatan perusahaan rintisan Minimal Company."
+- H: "Namanya Minimal Phone, mulai dikirim Januari 2025. Lucunya, versi keduanya yang dijadwalkan dikirim bulan ini malah ganti ke layar AMOLED."
+
+CTA (pilih satu)
+- I (pertanyaan): "Kamu sanggup nggak seminggu cuma pakai ponsel hitam putih begini?"
+- J (pertanyaan): "Menurut kalian, ini solusi kecanduan gawai atau cuma gimmick mahal?"
+- K (looping ke Hook A): "Kedengarannya aneh, tapi justru itu tujuannya, karena..."
+- L (looping ke Hook C): "Jadi kalau kamu lihat orang ngetik pakai papan tombol mungil di jalan, mungkin itu karena..."
+- M (konyol): "Sisi baiknya, scroll media sosial jadi semembosankan baca koran."
+- N (konyol): "Bonus: kuku harus tetap pendek, soalnya tombolnya mungil banget."
+
+Pilihan final adez (4 Desember 2026): B, F, H, J
+
+Sumber
+- 9to5Google review: https://9to5google.com/2025/06/04/minimal-phone-review/
+- Tom's Guide review: https://www.tomsguide.com/phones/android-phones/i-tried-this-anti-distraction-phone-for-two-weeks-heres-my-verdict
+- Gizmodo: https://gizmodo.com/the-minimal-phones-e-ink-screen-doom-scrolling-2000557931
+- PhoneArena (pengiriman molor): https://www.phonearena.com/news/minimal-e-ink-phone-new-rumored-shipping-date_id166400
+- Good e-Reader: https://goodereader.com/blog/forum/topic/minimal-phone-now-shipping-and-priced-at-399
+- TechRepublic (Minimal Phone 2): https://techrepublic.com/article/news-minimal-phone-2-amoled-5g-qwerty-2026/
+- Yanko Design (HP E Ink 2026): https://www.yankodesign.com/?p=637024
+- Bisnis.com (kurs): https://market.bisnis.com/read/20250131/93/1835810/rupiah-ditutup-melemah-parkir-di-level-rp16305-per-dolar-as

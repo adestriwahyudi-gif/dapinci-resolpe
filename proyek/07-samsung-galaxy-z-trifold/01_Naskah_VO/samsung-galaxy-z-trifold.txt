@@ -1,0 +1,96 @@
+Naskah Konten: Samsung Galaxy Z TriFold (seri HP unik)
+
+Ringkasan riset
+Samsung Galaxy Z TriFold adalah HP lipat tiga pertama Samsung. Diumumkan 2 Desember 2025, dijual pertama di Korea Selatan 12 Desember 2025, lalu di Amerika Serikat 30 Januari 2026 seharga US$2.899 (sekitar Rp48,6 juta menurut konversi CNBC Indonesia) dan dikabarkan ludes dalam hitungan menit. Dibuka dua kali, layarnya jadi 10 inci seperti tablet dengan tebal cuma 3,9 mm. Belum ada kabar resmi dijual di Indonesia; pada 19 Desember 2025 Samsung Indonesia bilang belum ada rencana di semester pertama 2026, salah satunya karena aturan TKDN.
+
+Spesifikasi
+Rilis & harga: diumumkan 2 Des 2025, Korea 12 Des 2025, AS 30 Jan 2026. US$2.899, setara sekitar Rp48,6 juta (konversi CNBC Indonesia). Belum dijual resmi di Indonesia
+Layar: dalam 10" Dynamic AMOLED 2X 2160 x 1584, 120 Hz, 1.600 nits. Luar 6,5" Dynamic AMOLED 2X 2520 x 1080 (21:9), 120 Hz, 2.600 nits
+Chipset: Snapdragon 8 Elite for Galaxy (3 nm)
+RAM / Memori: 16 GB + 512 GB atau 1 TB (Samsung juga mencantumkan 12 GB + 512 GB), tanpa microSD
+Kamera belakang: 200 MP utama OIS, 12 MP ultrawide, 10 MP telefoto zoom optik 3x (space zoom sampai 30x)
+Kamera depan: 10 MP di layar luar dan 10 MP di layar dalam
+Baterai & charging: 5.600 mAh (sistem tiga sel), kabel 45 W, nirkabel 15 W, Wireless PowerShare
+OS & update: Android 16, One UI 8, 7 tahun update (sekitar sampai 2033 menurut SamMobile)
+Konektivitas: 5G, Wi-Fi 7, Bluetooth 5.4, dua nano SIM + eSIM
+Ketahanan: IP48, Gorilla Glass Ceramic 2, rumah engsel titanium, rangka Advanced Armor Aluminum, tidak mendukung S Pen
+Dimensi & bobot: tertutup 159,2 x 75,0 x 12,9 mm, terbuka 159,2 x 214,1 x 3,9 mm, 309 g
+Lainnya: Samsung DeX mandiri (sampai 5 aplikasi, 4 desktop), tiga aplikasi berdampingan, peringatan getar kalau urutan melipat salah
+
+Keunggulan
+- Layar 10 inci seperti tablet yang bisa dilipat masuk saku.
+- Bisa membuka tiga aplikasi berdampingan, plus DeX tanpa monitor.
+- Terbuka cuma 3,9 mm, lebih tipis dari iPhone Air (T3), dan sekitar 150 g lebih ringan dari tablet seperti iPad Air.
+- Baterai 5.600 mAh, terbesar di HP lipat Samsung.
+- Janji update 7 tahun.
+
+Kekurangan
+- Harga hampir Rp50 juta.
+- Tebal 12,9 mm saat tertutup dan berat 309 g.
+- Cuma IP48, pasir bisa masuk ke engsel (tes JerryRigEverything), dan saat ditekuk paksa ke arah sebaliknya layar sobek serta engsel patah.
+- Tes engsel nonstop (OMG_electronics): mulai berderit di sekitar 61 ribu lipatan dan kendor di sekitar 144 ribu lipatan, di bawah klaim pabrik 200 ribu.
+- Tidak mendukung S Pen, chipset bukan generasi terbaru, kamera biasa untuk harganya, kamera goyang di meja.
+- Belum dijual resmi di Indonesia.
+
+Pesaing
+- Huawei Mate XT: sama-sama lipat tiga, sekitar Rp52 juta di Indonesia (menurut CNBC Indonesia).
+- Samsung Galaxy Z Fold 7: lipat dua, engsel diklaim 500 ribu lipatan, tebal tertutup 8,9 mm.
+
+Benang merah: tablet 10 inci yang bisa dilipat masuk saku, tapi harus dirawat super hati-hati.
+
+Catatan:
+- Tes engsel 144 ribu lipatan berasal dari siaran langsung kanal OMG_electronics yang dikutip 9to5Google, bukan tes resmi Samsung.
+- Klaim ludes dalam hitungan menit berasal dari CNET yang dikutip CNBC Indonesia.
+
+
+HOOK (pilih satu, tanpa nama produk)
+- A (keunggulan): "HP ini kalau dibuka dua kali, berubah jadi tablet 10 inci yang tebalnya cuma 3,9 milimeter."
+- B (kekurangan): "HP seharga hampir 50 juta ini, kalau dipaksa ditekuk ke arah sebaliknya, layarnya langsung sobek."
+- C (hal menarik): "Di Amerika, HP lipat tiga seharga hampir 50 juta ini ludes cuma dalam hitungan menit."
+
+INTI KONTEN (54-97 karakter per bagian, tanpa nama produk)
+1. Layar luarnya 6,5 inci, tapi kalau dibuka dua kali jadi layar 10 inci kayak tablet.
+2. Pas terbuka, tebalnya cuma 3,9 milimeter, masih lebih tipis dari iPhone Air.
+3. Bisa buka tiga aplikasi berdampingan, rasanya kayak pegang tiga HP sekaligus.
+4. Kalau salah urutan pas melipat, HP-nya langsung getar dan kasih peringatan di layar.
+5. Beratnya 309 gram, tapi masih sekitar 150 gram lebih ringan dari tablet kayak iPad Air.
+6. Otaknya Snapdragon 8 Elite dengan RAM 16GB, memorinya sampai 1TB.
+7. Kamera utamanya 200MP, ditambah kamera sudut lebar 12MP dan kamera zoom 3 kali.
+8. Baterainya 5.600 mAh yang dibagi jadi tiga sel, dicas 45 watt dan bisa cas nirkabel.
+9. Engselnya dites dilipat nonstop 8 hari, baru mulai kendor di lipatan ke-144 ribu.
+10. Pabriknya klaim kuat 200 ribu kali lipat, setara 100 kali sehari selama 5 tahun.
+11. Dijanjikan update software 7 tahun, jadi bisa dipakai sampai sekitar tahun 2033.
+12. Kurangnya: pasir bisa masuk ke engsel, dan kalau ditekuk paksa ke arah sebaliknya layarnya sobek.
+13. Tahan airnya cuma IP48, nggak bisa pakai stylus, dan kameranya goyang kalau ditaruh di meja.
+14. Harganya 2.899 dolar, setara sekitar 48,6 juta rupiah.
+
+DURASI (pilih satu; perkiraan durasi bagian Inti, total dengan Hook, Penutup, dan CTA sekitar 15-25 detik lebih panjang)
+- D (±15 detik): bagian 1, 2, 14
+- E (±30 detik): bagian 1, 2, 3, 6, 9, 14
+- F (±60 detik): bagian 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14
+Bagian 10 dan 11 adalah cadangan.
+
+PENUTUP (pilih satu)
+- G: "Ini Samsung Galaxy Z TriFold, HP lipat tiga pertama dari Samsung."
+- H: "Namanya Samsung Galaxy Z TriFold, rilis Desember 2025 di Korea. Sampai sekarang belum ada kabar resmi masuk Indonesia, salah satunya karena aturan TKDN."
+
+CTA (pilih satu)
+- I (pertanyaan): "Kalau punya uang segitu, kamu pilih ini atau motor baru?"
+- J (pertanyaan): "Menurut kalian, ponsel model begini masa depan atau cuma pamer teknologi?"
+- K (looping ke Hook A): "Dan yang bikin orang rela antre, ternyata cuma karena..."
+- L (looping ke Hook C): "Pantas aja..."
+- M (konyol): "Minusnya cuma satu: tiap dua menit kamu bakal sibuk ngelap bekas jari."
+- N (konyol): "Saking lebarnya, keyboard pas ngetik sampai kebelah jadi dua."
+
+Pilihan final adez (4 Desember 2026): C, F, H, I
+
+Sumber
+- Samsung Newsroom Indonesia: https://news.samsung.com/id/memperkenalkan-galaxy-z-trifold-wujud-baru-inovasi-mobile-masa-depan
+- detikINET (belum masuk Indonesia): https://inet.detik.com/consumer/d-8268539/samsung-galaxy-z-trifold-belum-masuk-indonesia-ini-alasannya
+- CNBC Indonesia (harga dan ludes): https://www.cnbcindonesia.com/tech/20260204123557-37-708083/hp-mahal-harga-rp-48-juta-laku-keras-ludes-hanya-hitungan-menit/amp
+- Tom's Guide hands-on: https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-z-trifold-review
+- Tom's Guide tes ketahanan: https://www.tomsguide.com/au/phones/samsung-phones/samsung-galaxy-z-trifold-receives-durability-test-and-the-results-arent-good
+- 9to5Google tes engsel: https://9to5google.com/2025/12/23/galaxy-z-trifold-hinge-torture-test/
+- 9to5Google tes ketahanan: https://9to5google.com/2025/12/25/galaxy-z-trifold-durability-test/
+- SamMobile review: https://www.sammobile.com/samsung/galaxy-z-trifold/review/
+- T3: https://www.t3.com/au/tech/phones/why-samsung-galaxy-z-trifold-is-an-engineering-marvel-that-ill-never-own

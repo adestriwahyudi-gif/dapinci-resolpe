@@ -1,0 +1,2598 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 239 },
+	GlobalRange = { 0, 239 },
+	CurrentID = 109,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.1.0.0014",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		Latar_Gradasi = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Latar", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				Latar = Background {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 239, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						Type = Input { Value = FuID { "Gradient" }, },
+						GradientType = Input { Value = FuID { "Linear" }, },
+						Start = Input { Value = { 0.5, 0 }, },
+						End = Input { Value = { 0.5, 1 }, },
+						Gradient = Input { Value = Gradient { Colors = { [0] = { 0.07, 0.02, 0.04, 1 }, [0.45] = { 0.22, 0.04, 0.09, 1 }, [1] = { 0.03, 0.01, 0.02, 1 } } }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 0 } },
+				},
+			},
+		},
+		Latar_Bokeh = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "BokehM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Latar_Bokeh = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/plates/latar_bokeh/g_0000.jpg",
+							FormatID = "JpegFormat",
+							StartFrame = 0,
+							Length = 240,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 239,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 0 } },
+				},
+				BokehAtur = BrightnessContrast {
+					Inputs = {
+						Input = Input { SourceOp = "L_Latar_Bokeh", Source = "Output", },
+						Gain = Input { Value = 0.46, },
+						Saturation = Input { Value = 0.8, },
+						Gamma = Input { Value = 1, },
+						Contrast = Input { Value = 0, },
+						Brightness = Input { Value = 0, },
+						Lift = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 33 } },
+				},
+				BokehWarna = ColorCorrector {
+					Inputs = {
+						Input = Input { SourceOp = "BokehAtur", Source = "Output", },
+						MasterRedGain = Input { Value = 1.18, },
+						MasterGreenGain = Input { Value = 0.52, },
+						MasterBlueGain = Input { Value = 0.62, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 66 } },
+				},
+				BokehLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "BokehWarna", Source = "Output", },
+						XBlurSize = Input { Value = 3, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 99 } },
+				},
+				BokehM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Latar", Source = "Output", },
+						Foreground = Input { SourceOp = "BokehLembut", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Size = Input { Expression = "(1.5*(1+0.06*min(time/239,1)))", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.5+0.015*min(time/239,1)),0.5)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 132 } },
+				},
+			},
+		},
+		Cahaya_Belakang = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "CahayaBelakangM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_CahayaBelakang = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/cahaya_belakang.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 0 } },
+				},
+				CahayaBelakangM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "BokehM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_CahayaBelakang", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Blend = Input { Expression = "(0.70+0.08*sin(time/240*2*pi))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 165 } },
+				},
+			},
+		},
+		Sinar_Lampu = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "SinarM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Sinar = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/sinar.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 33 } },
+				},
+				SinarM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "CahayaBelakangM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Sinar", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Blend = Input { Expression = "(0.75+0.10*sin(time/240*2*pi+1.2))", },
+						Angle = Input { Expression = "(1.2*sin(time/240*2*pi))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 198 } },
+				},
+			},
+		},
+		Kamera_3D = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Cam", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				Cam = Camera3D {
+					Inputs = {
+						FLength = Input { Value = 60, },
+						AoV = Input { Value = 11.307718, },
+						["Transform3DOp.UseTarget"] = Input { Value = 1, },
+						PerspNearClip = Input { Value = 0.05, },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(1.15+(-0.8)*(min(max((time-0)/152,0),1)*min(max((time-0)/152,0),1)*(3-2*min(max((time-0)/152,0),1)))+(-0.2)*(min(max((time-152)/56,0),1)*min(max((time-152)/56,0),1)*(3-2*min(max((time-152)/56,0),1)))+(-0.27)*(min(max((time-208)/28,0),1)*min(max((time-208)/28,0),1)*(3-2*min(max((time-208)/28,0),1))))", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(0.75+(-0.35)*(min(max((time-0)/152,0),1)*min(max((time-0)/152,0),1)*(3-2*min(max((time-0)/152,0),1)))+(0.15)*(min(max((time-152)/56,0),1)*min(max((time-152)/56,0),1)*(3-2*min(max((time-152)/56,0),1)))+(0.05)*(min(max((time-208)/28,0),1)*min(max((time-208)/28,0),1)*(3-2*min(max((time-208)/28,0),1))))", },
+						["Transform3DOp.Translate.Z"] = Input { Expression = "(30+(-5.5)*(min(max((time-0)/152,0),1)*min(max((time-0)/152,0),1)*(3-2*min(max((time-0)/152,0),1)))+(15.5)*(min(max((time-152)/56,0),1)*min(max((time-152)/56,0),1)*(3-2*min(max((time-152)/56,0),1)))+(-0.8)*(min(max((time-208)/28,0),1)*min(max((time-208)/28,0),1)*(3-2*min(max((time-208)/28,0),1))))", },
+						["Transform3DOp.Target.X"] = Input { Expression = "(0)", },
+						["Transform3DOp.Target.Y"] = Input { Expression = "(0.25+(-0.07)*(min(max((time-0)/152,0),1)*min(max((time-0)/152,0),1)*(3-2*min(max((time-0)/152,0),1)))+(-0.68)*(min(max((time-152)/56,0),1)*min(max((time-152)/56,0),1)*(3-2*min(max((time-152)/56,0),1))))", },
+						["Transform3DOp.Target.Z"] = Input { Expression = "(0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 231 } },
+				},
+			},
+		},
+		HP_Graphite_Black = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_Graphite_BlackGerakXf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 0 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_Graphite_BlackFront = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_black_depan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 66 } },
+				},
+				L_HP_Graphite_BlackBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_black_belakang.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 99 } },
+				},
+				L_HP_Graphite_BlackFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_black_rangka.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 132 } },
+				},
+				L_HP_Graphite_BlackSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_black_kiri.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 165 } },
+				},
+				L_HP_Graphite_BlackSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_black_kanan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 198 } },
+				},
+				L_HP_Graphite_BlackTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_black_atas.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 231 } },
+				},
+				L_HP_Graphite_BlackBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_black_bawah.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 264 } },
+				},
+				HP_Graphite_BlackFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackFront", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.076852, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 264 } },
+				},
+				HP_Graphite_BlackBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.076852, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 297 } },
+				},
+				HP_Graphite_BlackLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.051235, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 330 } },
+				},
+				HP_Graphite_BlackLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.025617, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 363 } },
+				},
+				HP_Graphite_BlackLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackFrame", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 396 } },
+				},
+				HP_Graphite_BlackLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.025617, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 429 } },
+				},
+				HP_Graphite_BlackLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.051235, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 462 } },
+				},
+				HP_Graphite_BlackSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.695744, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 495 } },
+				},
+				HP_Graphite_BlackSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.695744, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 528 } },
+				},
+				HP_Graphite_BlackTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.066115, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 561 } },
+				},
+				HP_Graphite_BlackBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.066115, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Graphite_BlackBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 594 } },
+				},
+				HP_Graphite_BlackBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_Graphite_BlackFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_Graphite_BlackBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_Graphite_BlackLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_Graphite_BlackLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_Graphite_BlackLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_Graphite_BlackLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_Graphite_BlackLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_Graphite_BlackSideRP", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_Graphite_BlackSideLP", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_Graphite_BlackTopP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_Graphite_BlackBottomP", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 627 } },
+				},
+				HP_Graphite_BlackGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_Graphite_BlackBody", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(-6.6+(5.02)*(min(max((time-150)/48,0),1)*min(max((time-150)/48,0),1)*(3-2*min(max((time-150)/48,0),1))))", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(0.035*sin(time/240*2*pi+1.3))", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.3, },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(140+(48)*(min(max((time-150)/48,0),1)*min(max((time-150)/48,0),1)*(3-2*min(max((time-150)/48,0),1)))+(-2)*(min(max((time-198)/41,0),1)*min(max((time-198)/41,0),1)*(3-2*min(max((time-198)/41,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 660 } },
+				},
+			},
+		},
+		HP_Iolite_Silver = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_Iolite_SilverGerakXf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_Iolite_SilverFront = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_silver_depan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 297 } },
+				},
+				L_HP_Iolite_SilverBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_silver_belakang.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 330 } },
+				},
+				L_HP_Iolite_SilverFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_silver_rangka.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 363 } },
+				},
+				L_HP_Iolite_SilverSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_silver_kiri.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 396 } },
+				},
+				L_HP_Iolite_SilverSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_silver_kanan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 429 } },
+				},
+				L_HP_Iolite_SilverTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_silver_atas.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 462 } },
+				},
+				L_HP_Iolite_SilverBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_silver_bawah.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 495 } },
+				},
+				HP_Iolite_SilverFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverFront", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.076852, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 693 } },
+				},
+				HP_Iolite_SilverBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.076852, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 726 } },
+				},
+				HP_Iolite_SilverLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.051235, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 759 } },
+				},
+				HP_Iolite_SilverLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.025617, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 792 } },
+				},
+				HP_Iolite_SilverLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverFrame", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 825 } },
+				},
+				HP_Iolite_SilverLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.025617, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 858 } },
+				},
+				HP_Iolite_SilverLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.051235, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 891 } },
+				},
+				HP_Iolite_SilverSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.70523, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 924 } },
+				},
+				HP_Iolite_SilverSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.70523, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 957 } },
+				},
+				HP_Iolite_SilverTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.0756, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 990 } },
+				},
+				HP_Iolite_SilverBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.0756, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Iolite_SilverBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1023 } },
+				},
+				HP_Iolite_SilverBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_Iolite_SilverFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_Iolite_SilverBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_Iolite_SilverLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_Iolite_SilverLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_Iolite_SilverLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_Iolite_SilverLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_Iolite_SilverLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_Iolite_SilverSideRP", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_Iolite_SilverSideLP", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_Iolite_SilverTopP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_Iolite_SilverBottomP", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1056 } },
+				},
+				HP_Iolite_SilverGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_Iolite_SilverBody", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(-6.2+(5.67)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1))))", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(0.035*sin(time/240*2*pi+2.4))", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.1, },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(145+(43)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1)))+(-2)*(min(max((time-204)/35,0),1)*min(max((time-204)/35,0),1)*(3-2*min(max((time-204)/35,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1089 } },
+				},
+			},
+		},
+		HP_Garnet_Red = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_Garnet_RedGerakXf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_Garnet_RedFront = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_red_depan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 528 } },
+				},
+				L_HP_Garnet_RedBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_red_belakang.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 561 } },
+				},
+				L_HP_Garnet_RedFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_red_rangka.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 594 } },
+				},
+				L_HP_Garnet_RedSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_red_kiri.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 627 } },
+				},
+				L_HP_Garnet_RedSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_red_kanan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 660 } },
+				},
+				L_HP_Garnet_RedTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_red_atas.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 693 } },
+				},
+				L_HP_Garnet_RedBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_red_bawah.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 726 } },
+				},
+				HP_Garnet_RedFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFront", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.076852, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1122 } },
+				},
+				HP_Garnet_RedBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.076852, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1155 } },
+				},
+				HP_Garnet_RedLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.057639, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1188 } },
+				},
+				HP_Garnet_RedLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.038426, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1221 } },
+				},
+				HP_Garnet_RedLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.019213, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1254 } },
+				},
+				HP_Garnet_RedLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFrame", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1287 } },
+				},
+				HP_Garnet_RedLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.019213, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 1320 } },
+				},
+				HP_Garnet_RedLyr5 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.038426, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 0 } },
+				},
+				HP_Garnet_RedLyr6 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.057639, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 33 } },
+				},
+				HP_Garnet_RedSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.695744, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 66 } },
+				},
+				HP_Garnet_RedSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.695744, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 99 } },
+				},
+				HP_Garnet_RedTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.066115, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 132 } },
+				},
+				HP_Garnet_RedBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.066115, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Garnet_RedBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 165 } },
+				},
+				HP_Garnet_RedBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_Garnet_RedFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_Garnet_RedBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_Garnet_RedLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_Garnet_RedLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_Garnet_RedLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_Garnet_RedLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_Garnet_RedLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_Garnet_RedLyr5", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_Garnet_RedLyr6", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_Garnet_RedSideRP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_Garnet_RedSideLP", Source = "Output", },
+						SceneInput12 = Input { SourceOp = "HP_Garnet_RedTopP", Source = "Output", },
+						SceneInput13 = Input { SourceOp = "HP_Garnet_RedBottomP", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 198 } },
+				},
+				HP_Garnet_RedGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_Garnet_RedBody", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(0.62+(-1.12)*(min(max((time-52)/56,0),1)*min(max((time-52)/56,0),1)*(3-2*min(max((time-52)/56,0),1)))+(1.03)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1))))", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(0.035*sin(time/240*2*pi+0))", },
+						["Transform3DOp.Translate.Z"] = Input { Expression = "(0+(0.1)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1))))", },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(206+(-9)*(min(max((time-0)/52,0),1)*min(max((time-0)/52,0),1)*(3-2*min(max((time-0)/52,0),1)))+(147)*(min(max((time-52)/56,0),1)*min(max((time-52)/56,0),1)*(3-2*min(max((time-52)/56,0),1)))+(-7)*(min(max((time-108)/48,0),1)*min(max((time-108)/48,0),1)*(3-2*min(max((time-108)/48,0),1)))+(-149)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1)))+(-2)*(min(max((time-204)/35,0),1)*min(max((time-204)/35,0),1)*(3-2*min(max((time-204)/35,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 231 } },
+				},
+			},
+		},
+		HP_Native_Gold = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HP_Native_GoldGerakXf", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_HP_Native_GoldFront = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_gold_depan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 759 } },
+				},
+				L_HP_Native_GoldBack = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_gold_belakang.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 792 } },
+				},
+				L_HP_Native_GoldFrame = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_gold_rangka.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 825 } },
+				},
+				L_HP_Native_GoldSideL = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_gold_kiri.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 858 } },
+				},
+				L_HP_Native_GoldSideR = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_gold_kanan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 891 } },
+				},
+				L_HP_Native_GoldTop = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_gold_atas.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 924 } },
+				},
+				L_HP_Native_GoldBottom = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/hp_gold_bawah.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 957 } },
+				},
+				HP_Native_GoldFrontP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldFront", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.076852, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 264 } },
+				},
+				HP_Native_GoldBackP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.37037, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 3, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldBack", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.076852, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 297 } },
+				},
+				HP_Native_GoldLyr0 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.051235, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 330 } },
+				},
+				HP_Native_GoldLyr1 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.025617, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 363 } },
+				},
+				HP_Native_GoldLyr2 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldFrame", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 396 } },
+				},
+				HP_Native_GoldLyr3 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.025617, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 429 } },
+				},
+				HP_Native_GoldLyr4 = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.369, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.997, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldFrame", Source = "Output", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.051235, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 462 } },
+				},
+				HP_Native_GoldSideRP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.695744, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldSideR", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = 0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 495 } },
+				},
+				HP_Native_GoldSideLP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 2.695744, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldSideL", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Value = -0.685185, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 528 } },
+				},
+				HP_Native_GoldTopP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.066115, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldTop", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = 1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 561 } },
+				},
+				HP_Native_GoldBottomP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.066115, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.153704, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_HP_Native_GoldBottom", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.5, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 594 } },
+				},
+				HP_Native_GoldBody = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_Native_GoldFrontP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_Native_GoldBackP", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_Native_GoldLyr0", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_Native_GoldLyr1", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "HP_Native_GoldLyr2", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "HP_Native_GoldLyr3", Source = "Output", },
+						SceneInput7 = Input { SourceOp = "HP_Native_GoldLyr4", Source = "Output", },
+						SceneInput8 = Input { SourceOp = "HP_Native_GoldSideRP", Source = "Output", },
+						SceneInput9 = Input { SourceOp = "HP_Native_GoldSideLP", Source = "Output", },
+						SceneInput10 = Input { SourceOp = "HP_Native_GoldTopP", Source = "Output", },
+						SceneInput11 = Input { SourceOp = "HP_Native_GoldBottomP", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 627 } },
+				},
+				HP_Native_GoldGerakXf = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "HP_Native_GoldBody", Source = "Output", },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(6.6+(-5.02)*(min(max((time-162)/48,0),1)*min(max((time-162)/48,0),1)*(3-2*min(max((time-162)/48,0),1))))", },
+						["Transform3DOp.Translate.Y"] = Input { Expression = "(0.035*sin(time/240*2*pi+3.7))", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.3, },
+						["Transform3DOp.Rotate.Y"] = Input { Expression = "(236+(-48)*(min(max((time-162)/48,0),1)*min(max((time-162)/48,0),1)*(3-2*min(max((time-162)/48,0),1)))+(-2)*(min(max((time-210)/29,0),1)*min(max((time-210)/29,0),1)*(3-2*min(max((time-210)/29,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 660 } },
+				},
+			},
+		},
+		Lantai = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Bayangan_Gold", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Lantai = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/lantai2.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 990 } },
+				},
+				L_Bayangan = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/bayangan.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1023 } },
+				},
+				LantaiP = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 34, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 34, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_Lantai", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.78, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -6, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 693 } },
+				},
+				Bayangan_Black = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.9, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.95, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_Bayangan", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.776, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(-6.6+(5.02)*(min(max((time-150)/48,0),1)*min(max((time-150)/48,0),1)*(3-2*min(max((time-150)/48,0),1))))", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.3, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Value = 0.8, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 726 } },
+				},
+				Bayangan_Silver = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.9, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.95, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_Bayangan", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.776, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(-6.2+(5.67)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1))))", },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.1, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Value = 0.8, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 759 } },
+				},
+				Bayangan_Red = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.9, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.95, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_Bayangan", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.776, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(0.62+(-1.12)*(min(max((time-52)/56,0),1)*min(max((time-52)/56,0),1)*(3-2*min(max((time-52)/56,0),1)))+(1.03)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1))))", },
+						["Transform3DOp.Translate.Z"] = Input { Expression = "(0+(0.1)*(min(max((time-156)/48,0),1)*min(max((time-156)/48,0),1)*(3-2*min(max((time-156)/48,0),1))))", },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Value = 0.8, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 792 } },
+				},
+				Bayangan_Gold = Shape3D {
+					Inputs = {
+						["SurfacePlaneInputs.SizeLock"] = Input { Value = 0, },
+						["SurfacePlaneInputs.Width"] = Input { Value = 1.9, },
+						["SurfacePlaneInputs.Height"] = Input { Value = 0.95, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.SubdivisionHeight"] = Input { Value = 1, },
+						MaterialInput = Input { SourceOp = "L_Bayangan", Source = "Output", },
+						["Transform3DOp.Translate.Y"] = Input { Value = -1.776, },
+						["Transform3DOp.Rotate.X"] = Input { Value = -90, },
+						["Transform3DOp.Translate.X"] = Input { Expression = "(6.6+(-5.02)*(min(max((time-162)/48,0),1)*min(max((time-162)/48,0),1)*(3-2*min(max((time-162)/48,0),1))))", },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.3, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input { Value = 0.8, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 825 } },
+				},
+			},
+		},
+		Render_Lantai = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "LantaiM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				R_LantaiScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "LantaiP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Bayangan_Black", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "Bayangan_Silver", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "Bayangan_Red", Source = "Output", },
+						SceneInput5 = Input { SourceOp = "Bayangan_Gold", Source = "Output", },
+						SceneInput6 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 858 } },
+				},
+				R_Lantai = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 239, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "R_LantaiScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 891 } },
+				},
+				LantaiM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "SinarM", Source = "Output", },
+						Foreground = Input { SourceOp = "R_Lantai", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 924 } },
+				},
+			},
+		},
+		Pantulan = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "PantulanM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 66 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				SemuaHP = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "HP_Graphite_BlackGerakXf", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "HP_Iolite_SilverGerakXf", Source = "Output", },
+						SceneInput3 = Input { SourceOp = "HP_Garnet_RedGerakXf", Source = "Output", },
+						SceneInput4 = Input { SourceOp = "HP_Native_GoldGerakXf", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 957 } },
+				},
+				PantulanMirror = Transform3D {
+					Inputs = {
+						SceneInput = Input { SourceOp = "SemuaHP", Source = "Output", },
+						["Transform3DOp.ScaleLock"] = Input { Value = 0, },
+						["Transform3DOp.Scale.Y"] = Input { Value = -1, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -3.56, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 990 } },
+				},
+				PantulanReflRScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "PantulanMirror", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1023 } },
+				},
+				PantulanReflR = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 239, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "PantulanReflRScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1056 } },
+				},
+				PantulanLembut = Blur {
+					Inputs = {
+						Input = Input { SourceOp = "PantulanReflR", Source = "Output", },
+						XBlurSize = Input { Value = 2.5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1089 } },
+				},
+				PantulanM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "LantaiM", Source = "Output", },
+						Foreground = Input { SourceOp = "PantulanLembut", Source = "Output", },
+						Blend = Input { Value = 0.24, },
+						EffectMask = Input { SourceOp = "R_Lantai", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1122 } },
+				},
+			},
+		},
+		Render_HP = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "HPM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				R_HPScene = Merge3D {
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "SemuaHP", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "Cam", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1155 } },
+				},
+				R_HP = Renderer3D {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 239, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						SceneInput = Input { SourceOp = "R_HPScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1188 } },
+				},
+				HPM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "PantulanM", Source = "Output", },
+						Foreground = Input { SourceOp = "R_HP", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1221 } },
+				},
+			},
+		},
+		Bloom = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "BloomHalus", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				BloomHalus = SoftGlow {
+					Inputs = {
+						Input = Input { SourceOp = "HPM", Source = "Output", },
+						XGlowSize = Input { Value = 28, },
+						Gain = Input { Value = 0.3, },
+						Threshold = Input { Value = 0.8, },
+						Blend = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1254 } },
+				},
+			},
+		},
+		Kabut_Asap = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "AsapM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Kabut_Asap = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/plates/latar_asap/g_0000.jpg",
+							FormatID = "JpegFormat",
+							StartFrame = 0,
+							Length = 240,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 239,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 33 } },
+				},
+				AsapAtur = BrightnessContrast {
+					Inputs = {
+						Input = Input { SourceOp = "L_Kabut_Asap", Source = "Output", },
+						Gain = Input { Value = 0.2, },
+						Saturation = Input { Value = 0.6, },
+						Gamma = Input { Value = 1, },
+						Contrast = Input { Value = 0, },
+						Brightness = Input { Value = 0, },
+						Lift = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1287 } },
+				},
+				AsapWarna = ColorCorrector {
+					Inputs = {
+						Input = Input { SourceOp = "AsapAtur", Source = "Output", },
+						MasterRedGain = Input { Value = 1.1, },
+						MasterGreenGain = Input { Value = 0.75, },
+						MasterBlueGain = Input { Value = 0.78, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 1320 } },
+				},
+				AsapM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "BloomHalus", Source = "Output", },
+						Foreground = Input { SourceOp = "AsapWarna", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Size = Input { Value = 1.5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 0 } },
+				},
+			},
+		},
+		Debu_Melayang = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "DebuM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 480, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Debu_Melayang = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/plates/latar_debu/g_0000.jpg",
+							FormatID = "JpegFormat",
+							StartFrame = 0,
+							Length = 240,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 239,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 66 } },
+				},
+				DebuAtur = BrightnessContrast {
+					Inputs = {
+						Input = Input { SourceOp = "L_Debu_Melayang", Source = "Output", },
+						Gain = Input { Value = 0.5, },
+						Saturation = Input { Value = 0.5, },
+						Gamma = Input { Value = 1, },
+						Contrast = Input { Value = 0, },
+						Brightness = Input { Value = 0, },
+						Lift = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 33 } },
+				},
+				DebuM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "AsapM", Source = "Output", },
+						Foreground = Input { SourceOp = "DebuAtur", Source = "Output", },
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						Size = Input { Value = 1.5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 66 } },
+				},
+			},
+		},
+		Vignet = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "VignetM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 640, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				VignetGradasi = Background {
+					Inputs = {
+						GlobalIn = Input { Value = 0, },
+						GlobalOut = Input { Value = 239, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1920, },
+						Type = Input { Value = FuID { "Gradient" }, },
+						GradientType = Input { Value = FuID { "Radial" }, },
+						Start = Input { Value = { 0.5, 0.5 }, },
+						End = Input { Value = { 1.519864, 0.5 }, },
+						Gradient = Input { Value = Gradient { Colors = { [0] = { 0, 0, 0, 0 }, [0.55] = { 0, 0, 0, 0 }, [1] = { 0, 0, 0, 0.42 } } }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 99 } },
+				},
+				VignetM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "DebuM", Source = "Output", },
+						Foreground = Input { SourceOp = "VignetGradasi", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 132 } },
+				},
+			},
+		},
+		Judul = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "JudulM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 800, 132 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Judul = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/judul.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1056 } },
+				},
+				JudulM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "VignetM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Judul", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point(0.5,(0.8125-0.012*(1-((min(max((time-6)/16,0),1)*min(max((time-6)/16,0),1)*(3-2*min(max((time-6)/16,0),1)))))))", },
+						Blend = Input { Expression = "((min(max((time-6)/16,0),1)*min(max((time-6)/16,0),1)*(3-2*min(max((time-6)/16,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 165 } },
+				},
+			},
+		},
+		Callout_48MP = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Callout_48MPSapu", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Titik_Callout_48MP = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/titik.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1089 } },
+				},
+				L_Callout_48MP = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/callout_48mp.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1122 } },
+				},
+				Titik_Callout_48MPM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "JudulM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Titik_Callout_48MP", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.56181+(-0.000563)*min(max((time-18)/3,0),1)+(-0.000565)*min(max((time-21)/3,0),1)+(-0.000545)*min(max((time-24)/3,0),1)+(-0.000507)*min(max((time-27)/3,0),1)+(-0.000452)*min(max((time-30)/3,0),1)+(-0.00038)*min(max((time-33)/3,0),1)+(-0.000292)*min(max((time-36)/3,0),1)+(-0.000191)*min(max((time-39)/3,0),1)+(-0.000075)*min(max((time-42)/3,0),1)+(0.000055)*min(max((time-45)/3,0),1)+(0.000202)*min(max((time-48)/3,0),1)+(-0.000246)*min(max((time-51)/3,0),1)+(-0.002422)*min(max((time-54)/3,0),1)+(-0.004007)*min(max((time-57)/3,0),1)+(-0.004626)*min(max((time-60)/3,0),1)+(-0.004287)*min(max((time-63)/3,0),1)+(-0.003213)*min(max((time-66)/3,0),1)+(-0.001798)*min(max((time-69)/3,0),1)),(0.560628+(0.000609)*min(max((time-18)/3,0),1)+(0.000633)*min(max((time-21)/3,0),1)+(0.000653)*min(max((time-24)/3,0),1)+(0.000671)*min(max((time-27)/3,0),1)+(0.000685)*min(max((time-30)/3,0),1)+(0.000696)*min(max((time-33)/3,0),1)+(0.000705)*min(max((time-36)/3,0),1)+(0.00071)*min(max((time-39)/3,0),1)+(0.000713)*min(max((time-42)/3,0),1)+(0.000714)*min(max((time-45)/3,0),1)+(0.000712)*min(max((time-48)/3,0),1)+(0.000709)*min(max((time-51)/3,0),1)+(0.000708)*min(max((time-54)/3,0),1)+(0.000706)*min(max((time-57)/3,0),1)+(0.000702)*min(max((time-60)/3,0),1)+(0.000695)*min(max((time-63)/3,0),1)+(0.000683)*min(max((time-66)/3,0),1)+(0.000664)*min(max((time-69)/3,0),1)))", },
+						Size = Input { Expression = "(0.75*iif(time<20,0,1-exp(-(time-20)/2.666667)*cos((time-20)*0.55))*min(max((72-time)/6,0),1))", },
+						Blend = Input { Expression = "iif(time>=20,1,0)*iif(time<72,1,0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 198 } },
+				},
+				Callout_48MPM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Titik_Callout_48MPM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Callout_48MP", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point(((0.56181+(-0.000563)*min(max((time-18)/3,0),1)+(-0.000565)*min(max((time-21)/3,0),1)+(-0.000545)*min(max((time-24)/3,0),1)+(-0.000507)*min(max((time-27)/3,0),1)+(-0.000452)*min(max((time-30)/3,0),1)+(-0.00038)*min(max((time-33)/3,0),1)+(-0.000292)*min(max((time-36)/3,0),1)+(-0.000191)*min(max((time-39)/3,0),1)+(-0.000075)*min(max((time-42)/3,0),1)+(0.000055)*min(max((time-45)/3,0),1)+(0.000202)*min(max((time-48)/3,0),1)+(-0.000246)*min(max((time-51)/3,0),1)+(-0.002422)*min(max((time-54)/3,0),1)+(-0.004007)*min(max((time-57)/3,0),1)+(-0.004626)*min(max((time-60)/3,0),1)+(-0.004287)*min(max((time-63)/3,0),1)+(-0.003213)*min(max((time-66)/3,0),1)+(-0.001798)*min(max((time-69)/3,0),1))+-0.189815),((0.560628+(0.000609)*min(max((time-18)/3,0),1)+(0.000633)*min(max((time-21)/3,0),1)+(0.000653)*min(max((time-24)/3,0),1)+(0.000671)*min(max((time-27)/3,0),1)+(0.000685)*min(max((time-30)/3,0),1)+(0.000696)*min(max((time-33)/3,0),1)+(0.000705)*min(max((time-36)/3,0),1)+(0.00071)*min(max((time-39)/3,0),1)+(0.000713)*min(max((time-42)/3,0),1)+(0.000714)*min(max((time-45)/3,0),1)+(0.000712)*min(max((time-48)/3,0),1)+(0.000709)*min(max((time-51)/3,0),1)+(0.000708)*min(max((time-54)/3,0),1)+(0.000706)*min(max((time-57)/3,0),1)+(0.000702)*min(max((time-60)/3,0),1)+(0.000695)*min(max((time-63)/3,0),1)+(0.000683)*min(max((time-66)/3,0),1)+(0.000664)*min(max((time-69)/3,0),1))+0.00625))", },
+						Blend = Input { Expression = "(iif(time>=22,1,0)*min(max((72-time)/6,0),1))", },
+						EffectMask = Input { SourceOp = "Callout_48MPSapu", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 231 } },
+				},
+				Callout_48MPSapu = RectangleMask {
+					Inputs = {
+						MaskWidth = Input { Value = 1080, },
+						MaskHeight = Input { Value = 1920, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((((0.56181+(-0.000563)*min(max((time-18)/3,0),1)+(-0.000565)*min(max((time-21)/3,0),1)+(-0.000545)*min(max((time-24)/3,0),1)+(-0.000507)*min(max((time-27)/3,0),1)+(-0.000452)*min(max((time-30)/3,0),1)+(-0.00038)*min(max((time-33)/3,0),1)+(-0.000292)*min(max((time-36)/3,0),1)+(-0.000191)*min(max((time-39)/3,0),1)+(-0.000075)*min(max((time-42)/3,0),1)+(0.000055)*min(max((time-45)/3,0),1)+(0.000202)*min(max((time-48)/3,0),1)+(-0.000246)*min(max((time-51)/3,0),1)+(-0.002422)*min(max((time-54)/3,0),1)+(-0.004007)*min(max((time-57)/3,0),1)+(-0.004626)*min(max((time-60)/3,0),1)+(-0.004287)*min(max((time-63)/3,0),1)+(-0.003213)*min(max((time-66)/3,0),1)+(-0.001798)*min(max((time-69)/3,0),1))-0.427778*(min(max((time-23)/14,0),1)*min(max((time-23)/14,0),1)*(3-2*min(max((time-23)/14,0),1))))+1.2),0.5)", },
+						Width = Input { Value = 2.4, },
+						Height = Input { Value = 4, },
+						SoftEdge = Input { Value = 0.01, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 264 } },
+				},
+			},
+		},
+		Callout_Layar = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Callout_LayarSapu", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 160, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_Titik_Callout_Layar = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/titik.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1155 } },
+				},
+				L_Callout_Layar = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/callout_layar.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1188 } },
+				},
+				Titik_Callout_LayarM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Callout_48MPM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Titik_Callout_Layar", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.447662+(-0.0004)*min(max((time-110)/3,0),1)+(-0.000517)*min(max((time-113)/3,0),1)+(-0.000618)*min(max((time-116)/3,0),1)+(-0.000701)*min(max((time-119)/3,0),1)+(-0.000767)*min(max((time-122)/3,0),1)+(-0.000814)*min(max((time-125)/3,0),1)+(-0.000841)*min(max((time-128)/3,0),1)+(-0.000845)*min(max((time-131)/3,0),1)+(-0.000826)*min(max((time-134)/3,0),1)+(-0.00078)*min(max((time-137)/3,0),1)+(-0.000708)*min(max((time-140)/3,0),1)+(-0.000608)*min(max((time-143)/3,0),1)+(-0.000479)*min(max((time-146)/3,0),1)+(-0.000321)*min(max((time-149)/3,0),1)+(0.000185)*min(max((time-152)/3,0),1)+(0.001562)*min(max((time-155)/3,0),1)+(0.002628)*min(max((time-158)/2,0),1)),(0.460885+(-0.000365)*min(max((time-110)/3,0),1)+(-0.000381)*min(max((time-113)/3,0),1)+(-0.000393)*min(max((time-116)/3,0),1)+(-0.000402)*min(max((time-119)/3,0),1)+(-0.000409)*min(max((time-122)/3,0),1)+(-0.000412)*min(max((time-125)/3,0),1)+(-0.000411)*min(max((time-128)/3,0),1)+(-0.000408)*min(max((time-131)/3,0),1)+(-0.000401)*min(max((time-134)/3,0),1)+(-0.000391)*min(max((time-137)/3,0),1)+(-0.000378)*min(max((time-140)/3,0),1)+(-0.000362)*min(max((time-143)/3,0),1)+(-0.000343)*min(max((time-146)/3,0),1)+(-0.000321)*min(max((time-149)/3,0),1)+(0.000866)*min(max((time-152)/3,0),1)+(0.002971)*min(max((time-155)/3,0),1)+(0.002926)*min(max((time-158)/2,0),1)))", },
+						Size = Input { Expression = "(0.75*iif(time<112,0,1-exp(-(time-112)/2.666667)*cos((time-112)*0.55))*min(max((160-time)/6,0),1))", },
+						Blend = Input { Expression = "iif(time>=112,1,0)*iif(time<160,1,0)", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 297 } },
+				},
+				Callout_LayarM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Titik_Callout_LayarM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Callout_Layar", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point(((0.447662+(-0.0004)*min(max((time-110)/3,0),1)+(-0.000517)*min(max((time-113)/3,0),1)+(-0.000618)*min(max((time-116)/3,0),1)+(-0.000701)*min(max((time-119)/3,0),1)+(-0.000767)*min(max((time-122)/3,0),1)+(-0.000814)*min(max((time-125)/3,0),1)+(-0.000841)*min(max((time-128)/3,0),1)+(-0.000845)*min(max((time-131)/3,0),1)+(-0.000826)*min(max((time-134)/3,0),1)+(-0.00078)*min(max((time-137)/3,0),1)+(-0.000708)*min(max((time-140)/3,0),1)+(-0.000608)*min(max((time-143)/3,0),1)+(-0.000479)*min(max((time-146)/3,0),1)+(-0.000321)*min(max((time-149)/3,0),1)+(0.000185)*min(max((time-152)/3,0),1)+(0.001562)*min(max((time-155)/3,0),1)+(0.002628)*min(max((time-158)/2,0),1))+0.184722),((0.460885+(-0.000365)*min(max((time-110)/3,0),1)+(-0.000381)*min(max((time-113)/3,0),1)+(-0.000393)*min(max((time-116)/3,0),1)+(-0.000402)*min(max((time-119)/3,0),1)+(-0.000409)*min(max((time-122)/3,0),1)+(-0.000412)*min(max((time-125)/3,0),1)+(-0.000411)*min(max((time-128)/3,0),1)+(-0.000408)*min(max((time-131)/3,0),1)+(-0.000401)*min(max((time-134)/3,0),1)+(-0.000391)*min(max((time-137)/3,0),1)+(-0.000378)*min(max((time-140)/3,0),1)+(-0.000362)*min(max((time-143)/3,0),1)+(-0.000343)*min(max((time-146)/3,0),1)+(-0.000321)*min(max((time-149)/3,0),1)+(0.000866)*min(max((time-152)/3,0),1)+(0.002971)*min(max((time-155)/3,0),1)+(0.002926)*min(max((time-158)/2,0),1))+0.00625))", },
+						Blend = Input { Expression = "(iif(time>=114,1,0)*min(max((160-time)/6,0),1))", },
+						EffectMask = Input { SourceOp = "Callout_LayarSapu", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 330 } },
+				},
+				Callout_LayarSapu = RectangleMask {
+					Inputs = {
+						MaskWidth = Input { Value = 1080, },
+						MaskHeight = Input { Value = 1920, },
+						UseFrameFormatSettings = Input { Value = 0, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((((0.447662+(-0.0004)*min(max((time-110)/3,0),1)+(-0.000517)*min(max((time-113)/3,0),1)+(-0.000618)*min(max((time-116)/3,0),1)+(-0.000701)*min(max((time-119)/3,0),1)+(-0.000767)*min(max((time-122)/3,0),1)+(-0.000814)*min(max((time-125)/3,0),1)+(-0.000841)*min(max((time-128)/3,0),1)+(-0.000845)*min(max((time-131)/3,0),1)+(-0.000826)*min(max((time-134)/3,0),1)+(-0.00078)*min(max((time-137)/3,0),1)+(-0.000708)*min(max((time-140)/3,0),1)+(-0.000608)*min(max((time-143)/3,0),1)+(-0.000479)*min(max((time-146)/3,0),1)+(-0.000321)*min(max((time-149)/3,0),1)+(0.000185)*min(max((time-152)/3,0),1)+(0.001562)*min(max((time-155)/3,0),1)+(0.002628)*min(max((time-158)/2,0),1))+0.417593*(min(max((time-115)/14,0),1)*min(max((time-115)/14,0),1)*(3-2*min(max((time-115)/14,0),1))))-1.2),0.5)", },
+						Width = Input { Value = 2.4, },
+						Height = Input { Value = 4, },
+						SoftEdge = Input { Value = 0.01, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 363 } },
+				},
+			},
+		},
+		Teks_Warna = GroupOperator {
+			NameSet = true,
+			Inputs = ordered() {
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "Nama_GoldM", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 320, 198 }, Flags = { AllowPan = false, AutoSnap = true, RemoveRouters = true }, Size = { 220, 120, 110, 22 }, Direction = "Horizontal", PipeStyle = "Direct", Scale = 1, Offset = { 0, 0 } },
+			Tools = ordered() {
+				L_SubWarna = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/sub_warna.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1221 } },
+				},
+				L_Nama_Black = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/nama_black.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1254 } },
+				},
+				L_Nama_Silver = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/nama_silver.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1287 } },
+				},
+				L_Nama_Red = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/nama_red.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1320 } },
+				},
+				L_Nama_Gold = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "D:/Video Kerja/Cinema Shots/Xperia 1 VIII/tex/nama_gold.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 239,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 239
+						}
+					},
+					Inputs = {
+						GlobalOut = Input { Value = 239, },
+						PostMultiplyByAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 1353 } },
+				},
+				SubWarnaM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Callout_LayarM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_SubWarna", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point(0.5,(0.755208-0.01*(1-((min(max((time-200)/14,0),1)*min(max((time-200)/14,0),1)*(3-2*min(max((time-200)/14,0),1)))))))", },
+						Blend = Input { Expression = "((min(max((time-200)/14,0),1)*min(max((time-200)/14,0),1)*(3-2*min(max((time-200)/14,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 396 } },
+				},
+				Nama_BlackM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "SubWarnaM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Nama_Black", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.219003+(0.000315)*min(max((time-206)/4,0),1)+(-0.000621)*min(max((time-210)/4,0),1)+(-0.001046)*min(max((time-214)/4,0),1)+(-0.001266)*min(max((time-218)/4,0),1)+(-0.001276)*min(max((time-222)/4,0),1)+(-0.00107)*min(max((time-226)/4,0),1)+(-0.000642)*min(max((time-230)/4,0),1)+(-0.000091)*min(max((time-234)/4,0),1)),((0.344192+(0.000383)*min(max((time-206)/4,0),1)+(-0.000228)*min(max((time-210)/4,0),1)+(-0.000384)*min(max((time-214)/4,0),1)+(-0.000464)*min(max((time-218)/4,0),1)+(-0.000468)*min(max((time-222)/4,0),1)+(-0.000393)*min(max((time-226)/4,0),1)+(-0.000236)*min(max((time-230)/4,0),1)+(-0.000033)*min(max((time-234)/4,0),1))-0.008*(1-((min(max((time-206)/10,0),1)*min(max((time-206)/10,0),1)*(3-2*min(max((time-206)/10,0),1)))))))", },
+						Blend = Input { Expression = "((min(max((time-206)/10,0),1)*min(max((time-206)/10,0),1)*(3-2*min(max((time-206)/10,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 429 } },
+				},
+				Nama_SilverM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Nama_BlackM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Nama_Silver", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.405333+(-0.000251)*min(max((time-211)/4,0),1)+(-0.000376)*min(max((time-215)/4,0),1)+(-0.000433)*min(max((time-219)/4,0),1)+(-0.000418)*min(max((time-223)/4,0),1)+(-0.00033)*min(max((time-227)/4,0),1)+(-0.000168)*min(max((time-231)/4,0),1)+(-0.000008)*min(max((time-235)/4,0),1)),((0.343433+(-0.000277)*min(max((time-211)/4,0),1)+(-0.000417)*min(max((time-215)/4,0),1)+(-0.000479)*min(max((time-219)/4,0),1)+(-0.000463)*min(max((time-223)/4,0),1)+(-0.000366)*min(max((time-227)/4,0),1)+(-0.000186)*min(max((time-231)/4,0),1)+(-0.000009)*min(max((time-235)/4,0),1))-0.008*(1-((min(max((time-211)/10,0),1)*min(max((time-211)/10,0),1)*(3-2*min(max((time-211)/10,0),1)))))))", },
+						Blend = Input { Expression = "((min(max((time-211)/10,0),1)*min(max((time-211)/10,0),1)*(3-2*min(max((time-211)/10,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 462 } },
+				},
+				Nama_RedM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Nama_SilverM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Nama_Red", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.595486+(0.000397)*min(max((time-216)/4,0),1)+(0.000436)*min(max((time-220)/4,0),1)+(0.000404)*min(max((time-224)/4,0),1)+(0.000297)*min(max((time-228)/4,0),1)+(0.000116)*min(max((time-232)/4,0),1)),((0.341942+(-0.000446)*min(max((time-216)/4,0),1)+(-0.000489)*min(max((time-220)/4,0),1)+(-0.000452)*min(max((time-224)/4,0),1)+(-0.000333)*min(max((time-228)/4,0),1)+(-0.00013)*min(max((time-232)/4,0),1))-0.008*(1-((min(max((time-216)/10,0),1)*min(max((time-216)/10,0),1)*(3-2*min(max((time-216)/10,0),1)))))))", },
+						Blend = Input { Expression = "((min(max((time-216)/10,0),1)*min(max((time-216)/10,0),1)*(3-2*min(max((time-216)/10,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 495 } },
+				},
+				Nama_GoldM = Merge {
+					Inputs = {
+						Background = Input { SourceOp = "Nama_RedM", Source = "Output", },
+						Foreground = Input { SourceOp = "L_Nama_Gold", Source = "Output", },
+						Center = Input { Value = { 0.5, 0.5 }, Expression = "Point((0.787621+(0.001299)*min(max((time-221)/4,0),1)+(0.001146)*min(max((time-225)/4,0),1)+(0.000773)*min(max((time-229)/4,0),1)+(0.000199)*min(max((time-233)/4,0),1)),((0.340237+(-0.000494)*min(max((time-221)/4,0),1)+(-0.000436)*min(max((time-225)/4,0),1)+(-0.000294)*min(max((time-229)/4,0),1)+(-0.000076)*min(max((time-233)/4,0),1))-0.008*(1-((min(max((time-221)/10,0),1)*min(max((time-221)/10,0),1)*(3-2*min(max((time-221)/10,0),1)))))))", },
+						Blend = Input { Expression = "((min(max((time-221)/10,0),1)*min(max((time-221)/10,0),1)*(3-2*min(max((time-221)/10,0),1))))", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 528 } },
+				},
+			},
+		},
+		MediaOut1 = MediaOut {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input { SourceOp = "Nama_GoldM", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 0 } },
+		},
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			FrameFormat = {
+				Width = 1080,
+				Height = 1920,
+				Rate = 30,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 239
+			},
+		}
+	},
+}

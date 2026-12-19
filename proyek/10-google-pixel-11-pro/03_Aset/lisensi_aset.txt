@@ -1,0 +1,203 @@
+DAFTAR ASET & LISENSI - Google Pixel 11 Pro
+============================================================
+
+Semua aset pihak ketiga di video ini berlisensi bebas pakai komersial (termasuk YouTube).
+Aset dengan lisensi yang MEWAJIBKAN atribusi ditandai [ATRIBUSI] - cantumkan di deskripsi video.
+
+FOOTAGE (dipakai sebagai latar bergerak di belakang HP (revisi 2026-12-06): diperlambat, diredupkan, diblur, dipotong 9:16 per adegan; kota_timelapse juga sebagai pemandangan di zoom adegan 06)
+------------------------------------------------------------
+- gelap_cahaya_01_vertical_abstract_visuals_V_mixkit101422.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/vertical-abstract-visuals-101422/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- gelap_cahaya_02_abstract_red_glow_V_mixkit101432.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/abstract-red-glow-101432/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- gelap_cahaya_03_flowing_yellow_lights_background_V_mixkit101425.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/flowing-yellow-lights-background-101425/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- gelap_cahaya_04_vibrant_orange_lights_V_mixkit101424.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/vibrant-orange-lights-101424/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- asap_kabut_01_black_background_with_smoke_foregr_V_mixkit1968.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/black-background-with-smoke-foreground-1968/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- asap_kabut_02_smoke_with_black_background_black_V_mixkit1966.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/smoke-with-black-background-black-and-white-1966/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- partikel_bokeh_01_vertical_video_of_bokeh_defocused_V_mixkit44694.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/vertical-video-of-bokeh-defocused-lights-of-an-avenue-at-44694/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- partikel_bokeh_02_vertical_shot_of_colorful_bokeh_li_V_mixkit99858.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/vertical-shot-of-colorful-bokeh-lights-against-a-dark-background-99858/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- partikel_bokeh_03_vertical_video_of_blurred_bokeh_li_V_mixkit99852.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/vertical-video-of-blurred-bokeh-lights-against-deep-blue-background-99852/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- partikel_bokeh_04_dust_floating_on_black_background_H_mixkit47285.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/dust-floating-on-black-background-47285/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- partikel_bokeh_05_luminous_particles_on_black_backgr_H_mixkit18142.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/luminous-particles-on-black-background-18142/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- partikel_bokeh_06_golden_particles_rising_in_a_digit_H_mixkit14154.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/golden-particles-rising-in-a-digital-world-14154/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- kota_timelapse_02_night_panorama_of_the_skyscrapers_V_mixkit40654.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/night-panorama-of-the-skyscrapers-of-a-big-city-40654/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+- abstrak_glitch_06_black_tunnel_with_neon_lights_and_H_mixkit27175.mp4
+  sumber : Mixkit  https://mixkit.co/free-stock-video/black-tunnel-with-neon-lights-and-square-27175/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+
+SUARA AI (VO DAN NYANYIAN)
+------------------------------------------------------------
+- 01_Naskah_VO/voiceover.mp3 (91,1 detik) - dibuat oleh adez, dipakai apa adanya (hanya dinormalkan -16 LUFS + kompresi ringan).
+  Catatan: kalau VO ini dibuat dengan ElevenLabs paket gratis, judul YouTube wajib memuat "elevenlabs.io" (seperti Poco M3).
+
+FOTO (tampil di video)
+------------------------------------------------------------
+- foto/kota_malam_mixkit40654.png (satu frame, dipakai sebagai pemandangan kota di jendela zoom kamera)
+  judul  : "Night panorama of the skyscrapers of a big city" - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-stock-video/night-panorama-of-the-skyscrapers-of-a-big-city-40654/
+  lisensi: Mixkit Stock Video Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#videoFree
+  dipakai: adegan 06 (zoom 100x); diambil dari Pustaka Footage (Hook/05_kota_timelapse)
+- logo/google_2015_logo_pd.png (dari google_2015_logo_pd.svg)
+  judul  : "Google 2015 logo.svg" - Google
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Google_2015_logo.svg
+  lisensi: domain publik (logo teks sederhana). Merek dagang milik Google LLC, dipakai secara editorial untuk menyebut produk.
+  dipakai: adegan 13 (reveal), dibuat versi putih polos
+- logo/google_g_logo_pd.png (dari google_g_logo_pd.svg)
+  judul  : "Google \"G\" logo.svg" - Google
+  sumber : Wikimedia Commons  https://commons.wikimedia.org/wiki/File:Google_%22G%22_logo.svg
+  lisensi: domain publik (bentuk sederhana). Merek dagang milik Google LLC, dipakai secara editorial.
+  dipakai: huruf "G" logam di punggung HP (hanya terlihat mulai adegan 13; adegan 01-12 versi tanpa logo)
+- peta/ne_110m_land.geojson
+  judul  : Natural Earth 1:110m Land - Natural Earth
+  sumber : https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/
+  lisensi: domain publik (bebas dipakai tanpa izin dan tanpa atribusi)
+  dipakai: adegan 11 (peta titik dunia, rute impor Amerika Serikat - Indonesia), digambar ulang jadi titik-titik
+- [ATRIBUSI] foto/emoji_fluent/*.png (23 ikon 3D)
+  judul  : Fluent Emoji (3D) - Microsoft Corporation
+  sumber : GitHub  https://github.com/microsoft/fluentui-emoji  (daftar URL per file: foto/emoji_fluent/_sumber.json)
+  lisensi: MIT License  https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+  dipakai: ikon kontak (ibu, pacar, bos), termometer, kopi, game, siput, pesawat, paket, kalender, matahari, lonceng senyap,
+           petir, stopwatch, mata, kilau, balon chat, piala, dilarang, colokan, baterai, kaca pembesar, HP
+
+MUSIK LATAR (BGM, dari Pustaka Audio)
+------------------------------------------------------------
+- teknologi_futuristik_04_digital_clouds_alejandro_maga_a_a_m_mixkit175.mp3
+  judul  : Digital Clouds - Alejandro Magaña (A. M.)
+  sumber : Mixkit  https://mixkit.co/free-stock-music/tag/technology/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 02-07 (misteri teknologi, mulai detik ke-5 setelah hook tanpa musik)
+- tegang_thriller_09_sci_fi_score_arulo_mixkit464.mp3
+  judul  : Sci-Fi Score - Arulo
+  sumber : Mixkit  https://mixkit.co/free-stock-music/mood/tension/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 08-12 (tegang, masuk di kata "Tapi..." sampai sebelum reveal)
+- teknologi_futuristik_12_better_times_are_coming_alejandro_maga_a_a_m_mixkit173.mp3
+  judul  : Better Times are Coming - Alejandro Magaña (A. M.)
+  sumber : Mixkit  https://mixkit.co/free-stock-music/tag/technology/
+  lisensi: Mixkit Stock Music Free License (bebas komersial termasuk YouTube, tanpa atribusi) https://mixkit.co/license/#musicFree
+  dipakai: adegan 13-15 (cerah untuk reveal dan CTA)
+
+EFEK SUARA (SFX, dari Pustaka Audio)
+------------------------------------------------------------
+- telepon_13_phone_vibration_fs515295.mp3
+  judul  : Phone vibration - Breviceps
+  sumber : Freesound  https://freesound.org/people/Breviceps/sounds/515295/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- riser_swell_10_mysterious_long_swell_mixkit2671.mp3
+  judul  : Mysterious long swell - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/swell/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- nokia_riser_1_short.mp3
+  judul  : riser_1_short - pengguna Freesound (lihat halaman)
+  sumber : Freesound  https://freesound.org/s/685256/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- magic_sparkle_12_item_sparkle_fs545238.mp3
+  judul  : Item Sparkle - Mr._Fritz_
+  sumber : Freesound  https://freesound.org/people/Mr._Fritz_/sounds/545238/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- pop_04_bubble_pop_up_alert_notificati_mixkit2357.mp3
+  judul  : Bubble pop up alert notification - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/pop/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- ding_chime_11_correct_mp3_fs335908.mp3
+  judul  : Correct.mp3 - LittleRainySeasons
+  sumber : Freesound  https://freesound.org/people/LittleRainySeasons/sounds/335908/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- whoosh_02_cinematic_whoosh_fast_transiti_mixkit1492.mp3
+  judul  : Cinematic whoosh fast transition - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- stamp_05_thump_mp3_fs683031.mp3
+  judul  : Thump.mp3 - mpuffenbarger
+  sumber : Freesound  https://freesound.org/people/mpuffenbarger/sounds/683031/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- ui_click_10_on_or_off_light_switch_tap_mixkit2585.mp3
+  judul  : On or off light switch tap - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/click/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- beep_scan_hightech_14_3rd_blip_aiff_fs545272.mp3
+  judul  : 3rd blip.aiff - jack13_89
+  sumber : Freesound  https://freesound.org/people/jack13_89/sounds/545272/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- beep_scan_hightech_11_scanner_beep_wav_fs202530.mp3
+  judul  : scanner beep.wav - kalisemorrison
+  sumber : Freesound  https://freesound.org/people/kalisemorrison/sounds/202530/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- stamp_02_stamp_fs362624.mp3
+  judul  : Stamp - kermite607
+  sumber : Freesound  https://freesound.org/people/kermite607/sounds/362624/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- error_salah_13_wrong_buzzer_fs331912.mp3
+  judul  : Wrong Buzzer - KevinVG207
+  sumber : Freesound  https://freesound.org/people/KevinVG207/sounds/331912/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- uang_koin_13_cha_ching_wav_fs351304.mp3
+  judul  : Cha Ching.wav - deleted_user_96253
+  sumber : Freesound  https://freesound.org/people/deleted_user_96253/sounds/351304/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- impact_hit_02_big_cinematic_impact_mixkit788.mp3
+  judul  : Big cinematic impact - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/impact/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- nokia_reveal_1_shine_chime.mp3
+  judul  : reveal_1_shine_chime - pengguna Freesound (lihat halaman)
+  sumber : Freesound  https://freesound.org/s/879797/
+  lisensi: Creative Commons 0 / domain publik (Freesound) https://creativecommons.org/publicdomain/zero/1.0/
+- jam_tik_countdown_05_fast_wall_clock_ticking_mixkit1063.mp3
+  judul  : Fast wall clock ticking - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/clock/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- whoosh_04_fast_rocket_whoosh_mixkit1714.mp3
+  judul  : Fast rocket whoosh - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/whoosh/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+- magic_sparkle_07_sweeping_sparkle_presentation_mixkit2633.mp3
+  judul  : Sweeping sparkle presentation intro - Mixkit
+  sumber : Mixkit  https://mixkit.co/free-sound-effects/magic/
+  lisensi: Mixkit Sound Effects Free License (bebas komersial, tanpa atribusi) https://mixkit.co/license/#sfxFree
+
+DIBUAT SENDIRI (tanpa lisensi pihak ketiga)
+------------------------------------------------------------
+Model HP Pixel 11 Pro (3D di Fusion + tekstur punggung, bar kamera, lampu HiLight, layar), latar, panggung, label garis penunjuk,
+kartu harga, pita LED harga, meter kecerahan, grafik batang, kartu RAM, jendela zoom kamera, pilar fitur, tombol CTA,
+ikon kilau empat sudut (bukan logo Gemini), angka berjalan: semuanya digambar dengan skrip (04_Edit/gen) - milik proyek ini.
+Isi layar HP (beranda, panggilan, kamera) juga digambar sendiri, tanpa tangkapan layar asli.
+
+FONT
+------------------------------------------------------------
+- Poppins (Regular, Medium, SemiBold, Bold, ExtraBold, Black) - Indian Type Foundry, Google Fonts  https://fonts.google.com/specimen/Poppins
+  lisensi: SIL Open Font License 1.1 (bebas komersial, tanpa atribusi di video). File: 03_Aset/font
+
+REFERENSI GAYA (hanya acuan, TIDAK ada gambarnya di video)
+------------------------------------------------------------
+- Google Store, halaman Pixel 11 Pro (warna Canyon/Olive/Fog/Obsidian, bentuk bar kamera, letak logo G, HiLight)
+- Teaser resmi Google Pixel 11 (tampilan gelap + cahaya pinggir di bar kamera)
+- Video tutorial Blender "Top 1% Cinematic 3D Animations" + dokumen promptnya (pola shot sinematik, label, pencahayaan)
+
+ATRIBUSI WAJIB (salin ke deskripsi video)
+------------------------------------------------------------
+3D icons: Fluent Emoji by Microsoft Corporation (MIT License) - https://github.com/microsoft/fluentui-emoji
