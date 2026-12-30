@@ -30,7 +30,7 @@ Semua sudah dicoba lewat skrip di Resolve Studio 21.1.0.14 pada 30 Desember 2026
 - ResolveFX: awalan `ofx.com.blackmagicdesign.resolvefx.` dan gambar masuk lewat `Source`:
   - AnalogDamage: pluginPreset (PRESET_CLEAN_VHS, PRESET_OLD_VHS, PRESET_SECURITY, PRESET_1960S_BW, PRESET_EARLY_TV) diabaikan kalau dipasang lewat file .comp, jadi isi parameternya satu per satu. Bawaannya bingkai TV 4:3: pakai scanAspect 1.7778, scanHShift 0, scanVShift 0, scanVScale 1, scanOverscan 0.9 (di atas 1 gambar mengecil), lalu zoom klipnya 1.10
   - Glow: threshold, spread, hvRatio, brightness, colorRed/Green/Blue, outputSelection
-  - Lightray: threshold, xyPosition, length, soften, brightness, raysDirection RAYS_BEARING_RADIAL. Hasilnya berlatar hitam pekat, jadi klip judulnya wajib Composite Mode Screen. Hasilnya berlatar hitam pekat, jadi klip judulnya wajib Composite Mode Screen
+  - Lightray: threshold, xyPosition, length, soften, brightness, raysDirection RAYS_BEARING_RADIAL. Hasilnya berlatar hitam pekat, jadi klip judulnya wajib Composite Mode Screen.
   - MotionTrails: trailLength, dropoff. Mirror: mirrorPlacement MIRROR_PLACEMENT_KALEIDOSCOPE / _ROSETTE / _INDIVIDUAL, kaleidoscopeSize, kaleidoscopeSides, kaleidoscopeAngle, angle1
   - EdgeDetect: edgeWidth, Brightness, RGBColorRed/Green/Blue. CameraShake: MotionScale, SpeedScale, RAmpl, ZoomCrop, MotionBlurAmt
   - NoiseReduction: neighbourhoodWidth, temporalLumaThresh, temporalChromaThresh, spatialLumaThresh, spatialChromaThresh. CinematicHaze: atmStrength, atmDensity, atmScattering. FilmDamage, PrismBlur (BlurStrength, AberrationStrength), StopMotion (frameRepeat)
