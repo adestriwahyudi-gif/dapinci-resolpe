@@ -1,0 +1,12 @@
+import sys; sys.path.insert(0, '/tmp/efek')
+from fus import *
+c = Comp(14); m = media(c); c.g('Relight_Kratos')
+r = c.tambah('Relight', 'Cahaya', Input=Dari(m), RelightingMapPreview=1, LightingMode=1, LightSource=Titik2([(0, (.12, .95)), (13, (.30, .86))], 'halus'), LightHeight=.42, Brightness=Kunci([(0, .5), (6, 2.6), (13, 2.2)], 'halus'), Reach=.75, Contrast=.1, Glossiness=.25, ShadowSoftness=.5)
+w = c.tambah('BrightnessContrast', 'Warna_Netral', Input=Dari(r), Saturation=0.)
+w = c.tambah('ColorGain', 'Warna_Cahaya', Input=Dari(w), GainRed=1.35, GainGreen=.62, GainBlue=.34)
+t = c.tambah('Merge', 'Kena_Cahaya', Background=Dari(m), Foreground=Dari(w), ApplyMode=Id('Multiply'), PerformDepthMerge=0)
+d = c.tambah('BrightnessContrast', 'Sisi_Gelap', Input=Dari(m), Gain=.62, Saturation=.75)
+o = c.tambah('Merge', 'Gabung_Cahaya', Background=Dari(d), Foreground=Dari(t), ApplyMode=Id('Screen'), PerformDepthMerge=0)
+k = c.tambah('BitmapMask', 'Siluet', Image=Dari(m), Channel=Id('Alpha')); b = c.tambah('Background', 'Kosong', **dict(c.umum(), TopLeftAlpha=0))
+z = c.tambah('Merge', 'Hasil', Background=Dari(b), Foreground=Dari(o), EffectMask=Dari(k, 'Mask'), PerformDepthMerge=0); c.g(None)
+c.simpan('/tmp/bersama/trailer/kirim/r11_relight.comp', z)

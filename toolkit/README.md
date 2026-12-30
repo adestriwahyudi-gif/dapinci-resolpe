@@ -6,6 +6,7 @@
 | `fusion-kit/arsip-v4/` | pipeline v4 (Nothing, Minimal, TriFold, Vivo, Poco) | |
 | `claude-build/` | hub tombol "Claude Build" / "Claude Status" di menu Workspace > Scripts | [04-otomasi-resolve-claude](../docs/04-otomasi-resolve-claude.md) |
 | `transisi-smooth/` | paket 18 transisi Fusion (.drfx siap instal) + generator | [17-transisi-fusion-drfx](../docs/17-transisi-fusion-drfx.md) |
+| `efek-davinci/` | judul Follower, speed ramp, topeng pena, potongan tokoh, pelacak bidang, preset judul, alat cek render | [19-teknik-editing-dari-44-tutorial](../docs/19-teknik-editing-dari-44-tutorial.md) |
 | `pustaka-audio/` | pembuat ulang Pustaka Audio (Mixkit, Freesound CC0) | [12-aset-lisensi-dan-pustaka](../docs/12-aset-lisensi-dan-pustaka.md) |
 | `pustaka-footage/` | pembuat ulang Pustaka Footage (95 klip Mixkit) + daftar lisensi | sama |
 | `audit-node/` | analisa dan pelangsingan comp Fusion (bake statis ke PNG) | [06-fusion-3d-dan-sinematik](../docs/06-fusion-3d-dan-sinematik.md) |

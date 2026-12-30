@@ -23,6 +23,7 @@ Jalur folder di skrip memakai placeholder **`D:/Video Kerja`**. Ganti dengan fol
 | 15 | Demo Foto 3D HP | foto produk jadi 3D di Fusion | demo | sendiri |
 | 16 | Komodo | sains hewan gaya Adalah.67, teks tanpa VO, 58 s | timeline jadi, menunggu cek | kit terbaru (common sendiri) |
 | 17 | Lore Miya | audio VO + BGM + SFX | audio | sendiri |
+| 18 | [Trailer channel game](18-trailer-channel-game/) | landscape 76 s, latihan 38 teknik dari 44 tutorial | timeline jadi, render final menunggu cek | `toolkit/efek-davinci/` |
 
 "Kit" = file bersama yang tidak diulang di folder proyek:
 - **kit terbaru** = `toolkit/fusion-kit/` (common, fgen, k2d, k3d, tx, vo_align, mkfinal, mklisensi).

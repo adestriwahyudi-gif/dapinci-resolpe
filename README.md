@@ -8,10 +8,10 @@ dengan bantuan Claude. Isinya sudah dirapikan dan di-upgrade dari catatan kerja 
 
 | Folder | Isi |
 |---|---|
-| [`docs/`](docs/) | 18 panduan bahasa Indonesia: aturan kerja, fitur Resolve 21, otomasi lewat Claude, alur produksi, Fusion 3D, color, sound, naskah, caption, gaya visual, aset & lisensi, VO, kebijakan YouTube, riset HP 2026, ide konten, transisi, jebakan & solusi |
+| [`docs/`](docs/) | 19 panduan bahasa Indonesia: aturan kerja, fitur Resolve 21, otomasi lewat Claude, alur produksi, Fusion 3D, color, sound, naskah, caption, gaya visual, aset & lisensi, VO, kebijakan YouTube, riset HP 2026, ide konten, transisi, jebakan & solusi, teknik dari 44 tutorial |
 | [`skills/`](skills/) | skill Claude buatan sendiri (editor Resolve v2, naskah produk, naskah humor) siap dipasang di akun lain |
-| [`toolkit/`](toolkit/) | generator comp Fusion dari Python, hub Claude Build, paket 18 transisi `.drfx`, pembuat pustaka audio/footage, audit node |
-| [`proyek/`](proyek/) | arsip 17 video: skrip generator, naskah, storyboard, daftar lisensi, LUT |
+| [`toolkit/`](toolkit/) | generator comp Fusion dari Python, hub Claude Build, paket 18 transisi `.drfx`, efek dan judul animasi lewat skrip, pembuat pustaka audio/footage, audit node |
+| [`proyek/`](proyek/) | arsip 18 video: skrip generator, naskah, storyboard, daftar lisensi, LUT |
 | [`CLAUDE.md`](CLAUDE.md) | aturan untuk sesi Claude yang membuka repo ini |
 
 ## Mulai dari mana
