@@ -30,7 +30,7 @@ Pasang comp di atas video transparan (ProRes 4444), karena foto diam di timeline
 2. Salin foldernya ke `%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Titles\`.
 3. Buka ulang Resolve, lalu cari di Edit > Effects > Titles.
 
-Status 31 Des 2026: filenya sudah lolos cek tanda kurung, tetapi **belum dicoba di Resolve**.
+Status 31 Des 2026: filenya sudah lolos cek tanda kurung dan ekspresi Lua, tetapi **belum dicoba di Resolve**.
 
 ## Jalur folder
 `/tmp/pc/` = folder kerja di PC yang disalin ke mesin skrip, `/tmp/bersama/` = folder bersama, `/tmp/klip/` = klip kerja. Ganti sesuai tempatmu.
