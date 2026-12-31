@@ -1,0 +1,2044 @@
+{
+"klip": [
+{
+"adegan": "Adegan 01",
+"trek": 1,
+"sumber": "er_ksatria_menghadap_cahaya",
+"a": 0,
+"b": 52,
+"rec": 0,
+"lama": 91,
+"alir": 1,
+"grup": "ER",
+"comp": "c01_sinar.comp"
+},
+{
+"adegan": "Adegan 01",
+"trek": 2,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 91,
+"rec": 0,
+"lama": 91,
+"comp": "t01_judul.comp",
+"nama": "Judul TIDAK ADA YANG MATI"
+},
+{
+"adegan": "Adegan 01",
+"trek": 4,
+"sumber": "S01_ksatria_h.mov",
+"a": 0,
+"b": 91,
+"rec": 0,
+"lama": 91,
+"grup": "ER",
+"nama": "Ksatria (potongan)"
+},
+{
+"adegan": "Adegan 01",
+"trek": 6,
+"sumber": "st_bara",
+"a": 60,
+"b": 151,
+"rec": 0,
+"lama": 91,
+"mode": "Screen",
+"op": 75,
+"nama": "Bara api",
+"zoom": 1.05
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 80,
+"rec": 6,
+"lama": 80,
+"comp": "z002_label.comp",
+"nama": "Teks di belakang tokoh  +  slow motion",
+"no": [
+4,
+28
+]
+},
+{
+"adegan": "Adegan 02",
+"trek": 1,
+"sumber": "er_lompat_di_depan_bulan",
+"a": 0,
+"b": 59,
+"rec": 91,
+"lama": 59,
+"grup": "ER",
+"comp": "c02_ramp.comp",
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 54,
+"rec": 93,
+"lama": 54,
+"comp": "z004_label.comp",
+"nama": "Speed ramp (kurva di Spline Fusion)",
+"no": [
+1,
+44
+]
+},
+{
+"adegan": "Adegan 03",
+"trek": 1,
+"sumber": "er_rumput",
+"a": 14,
+"b": 44,
+"rec": 150,
+"lama": 30,
+"grup": "ER",
+"malam": 1,
+"zoom": 1.12,
+"comp": "c03_jendela.comp"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 28,
+"rec": 151,
+"lama": 28,
+"comp": "z006_label.comp",
+"nama": "Power window: gelapkan sekitar tokoh",
+"no": [
+11
+]
+},
+{
+"adegan": "Adegan 04",
+"trek": 1,
+"sumber": "er_tiga",
+"a": 33,
+"b": 60,
+"rec": 180,
+"lama": 60,
+"alir": 1,
+"grup": "ER"
+},
+{
+"adegan": "Adegan 04",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 180,
+"lama": 60,
+"comp": "t04_judul.comp",
+"nama": "Judul PISAU HITAM"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 182,
+"lama": 56,
+"comp": "z008_label.comp",
+"nama": "Text+ dan Follower: buram ke tajam",
+"no": [
+9,
+29
+]
+},
+{
+"adegan": "Adegan 05a",
+"trek": 1,
+"sumber": "er_naga_dan_api",
+"a": 36,
+"b": 51,
+"rec": 240,
+"lama": 15,
+"grup": "ER",
+"tr": [
+"Zoom In and Out",
+6
+],
+"pusat": [
+0.62,
+0.5
+]
+},
+{
+"adegan": "Adegan 05b",
+"trek": 1,
+"sumber": "er_raksasa_anyaman_api",
+"a": 88,
+"b": 103,
+"rec": 255,
+"lama": 15,
+"grup": "ER",
+"tr": [
+"Zoom In and Out",
+6
+]
+},
+{
+"adegan": "Adegan 05c",
+"trek": 1,
+"sumber": "er_singa_penari",
+"a": 80,
+"b": 95,
+"rec": 270,
+"lama": 15,
+"grup": "ER",
+"tr": [
+"Zoom In and Out",
+6
+]
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 42,
+"rec": 242,
+"lama": 42,
+"comp": "z009_label.comp",
+"nama": "Transisi zoom tepat di ketukan musik",
+"no": [
+33,
+6
+]
+},
+{
+"adegan": "Adegan 06",
+"trek": 1,
+"sumber": "er_berkuda_di_bawah_pohon_emas",
+"a": 1,
+"b": 61,
+"rec": 285,
+"lama": 60,
+"grup": "ER",
+"comp": "c06_huruf.comp"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 46,
+"rec": 287,
+"lama": 46,
+"comp": "z011_label.comp",
+"nama": "Video di dalam huruf, lalu masuk lewat huruf I",
+"no": [
+18
+]
+},
+{
+"adegan": "Adegan 07",
+"trek": 1,
+"sumber": "er_berkuda_di_dunia_luas",
+"a": 0,
+"b": 60,
+"rec": 345,
+"lama": 60,
+"grup": "ER",
+"comp": "c07_tempel.comp"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 347,
+"lama": 56,
+"comp": "z013_label.comp",
+"nama": "Teks menempel ke objek bergerak",
+"no": [
+39
+]
+},
+{
+"adegan": "Adegan 08",
+"trek": 1,
+"sumber": "er_memanggil_kuda",
+"a": 37,
+"b": 65,
+"rec": 405,
+"lama": 60,
+"alir": 1,
+"grup": "ER",
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Adegan 08",
+"trek": 4,
+"sumber": "S08_ksatria_h.mov",
+"a": 0,
+"b": 60,
+"rec": 405,
+"lama": 60,
+"grup": "ER",
+"nama": "Ksatria kembar",
+"comp": "c08_kembar.comp",
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Adegan 08",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 405,
+"lama": 60,
+"comp": "t08_angka.comp",
+"nama": "Angka 9 miliar"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 407,
+"lama": 56,
+"comp": "z016_label.comp",
+"nama": "Efek kloning  +  angka berjalan (ekspresi)",
+"no": [
+20,
+4
+]
+},
+{
+"adegan": "Adegan 09a",
+"trek": 1,
+"sumber": "er_lompat_dan_terbang",
+"a": 1,
+"b": 23,
+"rec": 465,
+"lama": 45,
+"alir": 1,
+"grup": "ER",
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Adegan 09b",
+"trek": 1,
+"sumber": "er_lompat_dan_terbang",
+"a": 23,
+"b": 59,
+"rec": 510,
+"lama": 36,
+"grup": "ER",
+"comp": "c09_beku.comp",
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Adegan 09b",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 36,
+"rec": 510,
+"lama": 36,
+"comp": "t09_judul.comp",
+"nama": "Judul SUKARELA"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 76,
+"rec": 467,
+"lama": 76,
+"comp": "z019_label.comp",
+"nama": "Slow motion lalu freeze frame, teks memantul",
+"no": [
+27,
+29,
+30
+]
+},
+{
+"adegan": "Adegan 10",
+"trek": 1,
+"sumber": "er_lompat_dan_terbang",
+"a": 23,
+"b": 77,
+"rec": 546,
+"lama": 54,
+"grup": "ER",
+"bw": 1,
+"comp": "c10_beku.comp",
+"zoom": 1.6,
+"pan": -88,
+"tilt": -324
+},
+{
+"adegan": "Adegan 10",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 54,
+"rec": 546,
+"lama": 54,
+"comp": "t10_stempel.comp",
+"nama": "Stempel LUNAS"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 50,
+"rec": 548,
+"lama": 50,
+"comp": "z022_label.comp",
+"nama": "Hening, lalu satu hantaman (stempel)",
+"no": [
+33
+]
+},
+{
+"adegan": "Adegan 11",
+"trek": 1,
+"sumber": "gw_gow2018_pc_1_18_8_1_21_4",
+"a": 60,
+"b": 150,
+"rec": 600,
+"lama": 45,
+"grup": "GOW",
+"comp": "c11_latar.comp"
+},
+{
+"adegan": "Adegan 11",
+"trek": 2,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 45,
+"rec": 600,
+"lama": 45,
+"comp": "t11_nama.comp",
+"nama": "Nama KRATOS"
+},
+{
+"adegan": "Adegan 11",
+"trek": 4,
+"sumber": "S11_kratos_h2.mov",
+"a": 0,
+"b": 45,
+"rec": 600,
+"lama": 45,
+"grup": "GOW",
+"nama": "Kratos (relight)",
+"comp": "c11_tokoh.comp"
+},
+{
+"adegan": "Adegan 11",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 45,
+"rec": 600,
+"lama": 45,
+"comp": "t11_peran.comp",
+"nama": "Keterangan DEWA PERANG"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 41,
+"rec": 602,
+"lama": 41,
+"comp": "z027_label.comp",
+"nama": "Kartu tokoh: freeze frame  +  Relight",
+"no": [
+27,
+36
+]
+},
+{
+"adegan": "Adegan 12a",
+"trek": 1,
+"sumber": "gow1_lama_1080.mp4",
+"a": 0,
+"b": 35,
+"rec": 645,
+"lama": 35,
+"grup": "GOW",
+"comp": "c12a_sapu.comp"
+},
+{
+"adegan": "Adegan 12b",
+"trek": 1,
+"sumber": "gow1_lama_1080.mp4",
+"a": 35,
+"b": 60,
+"rec": 680,
+"lama": 25,
+"grup": "GOW",
+"comp": "c12b_bersih.comp"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 647,
+"lama": 56,
+"comp": "z030_label.comp",
+"nama": "Noise reduction: sebelum dan sesudah",
+"no": [
+32
+]
+},
+{
+"adegan": "Adegan 13",
+"trek": 1,
+"sumber": "gw_ascension_iklan_1_32_4_1_34_5",
+"a": 0,
+"b": 62,
+"rec": 705,
+"lama": 75,
+"alir": 1,
+"grup": "GOW"
+},
+{
+"adegan": "Adegan 13",
+"trek": 2,
+"sumber": "langit_badai.mov",
+"a": 0,
+"b": 75,
+"rec": 705,
+"lama": 75,
+"grup": "GOW",
+"nama": "Langit badai baru",
+"comp": "c13_langit.comp"
+},
+{
+"adegan": "Adegan 13",
+"trek": 4,
+"sumber": "S13_kratos_p.mov",
+"a": 0,
+"b": 75,
+"rec": 705,
+"lama": 75,
+"alir": 1,
+"grup": "GOW",
+"nama": "Kratos (potongan)",
+"pelan": 82.66666666666667
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 71,
+"rec": 707,
+"lama": 71,
+"comp": "z032_label.comp",
+"nama": "Ganti langit: badai baru di belakang Kratos",
+"no": [
+34
+]
+},
+{
+"adegan": "Adegan 14a",
+"trek": 1,
+"sumber": "gw_gow3_0_54_2_0_56_6",
+"a": 12,
+"b": 44,
+"rec": 780,
+"lama": 40,
+"grup": "GOW"
+},
+{
+"adegan": "Adegan 14b",
+"trek": 1,
+"sumber": "gw_gow2018_pgw_0_44_0_0_49_0",
+"a": 0,
+"b": 20,
+"rec": 820,
+"lama": 20,
+"grup": "GOW",
+"tr": [
+"Drop Warp",
+10,
+"right"
+]
+},
+{
+"adegan": "Adegan 14",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 780,
+"lama": 60,
+"comp": "t14_judul.comp",
+"nama": "Judul IKUT KENA"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 782,
+"lama": 56,
+"comp": "z034_label.comp",
+"nama": "Transisi gelombang (Drop Warp)",
+"no": [
+20
+]
+},
+{
+"adegan": "Adegan 15a",
+"trek": 1,
+"sumber": "gw_ragnarok_cerita_2_38_3_2_42_2",
+"a": 0,
+"b": 30,
+"rec": 840,
+"lama": 15,
+"laju": 200,
+"grup": "GOW",
+"comp": "c15a_jejak.comp"
+},
+{
+"adegan": "Adegan 15b",
+"trek": 1,
+"sumber": "gw_ragnarok_cerita_2_38_3_2_42_2",
+"a": 30,
+"b": 42,
+"rec": 855,
+"lama": 30,
+"alir": 1,
+"grup": "GOW"
+},
+{
+"adegan": "Adegan 15c",
+"trek": 1,
+"sumber": "gw_ragnarok_cerita_2_38_3_2_42_2",
+"a": 42,
+"b": 72,
+"rec": 885,
+"lama": 15,
+"laju": 200,
+"grup": "GOW",
+"comp": "c15c_jejak.comp"
+},
+{
+"adegan": "Adegan 15d",
+"trek": 1,
+"sumber": "gw_gow2018_pgw_0_31_0_0_36_0",
+"a": 82,
+"b": 112,
+"rec": 900,
+"lama": 30,
+"grup": "GOW",
+"terang": 1.45,
+"stabil": 1
+},
+{
+"adegan": "Adegan 15e",
+"trek": 1,
+"sumber": "gw_ragnarok_cerita_2_38_3_2_42_2",
+"a": 86,
+"b": 116,
+"rec": 930,
+"lama": 30,
+"grup": "GOW"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 842,
+"lama": 56,
+"comp": "z037_label.comp",
+"nama": "Cepat, pelan, cepat  +  jejak gerakan",
+"no": [
+1,
+20
+]
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 28,
+"rec": 901,
+"lama": 28,
+"comp": "z038_label.comp",
+"nama": "Stabilkan gambar yang goyang",
+"no": [
+10
+]
+},
+{
+"adegan": "Adegan 16",
+"trek": 1,
+"sumber": "gw_gow2018_pc_0_32_0_0_34_3",
+"a": 72,
+"b": 136,
+"rec": 960,
+"lama": 67,
+"alir": 1,
+"grup": "GOW"
+},
+{
+"adegan": "Adegan 16",
+"trek": 2,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 67,
+"rec": 960,
+"lama": 67,
+"comp": "t16_judul.comp",
+"nama": "Judul GOD OF WAR"
+},
+{
+"adegan": "Adegan 16",
+"trek": 4,
+"sumber": "S16_ayah_anak_p.mov",
+"a": 0,
+"b": 67,
+"rec": 960,
+"lama": 67,
+"alir": 1,
+"grup": "GOW",
+"nama": "Ayah dan anak (potongan)",
+"pelan": 47.76119402985074
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 63,
+"rec": 962,
+"lama": 63,
+"comp": "z040_label.comp",
+"nama": "Teks di belakang dua tokoh (masking)",
+"no": [
+4
+]
+},
+{
+"adegan": "Adegan 17",
+"trek": 1,
+"sumber": "gw_gow3_1_23_4_1_26_2",
+"a": 6,
+"b": 66,
+"rec": 1027,
+"lama": 75,
+"grup": "GOW",
+"terang": 1.14
+},
+{
+"adegan": "Adegan 17",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 75,
+"rec": 1027,
+"lama": 75,
+"comp": "t17_neon.comp",
+"nama": "Neon MARAH"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 71,
+"rec": 1029,
+"lama": 71,
+"comp": "z042_label.comp",
+"nama": "Teks neon yang berkedip",
+"no": [
+12
+]
+},
+{
+"adegan": "Adegan 18",
+"trek": 1,
+"sumber": "gw_gow2018_pc_2_13_0_2_16_4",
+"a": 0,
+"b": 102,
+"rec": 1102,
+"lama": 68,
+"alir": 1,
+"grup": "GOW",
+"dz": 1
+},
+{
+"adegan": "Adegan 18",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 68,
+"rec": 1102,
+"lama": 68,
+"comp": "t18_label.comp",
+"nama": "AYAH dan ANAK"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 64,
+"rec": 1104,
+"lama": 64,
+"comp": "z044_label.comp",
+"nama": "Dynamic Zoom pelan  +  slow motion",
+"no": [
+8,
+28
+]
+},
+{
+"adegan": "Adegan 20",
+"trek": 1,
+"sumber": "st_malam",
+"a": 100,
+"b": 165,
+"rec": 1212,
+"lama": 78,
+"grup": "STOK",
+"zoom": 1.08
+},
+{
+"adegan": "Adegan 19",
+"trek": 2,
+"sumber": "st_mata",
+"a": 85,
+"b": 145,
+"rec": 1170,
+"lama": 60,
+"grup": "STOK",
+"comp": "c19_mata.comp"
+},
+{
+"adegan": "Adegan 19",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 42,
+"rec": 1170,
+"lama": 42,
+"comp": "t19_tulis.comp",
+"nama": "Tulisan menangis?"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 1172,
+"lama": 56,
+"comp": "z047_label.comp",
+"nama": "Tulisan tangan, lalu zoom masuk ke mata",
+"no": [
+12,
+35
+]
+},
+{
+"adegan": "Adegan 20",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 78,
+"rec": 1212,
+"lama": 78,
+"comp": "t20_tempat.comp",
+"nama": "Nama tempat"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 52,
+"rec": 1236,
+"lama": 52,
+"comp": "z049_label.comp",
+"nama": "Teks muncul dari garis (text reveal)",
+"no": [
+26
+]
+},
+{
+"adegan": "Adegan 21",
+"trek": 1,
+"sumber": "re_requiem_trailer_3_2_04_2_09",
+"a": 96,
+"b": 216,
+"rec": 1290,
+"lama": 60,
+"grup": "RE",
+"terang": 1.55
+},
+{
+"adegan": "Adegan 21",
+"trek": 2,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 1290,
+"lama": 60,
+"comp": "t21_lantai.comp",
+"nama": "Teks di lantai",
+"mode": "Screen",
+"op": 88
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 1292,
+"lama": 56,
+"comp": "z051_label.comp",
+"nama": "Teks di lantai, ikut gerak kamera (planar)",
+"no": [
+2,
+14
+]
+},
+{
+"adegan": "Adegan 22",
+"trek": 1,
+"sumber": "re_veronica_trailer_2_0_06_0_10",
+"a": 44,
+"b": 176,
+"rec": 1350,
+"lama": 66,
+"grup": "RE",
+"comp": "c22_fokus.comp",
+"terang": 1.25,
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Adegan 22",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 66,
+"rec": 1350,
+"lama": 66,
+"comp": "t22_judul.comp",
+"nama": "Judul DI ATAS"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 62,
+"rec": 1352,
+"lama": 62,
+"comp": "z054_label.comp",
+"nama": "Depth Map: fokus pindah ke bagian jauh",
+"no": [
+19
+]
+},
+{
+"adegan": "Adegan 23",
+"trek": 1,
+"sumber": "st_kantor",
+"a": 20,
+"b": 90,
+"rec": 1416,
+"lama": 84,
+"grup": "STOK",
+"zoom": 1.1,
+"comp": "c23_cctv.comp"
+},
+{
+"adegan": "Adegan 23",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 84,
+"rec": 1416,
+"lama": 84,
+"comp": "t23_cctv.comp",
+"nama": "Tampilan CCTV"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 80,
+"rec": 1418,
+"lama": 80,
+"comp": "z057_label.comp",
+"nama": "Analog Damage (CCTV)  +  mesin tik",
+"no": [
+13,
+12
+]
+},
+{
+"adegan": "Adegan 24",
+"trek": 1,
+"sumber": "re_re7_tape_4_0_32_0_34",
+"a": 126,
+"b": 166,
+"rec": 1500,
+"lama": 20,
+"grup": "RE",
+"terang": 1.3
+},
+{
+"adegan": "Adegan 25",
+"trek": 1,
+"sumber": "st_takut",
+"a": 352,
+"b": 432,
+"rec": 1520,
+"lama": 100,
+"grup": "STOK"
+},
+{
+"adegan": "Adegan 24",
+"trek": 4,
+"sumber": "re_re7_tape_4_0_32_0_34",
+"a": 162,
+"b": 190,
+"rec": 1517,
+"lama": 14,
+"grup": "RE",
+"nama": "Tangan Jack (mask wipe)",
+"pelan": 50,
+"comp": "c24_sapu.comp",
+"terang": 1.3
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 36,
+"rec": 1502,
+"lama": 36,
+"comp": "z059_label.comp",
+"nama": "Mask wipe: tangan membuka adegan baru",
+"no": [
+3
+]
+},
+{
+"adegan": "Adegan 25",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 80,
+"rec": 1540,
+"lama": 80,
+"comp": "t25_kata.comp",
+"nama": "Kata per kata"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 76,
+"rec": 1542,
+"lama": 76,
+"comp": "z061_label.comp",
+"nama": "Teks kata per kata mengikuti suara",
+"no": [
+31
+]
+},
+{
+"adegan": "Adegan 26",
+"trek": 1,
+"sumber": "re_re2_2019_0_16_0_18",
+"a": 36,
+"b": 63,
+"rec": 1620,
+"lama": 60,
+"alir": 1,
+"grup": "RE",
+"terang": 1.15
+},
+{
+"adegan": "Adegan 26",
+"trek": 2,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 1620,
+"lama": 60,
+"comp": "t26_papan.comp",
+"nama": "Teks di papan iklan",
+"mode": "Overlay",
+"op": 100
+},
+{
+"adegan": "Adegan 26",
+"trek": 3,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 1620,
+"lama": 60,
+"comp": "t26_papan2.comp",
+"nama": "Teks di papan iklan (isi)",
+"op": 78
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 1622,
+"lama": 56,
+"comp": "z064_label.comp",
+"nama": "Teks menempel di papan iklan (tracking)",
+"no": [
+2,
+25
+]
+},
+{
+"adegan": "Adegan 27a",
+"trek": 1,
+"sumber": "re_requiem_trailer_1_2_14_2_19",
+"a": 80,
+"b": 124,
+"rec": 1680,
+"lama": 37,
+"alir": 1,
+"grup": "RE",
+"bw": 1,
+"tr": [
+"Glitch",
+6
+]
+},
+{
+"adegan": "Adegan 27b",
+"trek": 1,
+"sumber": "re_requiem_trailer_1_2_14_2_19",
+"a": 141,
+"b": 207,
+"rec": 1717,
+"lama": 33,
+"grup": "RE",
+"terang": 1.25
+},
+{
+"adegan": "Adegan 27c",
+"trek": 1,
+"sumber": "er_malenia_dan_bunga_merah",
+"a": 6,
+"b": 32,
+"rec": 1750,
+"lama": 26,
+"grup": "ER",
+"bw": 1,
+"zoom": 1.34,
+"tr": [
+"Glitch",
+6
+]
+},
+{
+"adegan": "Adegan 27d",
+"trek": 1,
+"sumber": "er_malenia_dan_bunga_merah",
+"a": 124,
+"b": 148,
+"rec": 1776,
+"lama": 24,
+"grup": "ER",
+"zoom": 1.34
+},
+{
+"adegan": "Adegan 27a",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 37,
+"rec": 1680,
+"lama": 37,
+"comp": "t27a.comp",
+"nama": "MATI 1"
+},
+{
+"adegan": "Adegan 27b",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 33,
+"rec": 1717,
+"lama": 33,
+"comp": "t27b.comp",
+"nama": "BANGUN 1"
+},
+{
+"adegan": "Adegan 27c",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 26,
+"rec": 1750,
+"lama": 26,
+"comp": "t27c.comp",
+"nama": "MATI 2"
+},
+{
+"adegan": "Adegan 27d",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 24,
+"rec": 1776,
+"lama": 24,
+"comp": "t27d.comp",
+"nama": "BANGUN LAGI"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 112,
+"rec": 1682,
+"lama": 112,
+"comp": "z069_label.comp",
+"nama": "Hitam putih dan glitch waktu \"mati\", warna waktu \"bangun\"",
+"no": [
+13,
+20
+]
+},
+{
+"adegan": "Adegan 28a",
+"trek": 1,
+"sumber": "er_radahn_dan_hujan_cahaya",
+"a": 128,
+"b": 143,
+"rec": 1800,
+"lama": 15,
+"grup": "ER",
+"comp": "c28a_tepi.comp",
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Adegan 28b",
+"trek": 1,
+"sumber": "gw_ragnarok_cerita_2_26_8_2_30_4",
+"a": 8,
+"b": 23,
+"rec": 1815,
+"lama": 15,
+"grup": "GOW",
+"tr": [
+"Zoom In and Out",
+6
+]
+},
+{
+"adegan": "Adegan 28c",
+"trek": 1,
+"sumber": "gw_gow2018_fitur_pc_0_52_7_0_55_6",
+"a": 48,
+"b": 78,
+"rec": 1830,
+"lama": 15,
+"grup": "GOW"
+},
+{
+"adegan": "Adegan 28d",
+"trek": 1,
+"sumber": "er_malenia_dan_bunga_merah",
+"a": 172,
+"b": 187,
+"rec": 1845,
+"lama": 15,
+"grup": "ER",
+"zoom": 1.34,
+"ubah": 1,
+"tr": [
+"Zoom In and Out",
+6
+]
+},
+{
+"adegan": "Adegan 28e",
+"trek": 1,
+"sumber": "er_raksasa",
+"a": 42,
+"b": 57,
+"rec": 1860,
+"lama": 15,
+"grup": "ER"
+},
+{
+"adegan": "Adegan 28f",
+"trek": 1,
+"sumber": "re_village_trailer_3_1_27_1_29",
+"a": 74,
+"b": 104,
+"rec": 1875,
+"lama": 15,
+"grup": "RE",
+"terang": 1.25,
+"tr": [
+"Zoom In and Out",
+6
+]
+},
+{
+"adegan": "Adegan 28g",
+"trek": 1,
+"sumber": "er_kastel_dan_padang",
+"a": 40,
+"b": 55,
+"rec": 1890,
+"lama": 15,
+"grup": "ER",
+"comp": "c28g_dunia.comp"
+},
+{
+"adegan": "Adegan 28h",
+"trek": 1,
+"sumber": "re_re6_2_28_2_36",
+"a": 176,
+"b": 191,
+"rec": 1905,
+"lama": 15,
+"grup": "RE",
+"zoom": 1.345,
+"terang": 1.2,
+"tr": [
+"Zoom In and Out",
+6
+]
+},
+{
+"adegan": "Adegan 28i",
+"trek": 1,
+"sumber": "er_raksasa_anyaman_api",
+"a": 100,
+"b": 115,
+"rec": 1920,
+"lama": 15,
+"grup": "ER",
+"comp": "c28i_kaleido.comp"
+},
+{
+"adegan": "Adegan 28j",
+"trek": 1,
+"sumber": "re_re1_1996_1_22_1_24",
+"a": 14,
+"b": 19,
+"rec": 1935,
+"lama": 15,
+"grup": "RE",
+"zoom": 1.1,
+"comp": "c28j_tv.comp",
+"terang": 1.3
+},
+{
+"adegan": "Adegan 28k",
+"trek": 1,
+"sumber": "re_requiem_trailer_3_3_12_3_12",
+"a": 78,
+"b": 138,
+"rec": 1950,
+"lama": 30,
+"grup": "RE",
+"comp": "c28k_latar.comp"
+},
+{
+"adegan": "Adegan 28k",
+"trek": 2,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 30,
+"rec": 1950,
+"lama": 30,
+"comp": "t28_leon.comp",
+"nama": "Nama LEON"
+},
+{
+"adegan": "Adegan 28k",
+"trek": 4,
+"sumber": "S28_leon_h.mov",
+"a": 0,
+"b": 30,
+"rec": 1950,
+"lama": 30,
+"grup": "RE",
+"nama": "Leon (potongan)",
+"comp": "c28k_tokoh.comp",
+"terang": 1.5
+},
+{
+"adegan": "Adegan 28",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 30,
+"rec": 1815,
+"lama": 30,
+"comp": "t28_dewa.comp",
+"nama": "Judul DEWA"
+},
+{
+"adegan": "Adegan 28",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 30,
+"rec": 1860,
+"lama": 30,
+"comp": "t28_monster.comp",
+"nama": "Judul MONSTER"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 26,
+"rec": 1802,
+"lama": 26,
+"comp": "z079_label.comp",
+"nama": "Tepi menyala (Edge Detect)",
+"no": [
+20
+]
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 28,
+"rec": 1846,
+"lama": 28,
+"comp": "z080_label.comp",
+"nama": "Ganti warna: bunga merah jadi biru",
+"no": [
+38
+]
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 28,
+"rec": 1891,
+"lama": 28,
+"comp": "z081_label.comp",
+"nama": "Dunia ganda (Mirrors)",
+"no": [
+20
+]
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 28,
+"rec": 1921,
+"lama": 28,
+"comp": "z082_label.comp",
+"nama": "Kaleidoskop  +  TV lama",
+"no": [
+20,
+13
+]
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 28,
+"rec": 1951,
+"lama": 28,
+"comp": "z083_label.comp",
+"nama": "Kartu tokoh versi cepat",
+"no": [
+27
+]
+},
+{
+"adegan": "Adegan 28l",
+"trek": 2,
+"sumber": "er_tiga",
+"a": 2,
+"b": 62,
+"rec": 1980,
+"lama": 60,
+"grup": "ER",
+"nama": "Panel Elden Ring",
+"comp": "c28l_1.comp"
+},
+{
+"adegan": "Adegan 28l",
+"trek": 1,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 1980,
+"lama": 60,
+"comp": "c28l_latar.comp",
+"nama": "Latar panel"
+},
+{
+"adegan": "Adegan 28l",
+"trek": 3,
+"sumber": "gw_gow3_1_23_4_1_26_2",
+"a": 26,
+"b": 62,
+"rec": 1995,
+"lama": 45,
+"grup": "GOW",
+"nama": "Panel God of War",
+"comp": "c28l_2.comp",
+"terang": 1.3
+},
+{
+"adegan": "Adegan 28l",
+"trek": 4,
+"sumber": "re_re4_2023_0_21_0_23",
+"a": 84,
+"b": 144,
+"rec": 2010,
+"lama": 30,
+"grup": "RE",
+"nama": "Panel Resident Evil",
+"comp": "c28l_3.comp"
+},
+{
+"adegan": "Adegan 28l",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 1980,
+"lama": 60,
+"comp": "t28l_kata.comp",
+"nama": "SEJARAH CERITA RAHASIA"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 56,
+"rec": 1982,
+"lama": 56,
+"comp": "z089_label.comp",
+"nama": "Format vertikal: tiga bingkai 9:16",
+"no": [
+22
+]
+},
+{
+"adegan": "Adegan 29",
+"trek": 1,
+"sumber": "er_ksatria_menatap_dunia",
+"a": 14,
+"b": 74,
+"rec": 2040,
+"lama": 120,
+"alir": 1,
+"grup": "ER",
+"zoom": 1.22,
+"tilt": -108
+},
+{
+"adegan": "Adegan 29",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 120,
+"rec": 2040,
+"lama": 120,
+"comp": "t29_subscribe.comp",
+"nama": "Subscribe dan sampai jumpa"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 64,
+"rec": 2042,
+"lama": 64,
+"comp": "z091_label.comp",
+"nama": "Judul buatan sendiri, disimpan sebagai preset",
+"no": [
+42
+]
+},
+{
+"adegan": "Adegan 30",
+"trek": 1,
+"sumber": "logo_latar.mov",
+"a": 0,
+"b": 120,
+"rec": 2160,
+"lama": 120,
+"comp": "c30_latar.comp"
+},
+{
+"adegan": "Adegan 30",
+"trek": 4,
+"sumber": "logo_depan.mov",
+"a": 0,
+"b": 120,
+"rec": 2160,
+"lama": 120,
+"nama": "Logo Channel",
+"comp": "c30_logo.comp"
+},
+{
+"adegan": "Adegan 30",
+"trek": 5,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 120,
+"rec": 2160,
+"lama": 120,
+"comp": "t30_slogan.comp",
+"nama": "Slogan",
+"mode": "Screen"
+},
+{
+"adegan": "Teknik",
+"trek": 7,
+"sumber": "dasar_transparan.mov",
+"a": 0,
+"b": 60,
+"rec": 2164,
+"lama": 60,
+"comp": "z095_label.comp",
+"nama": "Sinar cahaya  +  kilau lensa memanjang",
+"no": [
+12,
+20
+]
+}
+],
+"info": {
+"er_ksatria_menghadap_cahaya": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "63",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/ksatria menghadap cahaya.mp4"
+},
+"er_lompat_di_depan_bulan": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "59",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/lompat di depan bulan.mp4"
+},
+"er_rumput": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "57",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/mengendap di rumput.mp4"
+},
+"er_tiga": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "62",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/tiga pendekar.mp4"
+},
+"er_naga_dan_api": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "150",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/naga dan api.mp4"
+},
+"er_raksasa_anyaman_api": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "124",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/raksasa anyaman api.mp4"
+},
+"er_singa_penari": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "150",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/singa penari.mp4"
+},
+"er_raksasa": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "81",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/raksasa api.mp4"
+},
+"er_berkuda_di_dunia_luas": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "179",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/berkuda di dunia luas.mp4"
+},
+"er_memanggil_kuda": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "124",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/memanggil kuda.mp4"
+},
+"er_lompat_dan_terbang": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "173",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/lompat dan terbang.mp4"
+},
+"er_malenia_dan_bunga_merah": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "248",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/Malenia dan bunga merah.mp4"
+},
+"er_ksatria_menatap_dunia": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "138",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/ksatria menatap dunia.mp4"
+},
+"er_radahn_dan_hujan_cahaya": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "208",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/Radahn dan hujan cahaya.mp4"
+},
+"er_padang_kelabu": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "120",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/padang kelabu.mp4"
+},
+"er_badai_biru": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "149",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/badai biru.mp4"
+},
+"er_bertiga": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "66",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/main bertiga.mp4"
+},
+"er_emas": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "66",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/ksatria emas berkuda.mp4"
+},
+"er_keluar_ke_dunia": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "94",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/keluar ke dunia.mp4"
+},
+"er_berkuda_di_bawah_pohon_emas": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "66",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/berkuda di bawah pohon emas.mp4"
+},
+"er_kuda_jauh": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "48",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/kuda berlari menjauh.mp4"
+},
+"er_kastel_dan_padang": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "84",
+"path": "Pustaka Footage/Video/Gameplay/Elden Ring/kastel dan padang.mp4"
+},
+"gw_gow2018_pc_1_18_8_1_21_4": {
+"fps": "60/1",
+"w": 1920,
+"h": 1080,
+"n": "156",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW2018 PC 1.18.8-1.21.4.mp4"
+},
+"gw_gow2018_pc_0_32_0_0_34_3": {
+"fps": "60/1",
+"w": 1920,
+"h": 1080,
+"n": "138",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW2018 PC 0.32.0-0.34.3.mp4"
+},
+"gw_gow3_0_54_2_0_56_6": {
+"fps": "24/1",
+"w": 960,
+"h": 540,
+"n": "58",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW3 0.54.2-0.56.6.mp4"
+},
+"gw_ascension_iklan_1_32_4_1_34_5": {
+"fps": "30000/1001",
+"w": 960,
+"h": 540,
+"n": "63",
+"path": "Pustaka Footage/Video/Gameplay/God of War/Ascension iklan 1.32.4-1.34.5.mp4"
+},
+"gw_ragnarok_cerita_2_38_3_2_42_2": {
+"fps": "30000/1001",
+"w": 1920,
+"h": 1080,
+"n": "117",
+"path": "Pustaka Footage/Video/Gameplay/God of War/Ragnarok cerita 2.38.3-2.42.2.mp4"
+},
+"gw_gow2018_pc_2_13_0_2_16_4": {
+"fps": "60/1",
+"w": 1920,
+"h": 1080,
+"n": "204",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW2018 PC 2.13.0-2.16.4.mp4"
+},
+"gw_gow1_0_22_7_0_28_1": {
+"fps": "24/1",
+"w": 480,
+"h": 360,
+"n": "130",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW1 0.22.7-0.28.1.mp4"
+},
+"gw_gow3_1_23_4_1_26_2": {
+"fps": "24/1",
+"w": 960,
+"h": 540,
+"n": "68",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW3 1.23.4-1.26.2.mp4"
+},
+"gw_gow2018_pgw_0_31_0_0_36_0": {
+"fps": "30000/1001",
+"w": 1920,
+"h": 1080,
+"n": "150",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW2018 PGW 0.31.0-0.36.0.mp4"
+},
+"gw_gow2018_pgw_0_44_0_0_49_0": {
+"fps": "30000/1001",
+"w": 1920,
+"h": 1080,
+"n": "150",
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW2018 PGW 0.44.0-0.49.0.mp4"
+},
+"re_re7_tape_4_0_32_0_34": {
+"fps": "19001/317",
+"w": 1920,
+"h": 1080,
+"n": "269",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/RE7 TAPE-4 0.32-0.34.mp4"
+},
+"re_re2_2019_0_16_0_18": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "135",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/RE2 2019 0.16-0.18.mp4"
+},
+"re_requiem_trailer_3_2_04_2_09": {
+"fps": "60000/1001",
+"w": 1920,
+"h": 1080,
+"n": "450",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/Requiem Trailer 3 2.04-2.09.mp4"
+},
+"re_veronica_trailer_2_0_06_0_10": {
+"fps": "60000/1001",
+"w": 1920,
+"h": 1080,
+"n": "390",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/Veronica Trailer 2 0.06-0.10.mp4"
+},
+"re_requiem_trailer_1_2_14_2_19": {
+"fps": "60000/1001",
+"w": 1920,
+"h": 1080,
+"n": "449",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/Requiem Trailer 1 2.14-2.19.mp4"
+},
+"re_requiem_trailer_3_3_12_3_12": {
+"fps": "60000/1001",
+"w": 1920,
+"h": 1080,
+"n": "210",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/Requiem Trailer 3 3.12-3.12.mp4"
+},
+"re_re6_2_28_2_36": {
+"fps": "30000/1001",
+"w": 1280,
+"h": 720,
+"n": "315",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/RE6 2.28-2.36.mp4"
+},
+"re_re4_2023_0_21_0_23": {
+"fps": "60/1",
+"w": 1920,
+"h": 1080,
+"n": "270",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/RE4 2023 0.21-0.23.mp4"
+},
+"re_re1_1996_1_22_1_24": {
+"fps": "10/1",
+"w": 1920,
+"h": 1080,
+"n": "45",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/RE1 1996 1.22-1.24.mp4"
+},
+"re_village_trailer_3_1_27_1_29": {
+"fps": "60/1",
+"w": 1920,
+"h": 1080,
+"n": "270",
+"path": "Pustaka Footage/Video/Gameplay/Resident Evil/Village Trailer 3 1.27-1.29.mp4"
+},
+"st_mata": {
+"fps": "25/1",
+"w": 1920,
+"h": 1080,
+"n": "217",
+"path": "Pustaka Footage/Video/Stok/Orang dan Emosi/mata berkaca-kaca (pexels4588487).mp4"
+},
+"st_langkah": {
+"fps": "30000/1001",
+"w": 1920,
+"h": 1080,
+"n": "161",
+"path": "Pustaka Footage/Video/Stok/Orang dan Emosi/langkah kaki.mp4"
+},
+"st_kantor": {
+"fps": "25/1",
+"w": 1920,
+"h": 1080,
+"n": "293",
+"path": "Pustaka Footage/Video/Stok/Kantor, Rapat dan Pidato/kantor kosong (pexels8347237).mp4"
+},
+"st_malam": {
+"fps": "25/1",
+"w": 1920,
+"h": 1080,
+"n": "630",
+"path": "Pustaka Footage/Video/Stok/Kantor, Rapat dan Pidato/kerja malam ruang gelap (pexels6755154).mp4"
+},
+"st_takut": {
+"fps": "24000/1001",
+"w": 1280,
+"h": 720,
+"n": "697",
+"path": "Pustaka Footage/Video/Stok/Bioskop, Konser dan Penonton/penonton ketakutan di bioskop (mixkit100305).mp4"
+},
+"st_debu": {
+"fps": "25/1",
+"w": 1280,
+"h": 720,
+"n": "259",
+"path": "Pustaka Footage/Hook/03_partikel_bokeh/partikel_bokeh_04_dust_floating_on_black_background_H_mixkit47285.mp4"
+},
+"st_bara": {
+"fps": "30/1",
+"w": 1920,
+"h": 1080,
+"n": "354",
+"path": "Pustaka Footage/Hook/07_api_percikan/api_percikan_06_burning_lava_particles_leaping_thr_H_mixkit4426.mp4"
+},
+"st_asap": {
+"fps": "50/1",
+"w": 1280,
+"h": 720,
+"n": "894",
+"path": "Pustaka Footage/Hook/02_asap_kabut/asap_kabut_05_grey_smoke_on_a_black_background_H_mixkit45298.mp4"
+},
+"st_awan": {
+"fps": "24000/1001",
+"w": 1080,
+"h": 1920,
+"n": "312",
+"path": "Pustaka Footage/Hook/11_alam_dramatis/alam_dramatis_01_thick_clouds_speeding_in_the_sky_w_V_mixkit21585.mp4"
+},
+"st_petir": {
+"fps": "25/1",
+"w": 1280,
+"h": 720,
+"n": "223",
+"path": "Pustaka Footage/Hook/11_alam_dramatis/alam_dramatis_04_lightning_strikes_over_a_city_at_m_H_mixkit45575.mp4"
+},
+"gw_ragnarok_cerita_2_26_8_2_30_4": {
+"fps": "30000/1001",
+"w": 1920,
+"h": 1080,
+"n": 0,
+"path": "Pustaka Footage/Video/Gameplay/God of War/Ragnarok cerita 2.26.8-2.30.4.mp4"
+},
+"gw_gow2018_fitur_pc_0_52_7_0_55_6": {
+"fps": "60/1",
+"w": 1920,
+"h": 1080,
+"n": 0,
+"path": "Pustaka Footage/Video/Gameplay/God of War/GoW2018 fitur PC 0.52.7-0.55.6.mp4"
+}
+}
+}

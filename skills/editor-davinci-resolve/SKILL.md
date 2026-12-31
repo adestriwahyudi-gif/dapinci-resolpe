@@ -97,3 +97,23 @@ Stacked Timelines, Text+ per karakter, Krokodove MoGraph, Magic Mask, Film Look 
 IntelliCut, Animated Subtitles, Fairlight Ducker / Dialogue Leveler, Deliver Normalize Audio -14 LUFS, transisi
 di adjustment clip (21.1). Shortcut: B blade, Ctrl+B potong di playhead, Shift+Backspace ripple delete,
 Alt+S serial node, Shift+Space tambah tool Fusion.
+
+## 9. Teknik per momen (dari 44 tutorial, dicoba di Resolve 30 Des 2026)
+
+| Momen | Teknik | Lama |
+|---|---|---|
+| 2 detik pertama | judul besar di belakang tokoh + slow motion, atau cepat-pelan-cepat | 2-3 s |
+| Tokoh baru | freeze frame + potongan tokoh + nama raksasa di belakangnya | 1,5-3 s |
+| Pukulan atau lompatan | speed ramp melambat tepat di hantaman, lalu Drop Warp 8-10 frame | 0,3-1 s |
+| Nama tempat atau tahun | kata naik dari balik garis | 1,5-2,5 s |
+| Seram | mesin tik, gaya CCTV, kedip, hening lalu kejutan | 1-3 s |
+| Pembuka bab | video di dalam huruf tebal, lalu masuk lewat satu huruf | 2-3 s |
+| Kalimat penting | kata besar yang menajam, gambar pelan, tanpa efek lain | 2 s |
+| Deretan game atau produk | zoom 6 frame tepat di ketukan, efek kecil yang berbeda tiap potongan | 0,5 s per klip |
+
+- Satu efek per momen. Satu video cerita cukup 8-10 teknik berbeda.
+- Keyframe selalu diberi ease, judul yang bergerak selalu memakai motion blur (Quality 8, Shutter 180).
+- Teks menyatu dengan gambar: di belakang tokoh, menempel di bidang, atau ikut cahayanya. Paling banyak 2-3 huruf tertutup, katanya tetap terbaca.
+- Potong di ketukan, dan beri suara untuk tiap gerakan besar. Glitch 3-6 frame, VHS atau CCTV 2-4 detik.
+- Font judul Poppins. Font yang tidak terpasang diganti Resolve tanpa peringatan.
+- 14 judul animasi siap pakai: `toolkit/efek-davinci/preset.py`. Angka lengkap tiap teknik: `docs/19`.

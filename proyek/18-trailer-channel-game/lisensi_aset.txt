@@ -1,0 +1,112 @@
+DAFTAR BAHAN DAN LISENSI: trailer channel game (76 detik)
+Media tidak disimpan di repo. Nama file mengikuti pustaka footage dan pustaka audio pemilik video.
+
+1. GAMEPLAY DAN TRAILER GAME (potongan 0,5 sampai 3,5 detik, dipakai sebagai kutipan; risiko Content ID diterima)
+   Elden Ring, hak cipta FromSoftware / Bandai Namco
+   - ksatria menghadap cahaya.mp4 (adegan 01)
+   - lompat di depan bulan.mp4 (adegan 02)
+   - mengendap di rumput.mp4 (adegan 03)
+   - tiga pendekar.mp4 (adegan 04, 28l)
+   - naga dan api.mp4 (adegan 05a)
+   - raksasa anyaman api.mp4 (adegan 05b, 28i)
+   - singa penari.mp4 (adegan 05c)
+   - berkuda di bawah pohon emas.mp4 (adegan 06)
+   - berkuda di dunia luas.mp4 (adegan 07)
+   - memanggil kuda.mp4 (adegan 08)
+   - lompat dan terbang.mp4 (adegan 09a, 09b, 10)
+   - Malenia dan bunga merah.mp4 (adegan 27c, 27d, 28d)
+   - Radahn dan hujan cahaya.mp4 (adegan 28a)
+   - raksasa api.mp4 (adegan 28e)
+   - kastel dan padang.mp4 (adegan 28g)
+   - ksatria menatap dunia.mp4 (adegan 29)
+   God of War, hak cipta Sony Interactive Entertainment
+   - GoW2018 PC 1.18.8-1.21.4.mp4 (adegan 11)
+   - Ascension iklan 1.32.4-1.34.5.mp4 (adegan 13)
+   - GoW3 0.54.2-0.56.6.mp4 (adegan 14a)
+   - GoW2018 PGW 0.44.0-0.49.0.mp4 (adegan 14b)
+   - Ragnarok cerita 2.38.3-2.42.2.mp4 (adegan 15a, 15b, 15c, 15e)
+   - GoW2018 PGW 0.31.0-0.36.0.mp4 (adegan 15d)
+   - GoW2018 PC 0.32.0-0.34.3.mp4 (adegan 16)
+   - GoW3 1.23.4-1.26.2.mp4 (adegan 17, 28l)
+   - GoW2018 PC 2.13.0-2.16.4.mp4 (adegan 18)
+   - Ragnarok cerita 2.26.8-2.30.4.mp4 (adegan 28b)
+   - GoW2018 fitur PC 0.52.7-0.55.6.mp4 (adegan 28c)
+   - GoW1 0.22.7-0.28.1.mp4 (adegan 12a, 12b)
+   Resident Evil, hak cipta Capcom
+   - Requiem Trailer 3 2.04-2.09.mp4 (adegan 21)
+   - Veronica Trailer 2 0.06-0.10.mp4 (adegan 22)
+   - RE7 TAPE-4 0.32-0.34.mp4 (adegan 24)
+   - RE2 2019 0.16-0.18.mp4 (adegan 26)
+   - Requiem Trailer 1 2.14-2.19.mp4 (adegan 27a, 27b)
+   - Village Trailer 3 1.27-1.29.mp4 (adegan 28f)
+   - RE6 2.28-2.36.mp4 (adegan 28h)
+   - RE1 1996 1.22-1.24.mp4 (adegan 28j)
+   - Requiem Trailer 3 3.12-3.12.mp4 (adegan 28k)
+   - RE4 2023 0.21-0.23.mp4 (adegan 28l)
+
+2. VIDEO STOK
+   - api_percikan_06_burning_lava_particles_leaping_thr_H_mixkit4426.mp4 (adegan 01), Mixkit Stock Video Free License
+   - kerja malam ruang gelap (pexels6755154).mp4 (adegan 20), Pexels License
+   - mata berkaca-kaca (pexels4588487).mp4 (adegan 19), Pexels License
+   - kantor kosong (pexels8347237).mp4 (adegan 23), Pexels License
+   - penonton ketakutan di bioskop (mixkit100305).mp4 (adegan 25), Mixkit Stock Video Free License
+   - alam_dramatis_01_thick_clouds_speeding_in_the_sky_w_V_mixkit21585.mp4 (bahan langit badai, adegan 13), Mixkit Stock Video Free License
+
+3. MUSIK
+   - Sparta, oleh Arulo (mixkit 370), Mixkit Stock Music Free License
+
+4. EFEK SUARA (Mixkit Sound Effects Free License untuk "mixkit", Freesound CC0 untuk "fs")
+   - beep_scan_hightech_05_high_tech_bleep_mixkit2521.mp3
+   - drum_roll_03_short_bass_hit_mixkit2299.mp3
+   - drum_roll_04_hard_horror_hit_drum_mixkit565.mp3
+   - drum_roll_05_drum_deep_impact_mixkit563.mp3
+   - error_salah_08_electric_fence_buzzing_mixkit2967.mp3
+   - glitch_03_glitch_static_mixkit1457.mp3
+   - glitch_06_electric_buzz_glitch_mixkit2594.mp3
+   - glitch_09_digital_glitch_break_mixkit2951.mp3
+   - glitch_15_flicking_a_switch_fs566176.mp3
+   - heartbeat_13_single_heartbeat_clean_hq_beat_fs22440.mp3
+   - impact_hit_01_cinematic_whoosh_deep_impact_mixkit1143.mp3
+   - impact_hit_02_big_cinematic_impact_mixkit788.mp3
+   - impact_hit_03_movie_trailer_epic_impact_mixkit2908.mp3
+   - impact_hit_06_deep_heartbeat_impact_mixkit498.mp3
+   - impact_hit_08_dramatic_metal_explosion_impac_mixkit1687.mp3
+   - impact_hit_13_sub_drop_smooth_wav_fs428073.mp3
+   - impact_hit_14_punch_boxing_05_reverb_wav_fs348246.mp3
+   - kamera_shutter_01_camera_shutter_hard_click_mixkit1430.mp3
+   - kamera_shutter_11_vintage_camera_flash_powder_an_fs232130.mp3
+   - ketik_keyboard_03_single_key_type_mixkit2533.mp3
+   - ketik_keyboard_08_fast_keyboard_typing_mixkit1387.mp3
+   - ketik_keyboard_10_laptop_keyboard_typing_sequenc_mixkit2537.mp3
+   - langkah_kaki_01_footsteps_on_tall_grass_mixkit532.mp3
+   - langkah_kaki_02_footsteps_on_heels_on_the_pave_mixkit542.mp3
+   - ledakan_01_explosion_hit_mixkit1704.mp3
+   - ledakan_02_distant_thunder_explosion_mixkit1278.mp3
+   - ledakan_10_heavy_electric_shockwave_impac_mixkit2599.mp3
+   - magic_sparkle_04_fairy_sparkle_whoosh_mixkit869.mp3
+   - nokia_reveal_1_shine_chime.mp3 (Freesound 879797, CC0)
+   - notifikasi_01_bell_notification_mixkit933.mp3
+   - notifikasi_09_interface_option_select_mixkit2573.mp3
+   - pop_06_soap_bubble_sound_mixkit2925.mp3
+   - pop_09_electric_pop_mixkit2365.mp3
+   - pop_13_cartoon_poppyup_appearances_00_fs19284.mp3
+   - riser_swell_12_riser_sound_effect_short_wav_fs685256.mp3
+   - stamp_01_traditional_stamp_wav_fs470710.mp3
+   - stamp_05_thump_mp3_fs683031.mp3
+   - transisi_01_fast_small_sweep_transition_mixkit166.mp3
+   - transisi_03_air_zoom_vacuum_mixkit2608.mp3
+   - transisi_06_transition_windy_swoosh_mixkit1474.mp3
+   - uang_koin_13_cha_ching_wav_fs351304.mp3
+   - ui_click_03_select_click_mixkit1109.mp3
+   - ui_click_11_hint_wav_fs320181.mp3
+   - whoosh_01_air_woosh_mixkit1489.mp3
+   - whoosh_02_cinematic_whoosh_fast_transiti_mixkit1492.mp3
+   - whoosh_05_fast_whoosh_transition_mixkit1490.mp3
+   - whoosh_06_cinematic_tunnel_reverb_woosh_mixkit1486.mp3
+   - whoosh_09_metal_hit_woosh_mixkit1485.mp3
+   - whoosh_13_quick_woosh_fs683101.mp3
+   - whoosh_15_throwing_whip_effect_fs346373.mp3
+
+5. BUATAN SENDIRI
+   - narasi (TTS pemilik video), naskah, 6 LUT, langit badai (petir), logo bergerak, stempel, tombol subscribe, semua teks dan komposisi Fusion
+   - font: Poppins dan Courier Prime (SIL Open Font License), Segoe Script (bawaan Windows)
