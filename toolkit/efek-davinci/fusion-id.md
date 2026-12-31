@@ -56,4 +56,7 @@ Semua sudah dicoba lewat skrip di Resolve Studio 21.1.0.14 pada 30 Desember 2026
 - Drop Warp perlu `alignment: 'right'` kalau klip berikutnya tidak punya sisa frame di depan.
 - Glow tunggal pada benda kotak menghasilkan pita keras. Beri titik cahaya kecil yang lembut, itu yang dijadikan garis lensa.
 - Frame pertama sumber kadang hitam di Resolve walau di pemutar lain tidak. Mulai dari frame 1 dan pindai frame hitam di hasil render.
-- Judul jadi preset (belum dicoba di Resolve): MacroOperator di file `.setting`, taruh di `Templates\Edit\Titles\<nama>` (lihat preset.py).
+- Judul jadi preset (sudah dicoba): MacroOperator di file `.setting`, taruh di `Templates\Edit\Titles\<nama>` (lihat preset.py). Di dalamnya
+  `comp.RenderEnd` ikut berubah kalau klipnya dipotong, jadi animasi keluar bisa dihitung dari sana.
+- Ganti warna atau gambar di tengah animasi: pakai `Dissolve`, bukan Merge bertumpuk. Dengan Merge, tepi lembut gambar bawah tetap terlihat sebagai garis warna.
+- Jarak antar baris di video tegak: rasio layar = `comp:GetPrefs("Comp.FrameFormat.Width")/comp:GetPrefs("Comp.FrameFormat.Height")`, pakai untuk merapatkan posisi Y.

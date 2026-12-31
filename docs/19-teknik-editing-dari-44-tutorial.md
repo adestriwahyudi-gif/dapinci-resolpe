@@ -44,7 +44,7 @@ Untuk video cerita, 8 sampai 10 teknik per video sudah cukup. Trailer latihan it
 
 Neon: salinan hitam = lampu mati, salinan berwarna di atasnya, tiga lapis Glow (kecil, 50-90, 150-200). Lampu rusak = kunci Blend 0/1 tiap 1-2 frame.
 Tulisan tangan: MaskPaint menelusuri huruf, kunci Write On. Simpan judul jadi: pilih node > Group > Settings > Save As `.setting` ke folder
-`Templates\Edit\Titles`, lalu muncul di Effects > Titles. Generator 14 preset: [`preset.py`](../toolkit/efek-davinci/preset.py) (belum dicoba di Resolve).
+`Templates\Edit\Titles`, lalu muncul di Effects > Titles. Generator 14 preset: [`preset.py`](../toolkit/efek-davinci/preset.py), sudah dicoba di video lebar dan tegak.
 
 ## Kecepatan, zoom, dan transisi
 

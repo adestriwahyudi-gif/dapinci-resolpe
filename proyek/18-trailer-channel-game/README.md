@@ -4,7 +4,9 @@ Latihan memakai 38 dari 44 teknik di [docs/19](../../docs/19-teknik-editing-dari
 Elden Ring, God of War, dan Resident Evil. Landscape 1920x1080, 30 fps, 2280 frame. Dibuat 30 Des 2026 di Resolve Studio 21.1.
 
 **Isi timeline:** 131 klip di 7 trek video, 96 komposisi Fusion, 10 transisi, 4 Color Group dengan LUT sendiri, 31 baris subtitle (dimatikan),
-10 potongan narasi, 1 lagu, 74 efek suara. Volume akhir -14 LUFS, puncak -1,5 dBTP.
+10 potongan narasi, 1 lagu, 74 efek suara. Volume akhir -14 LUFS, puncak -1,4 dBTP.
+
+**Render final:** H.264 High 16 Mbps, 153 MB, 7,5 menit di PC. Sudah dicek sampai frame terakhir: 2280 frame, tidak ada frame hitam.
 
 | Trek | Isi |
 |---|---|

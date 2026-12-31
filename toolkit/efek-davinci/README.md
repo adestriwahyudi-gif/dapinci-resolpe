@@ -30,7 +30,12 @@ Pasang comp di atas video transparan (ProRes 4444), karena foto diam di timeline
 2. Salin foldernya ke `%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Templates\Edit\Titles\`.
 3. Buka ulang Resolve, lalu cari di Edit > Effects > Titles.
 
-Status 31 Des 2026: filenya sudah lolos cek tanda kurung dan ekspresi Lua, tetapi **belum dicoba di Resolve**.
+Status 31 Des 2026: 14 dari 14 preset sudah dicoba di Resolve Studio 21.1, di timeline 16:9 dan 9:16. Semua muncul di Effects > Titles, teksnya
+bisa diganti di Inspector, latarnya transparan, dan animasi keluarnya mengikuti panjang klip (klip dipotong jadi 60 frame tetap memudar di akhir).
+
+- File `.setting` baru terlihat setelah Resolve dibuka ulang. Kalau isinya saja yang berubah, Resolve langsung memakai versi barunya, tetapi klip
+  yang sudah ada di timeline tetap memakai versi lama.
+- Lewat skrip: `timeline.SetCurrentTimecode(...)`, lalu `timeline.InsertFusionTitleIntoTimeline('SE Naik')`. Hasilnya klip 5 detik di V1.
 
 ## Jalur folder
 `/tmp/pc/` = folder kerja di PC yang disalin ke mesin skrip, `/tmp/bersama/` = folder bersama, `/tmp/klip/` = klip kerja. Ganti sesuai tempatmu.

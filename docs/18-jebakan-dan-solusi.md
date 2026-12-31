@@ -43,3 +43,6 @@
 | Satu frame hitam di awal klip | frame 0 sumber terbaca hitam di Resolve | mulai dari frame 1, pindai hasil render dengan `cek/hitam.py` |
 | Drop Warp gagal dipasang | klip berikutnya tidak punya sisa frame di depan | `alignment: 'right'` |
 | SetRenderSettings membalas False | jobnya tetap benar | cek lewat GetRenderJobList |
+| Klip judul sepanjang ratusan juta frame | InsertFusionTitleIntoTimeline tepat sesudah DeleteClips dalam skrip yang sama | hapus timeline uji itu, buat timeline kosong, pasang judul berurutan dari frame 0 |
+| Preset judul baru tidak ada di Effects > Titles | daftar judul dibaca waktu Resolve dibuka | buka ulang Resolve |
+| Garis warna di tepi tombol yang berganti warna | dua gambar ditumpuk dengan Merge, tepi lembut gambar bawah masih terlihat | pakai node Dissolve |
